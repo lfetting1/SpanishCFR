@@ -1,13 +1,20 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 1025:
-#pˈern̪ɑm# >>> *#pjˈeɾn̪ɑ# ( GOLD : #pjˈeɾn̪ɑ#) :
-p ˈe r n̪ ɑ m 
-Late Latin stage form : *#pˈern̪ɑm#
-*#pˈern̪ɑ# | 34 : [+nas] > ∅ / [-stres] __ #
-*#pˈɛrn̪ɑ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-Proto-Ibero-Romance stage form : *#pˈɛrn̪ɑ#
-*#pˈɛern̪ɑ# | 139 : ∅ > e / [-tense,+prim] __
-*#pjˈern̪ɑ# | 140 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-Old Spanish stage form : *#pjˈern̪ɑ#
-*#pjˈeɾn̪ɑ# | 176 : r > ɾ 
-Middle Spanish stage form : *#pjˈeɾn̪ɑ#
-Final form : *#pjˈeɾn̪ɑ#
+#pˈiskem# >>> *#pˈeθ# ( GOLD : #pˈeθ#) :
+p ˈi s k e m 
+Late Latin stage form : *#pˈiskem#
+*#pˈiske# | 34 : [+nas] > ∅ / [-stres] __ #
+*#pˈiskɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#pˈiske# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#pˈeske# | 59 : [+syl,-long] > [-hi] 
+*#pˈeskje# | 78 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#pˈest͡ʃje# | 80 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#pˈest͡ʃe# | 85 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#pˈest͡ʃe#
+*#pˈest͡se# | 158 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#pˈest͡se#
+*#pˈet͡se# | 253 : [-son] > ∅ / __ [+delrel]
+*#pˈet͡s# | 255 : e > ∅ / [+syl] [+cor,+ant,-cont] __ #
+*#pˈes̪# | 272 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#pˈes̪#
+*#pˈeθ# | 276 : s̪ > θ 
+Final form : *#pˈeθ#

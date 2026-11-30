@@ -1,21 +1,16 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 535:
-#kˌokʷˈiːn̪ɑm# >>> *#koθˈin̪ɑ# ( GOLD : #koθˈin̪ɑ#) :
-k ˌo kʷ ˈiː n̪ ɑ m 
-Late Latin stage form : *#kˌokʷˈiːn̪ɑm#
-*#kˌokʷˈiːn̪ɑ# | 34 : [+nas] > ∅ / [-stres] __ #
-*#kˌɔkʷˈiːn̪ɑ# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
-*#kˌokʷˈiːn̪ɑ# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#kˌokʷˈin̪ɑ# | 60 : [+syl] > [-long,-splng] 
-*#kˌokʷjˈin̪ɑ# | 79 : ∅ > j / @ [+cons,-cont,+back,-voi] __ [+syl,-back]
-*#kˌot͡ʃjˈin̪ɑ# | 80 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#kˌot͡ʃˈin̪ɑ# | 85 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#kˌot͡ʃˈin̪ɑ#
-*#kˌod͡ʒˈin̪ɑ# | 123 : [-cont] > [+voi] / [+syl] __ [+son]
-*#kˌod͡zˈin̪ɑ# | 158 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-Old Spanish stage form : *#kˌod͡zˈin̪ɑ#
-*#kˌoz̪ˈin̪ɑ# | 272 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-*#kˌos̪ˈin̪ɑ# | 273 : [+strid] > [-voi] 
-Middle Spanish stage form : *#kˌos̪ˈin̪ɑ#
-*#kˌoθˈin̪ɑ# | 276 : s̪ > θ 
-*#koθˈin̪ɑ# | 278 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#koθˈin̪ɑ#
+#kˌomit̪ˈissɑ# >>> *#kon̪d̪ˈesɑ# ( GOLD : #kon̪d̪ˈesɑ#) :
+k ˌo m i t̪ ˈi s s ɑ 
+Late Latin stage form : *#kˌomit̪ˈissɑ#
+*#kˌɔmit̪ˈissɑ# | 55 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
+*#kˌomit̪ˈissɑ# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#kˌomet̪ˈessɑ# | 59 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#kˌomet̪ˈessɑ#
+*#kˌomed̪ˈessɑ# | 123 : [-cont] > [+voi] / [+syl] __ [+son]
+*#kˌomed̪ˈesɑ# | 151 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
+Old Spanish stage form : *#kˌomed̪ˈesɑ#
+*#kˌomd̪ˈesɑ# | 178 : [-lo,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons] ( [-cons] )* [+prim] @
+*#kˌon̪d̪ˈesɑ# | 205 : m > n̪ / __ d̪
+Middle Spanish stage form : *#kˌon̪d̪ˈesɑ#
+*#kon̪d̪ˈesɑ# | 278 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#kon̪d̪ˈesɑ#

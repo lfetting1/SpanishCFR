@@ -1,0 +1,729 @@
+h > ∅ $ h_deletion
+
+[-cont] > [-sg] $ diaspiration
+
+$[+lat, +front,+hi] > [+lat,-front,-hi] / __ [-cor] $ recurrent rule,lateral depalatalization Commented out because there are not any palatal laterals at this point in the cascade. Consider relocdating?
+
+$[+lat,+front,+hi] > [+lat,-front,-hi] / __ [-cor] $ recurrent rule,lateral depalatalization Commented out because there are not any palatal laterals at this point in the cascade. Consider relocdating?
+
+[+syl,-long] > [+syl,+long] / __ [+nas] {[+cont,-son];[-son] [-son]} $prenasal lengthening
+
+[+front] > [-round,-lab] $Unrounding long vowels. DiaCLESP rule A.3.1.
+
+[+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+cons,-son] $implosion
+
+[+cons,-strid,αvoi] > ∅ / [+cons,-nas] __ [+cons,-son,αvoi] $implosion 
+
+[+cons,-strid,αvoi] > ∅ / [+cons,αvoi] __ [+cons,-son,-strid] $ implosion
+
+[+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi] $ implosion 
+
+[+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+nas] $implosion
+
+[+cons,-strid,αvoi] > ∅ / [+cons,-nas] __ [+nas,αvoi] $implosion
+
+[+cons,-strid,+cor,αvoi] > ∅ / [-nas,+cons,αvoi] __ [+lat] $implosion
+
+[+cons,-strid,+cor,αvoi] > ∅ / [-nas,+cons] __ [+lat,αvoi] $implosion
+
+$[+nas] > [αcor,βant,ɣdistr,ðlab,Zfront,Hhi] / __ [+cons,αcor,βant,ɣdistr,ðlab,-back,Zfront,Hhi] @ $ nasal assimilation 10/04 moved after implosion. This matches online version of phono, but not the offline one.
+
+[+nas] > n̪ / __ [+cons] $ new nasal assimilation DiaCLESp change E.1. reformulation
+
+n̪ > m / __ [+lab,-round] $ new nasal assimilation DiaCLESp change E.1. reformulation
+
+$ [+lat] > [αdistr,ðant] / __ [+cor,αdistr,ðant] $ lateral assimilation 10/04 moved after implosion, which matches the online version of phono, but not the offline one. $ There's no reason to have this rule unless we add dental laterals to the output column of SpanLLex.
+
+ð > d̪ / l __ $ recurrent rule, stopping. TODO isn't this pointless here? We have no ð yet... and never will, actually? 
+
+~Late Latin
+
+$[+cont,+cons,+voi,-nas,-lat] > [-cont,-delrel] / [+nas] __ $recurrent rule, stopping *reformulated by KS and CM
+
+$w > ∅ / [+round,+syl] __ $ back monophthongization (+round so we don't apply on low-back vowel.)
+
+$[-cont,+back,-round] w > [+lab,+round] ∅ $ kw; gw > kʷ; gʷ, should be fixed in lexicon not cascade
+
+
+w > [+cons,-son] / __ [+syl] $ glide fortition,recurrent rule
+
+j > [+cons,-son] / [+syl] __ [+syl] $ glide fortition, recurrent rule. As of Aug 12, made into fricative
+
+[+ant,-distr,+strid] > [+ant,+distr,+strid] / __ [+ant,+distr] $ recurrent rule,dental_s
+
+$fronting -- new version as of Oct22
+
+{a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯ $ fronting
+
+$fronting -- old version
+
+${ɑ e̯ ; o e̯; ˈɑ e̯ ; ˈo e̯;ˌɑ e̯ ; ˌo e̯} > {ɛ j ; e j; ˈɛ j ; ˈe j; ˌɛ j ; ˌe j} $ fronting
+
+
+[+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅ $ monophthongization of homorganic glides and vowels. (CM fixed 10/13)
+
+$DiaCLESp fix A.2.2: b > ɣʷ in [-voi] ([+son]) Vhi __ [+round] l (not -il) [CM]
+b > ɣʷ / [-voi] ([+son]) [+hi,-cons] __ [+round] [+lat]
+
+$ CM 11/9 -- below suppressed. Accidental redundancy? 
+
+$[+syl,-prim] > ∅ / [+cons,+son,-nas] __ [+cons,+cont,+son,-nas] @ $early syncope
+
+$[+syl,-prim] > ∅ / [+strid,+cor] __ [+cons,+cont,+son,-nas] @ $early syncope
+
+[+syl,-prim,-lo,-long] > ∅ / [+syl] ([-syl])* [+cor,+strid] __ [+cons,-back] [+prim] @ $early syncope (pretonic; sib __ nonvelar). Conditions B H J K S Q. CM fixed 11/9 
+
+[+syl,-prim,-lo,-long] > ∅ / [+syl] ([-syl])* [+cons,+son,-nas] __ [+cons,-back,+lat] [+prim] $early syncope (pretonic; liq __ nonvel). Conditions B H J K R Q. CM fixed 11/9 
+
+[+syl,-prim,-lo,-long] > ∅ / [-cons] ([-syl])* [-syl,-lab] __ [+son,+cons,+lat] [+prim] $early syncope  (pretonic; C/J __ liq) non-labial consonant, vowel roundness doesn't matter. Conditions B H J K O . CM fixed 11/9
+
+[+syl,-prim,-long] > ∅ / [+prim] ([-syl])* [+cor,+strid] __ [+cons,-back] ([-syl])* [+syl] $early syncope (posttonic; sib __ nonvelar). Conditions B L M S Q. CM fixed 11/9 
+
+[+syl,-prim,-long] > ∅ / [+prim] ([-syl])* [+son,+cons,-nas] __ [+cons,-back,+lat] ([-syl])* [+syl] $early syncope (posttonic; liq __ nonvel). Conditions B L M R Q. CM fixed 11/9 
+
+[+syl,-prim,-long] > ∅ / [+prim] ([-syl])* [-syl,-son] __ [+son,+cons,+lat] ([-syl])* [+syl]  $early syncope (posttonic; C/J __ liq). Conditions B L M O. CM fixed 11/9 
+
+[+syl,-prim,-long,-lo,-hi] > ∅ / [+syl] [+nas] [+cons] __ [+cons] [+syl] $ early syncope nasal clusters
+
+[+syl,-prim,-long,+round] > ∅ / [+syl] [+nas] [+cons] __ [+cons] [+syl] $ early syncope nasal clusters
+
+[+syl,-prim,-long,-lo] > ∅ / [-cons] [+cons] __ r [+syl] $ early syncope, r
+
+[+syl,-prim,-long,-lo] > ∅ / [+syl] ([-cons]) {[-cont];[+nas];[+lat]} [+cons] __ r [+syl] $ (no rCr after)
+
+[+nas] > ∅ / [-stres] __ # $ final nasal deletion, does not get deleted after stressed final syllables, effectively only monosyllabic words such as tam > tan or cum > con
+
+$[+nas] > ∅ / __ [-voi,+ant,+strid,-lab] {[-stres];[-syl];#} $ "ns > s" but not in cases of consejo, conseguir, enujo, etc.
+
+[+cons,-cont] > ∅ / __ # $final stop deletion
+
+[+son,+cons,αnas] > [+cor,+ant,αdistr,-lab,-hi,-front,-back] / __ # $ final sonorant > coronal. This is intended for m, ɲ and ʎ to become n and l. Original version [+son] > [+cor]. If this solution doesn't work, use phones. 
+
+[+cons] > ∅ / __ [+strid,+cor] [+cons] $ reduction of cluster containing a sibilant
+
+$DiaCLESp fix D.1 ɣʷ > b deleted. Merger does not happen until much later. [CM]
+$ɣʷ > b $ w_beta
+
+[+back,+cons,-cont] > [+cont] / [+syl] __ [+cons,-back] $velar spirantization
+
+r > s / __ s $rs > ss. Reformulated. Was [+cont,+son] > [+cor,+strid] / __[+cor,+strid]
+
+[+syl,αback] > [+long] / [+cons,-cor,-cont] [+syl,αback] __ $vowel lengthening
+
+[+syl,αback] > [+long] / [+cor,+son] [+syl,αback] __ $ vowel lengthening (combine?)
+
+[+prim,-lo] [-stres] > [-stres] [+prim] / __ [-strid,+cor] $ progressive_stress
+
+$[+prim,-lo,-hi,+back] [-stres,-back] > [-stres] [+prim] $ progressive_stress,recipient of stress has different backness than donor
+
+$[+prim,-lo,-hi,-back] [-stres,+back] > [-stres] [+prim] / __ [+lat] $ progressive_stress (combine?) changed 8/26
+
+$[+back,+cons,-cont,+voi] > ∅ / [+syl,-long] __ [+front] $ velar deletion
+
+[+back,-cont,+voi] > ∅ / {[+syl,-long];[+syl,+back]} __ [+front] $ velar deletion, new version with expanded contexts -- DiaCLESp fix C.1.F. 
+
+[+syl,-prim,+hi] > [-syl,-long] / __ [+syl] $ syneresis early
+
+[+nas] > ∅ / __ [-voi,+ant,+strid,-lab] {[-stres];[-syl];#;[+syl,+lo]} $ "ns > s" but not in the case of consejo, enujo, but still costumbre etc. and pesar etc. 3/23 relocdated after syneresis. Possible overfitting?
+
+$DiaCLESP fix A.3.4:  w or rather its reflex ɣʷ deleted before front vowels in hiatus just after j emerges from i, but before e [slightly different from French wehre it operates on ʝ but that is somewhat a matter of style. (originally from DiaCLEF, modified. Thus between first and second steps of syneresis early) [CM]
+ɣʷ > ∅ / __ [+front,+syl] [+syl]
+
+[+syl,-prim,-lo,+back] > [-syl,-long,+hi] / __ [+syl,-back] $ syneresis early
+
+[+syl,-prim,-lo,-back] > [-syl,-long,+hi] / __ [+syl,+back] $ syneresis early
+
+[+syl,-long,-hi,-lo,+front] > [-tense] $ mid lowering
+
+[+syl,-long,-hi,-lo,+back] > [-tense] / __ [-nas] $ mid lowering, 
+
+[+syl,-long,-hi,-lo] > [-tense] / [-nas] __ ([+nas])* ([-cont]) [+syl]  $ mid lowering
+
+ɡ > ʝ / [+front,+tense,+syl] __ [+syl,+back] $ Velar opening -- DiaCLESP change, Insertion and reloctation of gamma deletion
+
+[-lo,-hi,-tense,+syl,-prim] > [+tense] $atonic-epsilon, "no unstressed ɛ," Hartman's rule seems to only leave ɛ with primary stress, as his model does not have secondary stress
+
+[+back,-hi,-lo,-tense] > [+tense] / __ kʷ
+
+[+syl,-long] > [-hi] $ hi lowering
+
+[+syl] > [-long] $recurrent rule,unlong, shorten long vowels
+
+[+syl,-prim,αhi,βback,ɣfront,ðlo,θround,ɸtense] > ∅ / [+syl,αhi,βback,ɣfront,ðlo,θround,ɸtense] __ 
+[+syl,-prim,αhi,βback,ɣfront,ðlo,θround,ɸtense] > ∅ /  __ [+syl,αhi,βback,ɣfront,ðlo,θround,ɸtense]
+
+[+syl,-stres] > ∅ / __ [+syl,-stres]
+
+$r > ɾ
+
+$ɾ ɾ > r $ recurrent rule, unlong. Not clear if other long consonants are meant to be reduced (if any remain)
+
+$[+cons,αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi] > ∅ / __ [+cons,αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi] Part of unlong rule, Seemingly intended to delete geminates, but Hartman's rule does not do this, so it is commented out as of 9/13
+
+$r > ɾ / [+cons] __ $ "unlong"/tapping new rule as of 10/04. Happens at some point in the cascade, but may not be here. As of now there is no rule, so it was placed by the other trill rules. Could be moved somewhere else. Meant as a starting point. Come back to this.
+
+$r > ɾ / [+syl] __ $unlong,syllable final trill > tap
+
+$ɾ > r / __ {r; ɾ} $(above change applied to all consonants so we revert it before r. "r r" for us = "long r" for hartman)
+
+∅ > j / [+syl,-back] __ [+syl,+back] $ "antihiatus"
+
+{ɛ; ˈɛ; ˌɛ; e; ˌe; ˈe} > {e; ˈe; ˌe; i; ˌi; ˈi} / __ j $front raising
+
+$DiaCLESp fix C.2.D g/ɣ iotation ("velar yod early") doesn't apply to ɣʷ/gʷ [CM] (trivial) -- [-round] added to input.
+[+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+nas] $ velar yod early
+[+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+lat]
+$[+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+son]
+
+[+nas,+cor] > ɲ / j __ $ nasal palatal
+
+[+nas,+cor] > ɲ / __ j $ nasal palatal (combine?)
+
+[+lat] > ʎ / j __ $ lateral palatalization (combine with nasal?) $(62) Has desired effect. Gemination mismatch in some forms but rule is good.
+
+[+lat] > ʎ / __ j $ lateral palatalization (combine?) $(63) Good but see above.
+
+l > ∅ / __ ʎ $ lateral palatalization (double check to make sure that there isn't another rule that is bled)
+l > ∅ / __ ɲ $ DiaCLESp Claude fix 2 (Nov 30 2026): lateral absorbed before a palatal nasal, parallel to l > ∅ / __ ʎ above. balneum > baño, balneare > bañar, balneolum > bañuelo.
+
+[-cons,-lo,αround,-syl] > ∅ / __ [-lo,+syl,αround] $ synalepha, "glide absorbed by homorganic vowel" $(64) works on forms in our cascade, however all cases are ee/oo - no je/wo. according to rule spec that would work as well though.
+
+[-cont,-son] > [αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] / __ [-son,+cons,αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] $ total consonant assimilation $(65) $FIXED EC 4/25...used to miss bk, tts, dβ, and many others !NEEDS ADJUSTED - underspecified in current form, misses bk, tts, dβ, and many others 
+
+[+nas] > [βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi] / __ [+nas,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi] $ total consonant assimilation $(66) currently no etyma effected but this part should work adequately.
+
+$ʎ > l / [+cons,+voi] __ $ lambda_ell $(67) no effect on casc but should work based on formulation
+
+$[+syl,αhi,βlo,ɣfront,θback,ðround,χtense,ʎlong,ʃstres,ɸprim,Atense] ɾ > ɾ [+syl,-cons,-cor,αhi,βlo,ɣfront,θback,ðround,χtense,ʎlong,ʃstres,ɸprim,Atense] / __ # $ final metathesis $(68) No effect - !Come back to this one. Most likely works but investigate
+
+${e r; o r} > {r e; r o} / __ #
+
+e r > r e / __ # $ TODO come back to this, o r > ro often wrong because of -or suffix, which could be analogy as well 
+
+$DiaCLESp addition A.2.1: ŋɡ > n̪n̪ between front vowels, with posterior followed by coronal (ringīre > reñir, quīngentōs > quinientos; altho not in data also cingere tingere stringere etc. Not gingīva, verecundia etc.) 
+[+nas,-lab] ɡ > n̪ n̪ / [+front] __ [+front] [+cor]
+
+∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back] $ ongliding $(69) !Hartman's system does not have this occurring before /a/ - in other words his symbol defs are different.
+∅ > j / @ [+cons,-cont,+back,-voi] __ [+syl,-back] $ ongliding for cases of non initial kw i, ex. kokwere, torkwere
+
+{t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j $"affrication". Combination of the two below, generously including the aspirates of t and k. $(70) Works. 
+
+    $[-cont,+cor] > [-ant,+distr,+delrel,+hi,+strid] / __ [-cons,-syl,+hi,+front] $dental affrication
+
+    $[-cont,+back] > [-ant,+distr,-back,+cor,+delrel,+hi,+strid] / __ [-cons,-syl,+hi,+front] $ velar affrication,affrication rules may not be accurate to original phono
+
+{ɡ; ɣ} > {ɡʷ; ɣʷ} / w __ $progressive rounding $(71) Works. Could remove the gamma portions.
+
+[-syl,-cons,+hi,+round] > ∅ / __ [+round,+cons] $ recurrent rule,waw absorption $(72) Fixed to specifically apply to consonants.
+
+[-syl,-cons,+hi,+round] > ∅ / [+round,+cons] __ $ recurrent rule,waw absorption $(73) Fixed. No effect (reasonable)
+
+[-syl,-cons,+front] > ∅ / [+hi,+front,+syl] __ $ yod absorption, testing ij > j
+
+[-syl,-cons,+hi,+front] > ∅ / {[+front,+cons];[+hi,+front]} __ $ recurrent rule,yod absorption $(74) Fixed. Note that tʃ counts as hi for Hartmann but not current symbolDefs for us. 
+
+[-syl,-cons,+hi,+front] > ∅ / __ {[+front,+cons];[+hi,+front]} $ recurrent rule,yod absorption $(75) Fixed. Note that tʃ counts as hi for Hartmann but not current symbolDefs. 
+
+
+$DiaCLESp fix A.3.3 ɣʷ > v. Bleeds what would otherwise be passage to ɣ due to labiovelar unrounding. [CM]
+ɣʷ > v
+
+$unround, fixed. CM 10/22
+
+[-son,+round] > [-round,-lab] / __ [+syl,-lo]
+
+[-son,+round] > [-round,-lab] / # __ [+lo,-prim]
+
+$previous version commented out before. 
+
+$w > ∅ / [+cons,+back] __ [-lo,+syl,-stres] $[+cons] > [-round] / # __ [-lo,+syl,-stres] $ unround $(76) !No effect.
+
+$w > ∅ / [+cons,+back] __ [+syl,+front] $ unround $() Added to fully specify rule UNROUND. Will affect /a/ when it shouldn't - symb def differences.
+
+[+cons,+back,+voi,-cont] > ∅ / # __ [+lat] $ pl>ll early $(77) Fixed.
+
+$new glide metathesis rules follow (CM 10/13). Still curious that Hartmann has no examples with w yet clearly implied it should effect w with his "G:  ant (*) = back (*+1) «...»". 
+$Hartmann treats [ɾ] as cont...
+∅ > o̯ / [+syl] __ {[+ant];[-voi];[+cor,+cont];ɾ} w {[+back];[+hi]}  $ glide metathesis, beginning stage. Come back to this. Interestingly, hartman has no examples with /w/ -- just /j/.
+∅ > e̯ / [+syl] __ {[-voi];[+cor,+cont];ɾ} j {[+back];[+hi]}
+
+∅ > e̯ / [+syl] __ {[-voi];[+cor,+cont]} j {[+back];[+hi]}
+
+[-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons] ∅
+
+$old glide metathesis rules commented out below.
+$∅ > o̯ / [+syl] [+ant]__ [-syl,+back,-cons] [+syl,+back] $ glide metathesis $(78-86) !Come back to this. Interestingly, hartman has no examples with /w/ -- just /j/.
+
+$∅ > o̯ / [+syl] [-voi]__ [-syl,+back,-cons] [+syl,+back] $ glide metathesis
+
+$∅ > o̯ / [+syl] [+cor,+cons]__ [-syl,+back,-cons] [+syl,+back] $ glide metathesis
+
+$∅ > o̯ / [+syl] [+ant]__ [-syl,+back,-cons] [+syl,+hi] $ glide metathesis
+
+$∅ > o̯ / [+syl] [-voi]__ [-syl,+back,-cons] [+syl,+hi] $ glide metathesis
+
+$∅ > o̯ / [+syl] [+cor,+cons]__ [-syl,+back,-cons] [+syl,+hi] $ glide metathesis
+
+$∅ > e̯ / [+syl] [-voi] __ [-syl,+front,-cons] $ glide metathesis
+
+$∅ > e̯ / [+syl] [-cor,-cons] __ [-syl,+front,-cons] $ glide metathesis
+
+$[-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons] ∅ $ glide metathesis
+
+[+round,+tense] > [+hi] / __ ɲ $ o-raising $(87) 
+
+$[+cons,-cont,+voi] > [+cont] $spirantization $(88) works.
+
+~Proto-Ibero-Romance
+$TODO may need to be moved back further. 
+
+$DiaCLESp insertion A.3.2 devoicing of d͡ʒ in clusters, bleeding dʒ > ʝ phenomena (hordeolum, virdia, verecundia, gaudium; gingiva, argilla; admordium). Bled by A.3.1 though.
+		$ verecundia > has both vergüenza and vergüeña... 
+			$formwith -ñ- may be loaned? -- Catalan vergonya, Aragonese vergüenya, Portuguese vergonha [Galician also has both a form with -ñ- and one with -nz-. Fala/Asturian has -nz-] 
+	$ not shared with Gallo-Romance or Aragonese: verecundia > Catalan vergonya, Aragonese vergüenya
+	$ seems only partially shared with Galician-Portuguese -- 
+		$ shared for hordeolum > Asturian arzol-in, Galician orizó
+		$ not shared for...
+			$ gaudium: Spanish goço and Asturian gociu vs Aragonese goyo, Old Galicain-Porrt goyo/goyvo > Port goivo ; 
+			$ gingiva > Port gengiva, Astur xenxiva; argilla  > Spanish arcilla vs ((if not loaned)) Port argila, Galician arxila; 
+d͡ʒ > t͡ʃ / [-syl] __
+
+d͡ʒ > ʝ $spirantization $(89) Should look like: (ko:gitˈɑ:ɾe:) koʤetˈɑɾe -> koʝetˈɑɾe. Rewritten with phones
+
+$New delete bdg rule to be more faithful to Hartman, old rule is as follows:
+	$[-son,+voi,-strid,-front,βlab] > ∅ / [-cons] __ [+syl,βlab] $ delete bdg (reformulated by KS) 
+$[-son,+voi,-strid,-hi,-ant] > ∅ / [-cons] __ [+syl,-round]
+$[-son,+voi,-strid,-hi,+cor] > ∅ / [-cons] __ [+syl,-round]
+$[-son,+voi,-strid,-hi,-ant] > ∅ / [-cons] __ [+syl,-hi]
+$[-son,+voi,-strid,-hi,+cor] > ∅ / [-cons] __ [+syl,-hi]
+$[-son,+voi,-strid,+back,-ant] > ∅ / [-cons] __ [+syl,-round]
+$[-son,+voi,-strid,+back,+cor] > ∅ / [-cons] __ [+syl,-round]
+$[-son,+voi,-strid,+back,-ant] > ∅ / [-cons] __ [+syl,-hi]
+$[-son,+voi,-strid,+back,+cor] > ∅ / [-cons] __ [+syl,-hi]
+$[-son,+voi,-strid,+ant,-cor,-hi] > ∅ / [-cons] __ [+syl,+round,+hi]
+$[-son,+voi,-strid,+back,+ant,] > ∅ / [-cons] __ [+syl,+round,+hi]
+
+$Diaclesp change 2/14 B.1.A -- Relocated gamma deletion to much earlier.
+
+$[-son,+voi, -front, -lab, -strid] > ∅ / [-cons] __ [+syl,-round]
+$[-son,+voi, -front, -lab, -strid] > ∅ / [-cons] __ [+syl,-hi] 
+
+d̪ > ∅ / [+syl,-hi,-lo] __ [+syl] $ Diaclesp chang C.1.B. -- broadened -- d/delta deleted before all vowels (Hartmann excluded before round vowels), with the condition that o cannot be in hiatus with a non mid vowel  
+d̪ > ∅ / [-cons,+hi] __ [-round,+syl]
+d̪ > ∅ / [-cons,+hi] __ [+hi,+syl]
+d̪ > ∅ / [-cons,+lo] __ [+hi,+syl]
+d̪ > ∅ / [-cons,+lo] __ [-round,+syl]
+
+[-son,+voi,+lab] > ∅ / [+front,+hi,-cons] __ [+back,+syl] $ delete beta/b in i __ Vback DiaCLESP change C.1.A. $DiaCLESp change C.1.G. : b-deletion broadened to cover v too. [CM] $1/29, only 4 words affected, are we missing any deletions?
+
+[-son,+voi,+lab] > ∅ / m __ [+back,+syl,-stres] $ delete beta/b/v in context mbɑ/mbo see: lumbum > lomo, plumbum > plomo, pɑlumbɑm > palomɑ, etc. $ DiaClesp change C.1.H.: b-deletion broadened to occur between m and back vowels
+
+$[-son,+voi,+lab] > ∅ / [-cons] __ [+syl,+hi,+round] $original Hartman rule
+
+[-son,+cont] > [+voi] / [-cons] __ [+son] $voicing part 1 $(97) good. CM 10/13 -- fixed for greater faithfulness. For stops, boicing happens only after proper vowels; for fricatives, it can happen after glides as well; explicit in the branching of D to F or G, and G representing the fricative condition. Continued in part 2 below.
+
+[-cont] > [+voi] / [+syl] __ [+son] $ voicing part 2 -- see above.
+
+
+$[+lat] > w / [+syl,+lo] __ [-cont] ɾ
+$[+lat] > w / [+syl,+lo] __ [-cont] [+syl,+front]
+$[+lat] > w / [+syl,+lo] __ [+nas]
+$[+lat] > j / [+round,-hi] __ [+cons] [+front,+syl]
+$[+lat] > j / [+round,-hi] __ [+cons] ɾ
+
+$[+syl,+round,+tense] > [+hi] / __ l [-son] $ metaphony in pulsare > pujar, dulke > dulθe, kultellum > kuchiʝo, sulkum > surko, etc.
+
+
+$[+lat] > w / [+lo] __ [-son] $ lateral vocalization after low vowels, e.g. talpo > tawpo. $(98) good. CM 11/9 -- fixed to align with span15.pho
+
+[+lat] > j / [+round,+tense] __ [-son,+cor,-front]$ lateral vocalization for molto > mojto type cases. KS 10/18: fixed -ll- case. CM 11/9 -- fixed to align with span15.pho
+
+
+[+front,+syl,-stres,+hi] > j / __ [+syl] $ syneresis_late $(101) !no context
+
+[+front,+syl,-stres] > j / __ [+syl,+back] $ syneresis_late $(102)
+
+[+front,+syl,-stres] > j / [+syl,+back] __ $ syneresis_late $(103)
+
+$b > v $ beta_vee $(104) definitely bled but works. Rule judged to be spurious DiaCLESp change D.2.
+
+[-cont,-son] > [αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] / __ [-son,+cons,αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] $ total consonant assimilation $(65) !NEEDS ADJUSTED - underspecified in current form, misses bk, tts, dβ, and many others 
+
+[+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+nas] $ velar yod late
+[+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+lat]
+[+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
+
+ɣ > ɡ
+
+[+front,+tense,+syl,-lo] > [+hi] / __ ([-syl])* ([+syl] ([-syl])*) [+hi,+front,-nas,-lat] [+syl,+back] $metaphony e. CM 10/8: fixed metaphony-e to one rule based on span15. OG version (bugged) is below. 
+$[+syl,+back] > [+hi,-lo] / [+front,+hi,-cons,-syl,-back] __ $ metaphony e agent j,named metaphony e,but seems to affect back vowels $(107) !come back to these
+$[+syl,+front,+tense] > [+hi] / __ ([-syl]) [+syl,+hi] $ metaphony e $(106) !come back to these
+
+[+syl,+round,+tense,+prim] > [+hi] / __ ([-syl])* ([+syl] ([-syl])*) [+cont,+hi,-back,-nas,-lat] {[+syl];[-son]} $metaphony o. CM 10/8: fixed metaphony-o to one rule based on span15. Evidently nasals and laterals aren't continuants for Hartmann. The offline version uses [-cons] rather than [+cont] but the online version is evidently operating based on continuancy not nonconsonantality (nor sonorance: [ʝ] is a trigger.). OG version commented out below.
+$[+syl,+round,-hi,-lo,+tense] > [+hi] / __ j {[-son];[+nas]}
+
+$[+syl,+round,+tense] > [+hi,-lo] / __ ([-syl])* [+hi,+syl] $ metaphony o $(108) !come back to these
+$[+syl] > [-lo] / j __ [-son] $ metaphony o agent j,nothing indicating target is o $(109) !come back to these
+
+[+syl,-tense] > [+tense] / __ (@) (@) [+hi,+front] $ low raising,palatal can be 1st 2nd or 3rd phoneme following $(110) good - added below
+
+[+syl,-tense] > [+tense] / __ (@) (@) [-cons,-syl] $ low raising,glide can be 1st 2nd or 3rd phoneme following
+
+[+front,+syl] > [+hi] / [+syl] [+voi,+hi,+front,+cont,-son] __ $ progressive raising (e>i / V ʝ __ ) $(111) Fixed. Context is / V ʝ __ 
+
+∅ > e / [-tense,+prim] __ $diphthongization (part a)
+[-tense,+prim] e > [+tense,+hi,-syl] [+prim] $diphthongization (part b)
+
+$[-tense] ∅ > [+tense,+hi,-syl] e $!test this
+
+ʝ > ∅ / # __ [+syl,-prim,+front] $recurrent, palatal deletion $(118) all good
+
+ʝ > ∅ / [+lat] __ [+syl,+front] $recurrent, palatal deletion
+
+ʝ > ∅ / [+lat] __ [+syl,+front] $recurrent, palatal deletion
+
+$ʝ > ∅ / [+syl,-round] __ [+syl] $recurrent rule,palatal deletion
+$DiaCLESp change C.3.A 5-30 ʝ deletion (formerly blocked before round vowels) is now blocked between back vowels. 
+ʝ > ∅ / [+syl] __ [+syl,-back] 
+ʝ > ∅ / [+syl,-back] __ [+syl]
+
+$DiaCLESp change C.1.C. Broadened context of modern syneresis from [-prim] to [-stres]
+[+hi,-stres,+syl] > [-syl] / __ [+syl] $recurrent, modern syneresis -- DiaCLESp change C.1.C.
+[+hi,-stres,+syl] > [-syl] / [+syl] __ $recurrent,modern syneresis DiaCLESp change C.1.C.
+
+$Spanish loses secondary stress sometime after here
+
+[+lat] > ʎ / [-son] __ [-round] $lambdacism
+
+$b > p / [-voi] ([+son,+cons]) [+hi,+syl] __ [+lat] $ b to p before 
+
+l > ʎ / p __ $palatalization of l after p DiaCLESp Change C.1.E.
+
+ʎ > l / p __ [+round,+prim] m $send lambda back to l before round vowel and m. Accounts for pluma and plomo. DiaCLESp Change A.1.2.
+
+
+$DiaCLESp change B.1.D. obstruent degemination rules moved to just before Old Spanish. [CM]
+[-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] $ degemination. Hartman's rule is meant to apply to all consonants except /r/, but this rule could apply if the environment was available. As of 5/31 per B.1.D, only obstruents. 
+
+$part of phi rules TODO mark. 
+f > ɸ / __ {[+syl];[+son,+front,-syl]}
+
+$DiaCLESp fix A.2.3: ɸ > p / m __   just before Old Spanish -- [CM]
+ɸ > p / [+nas] __
+
+$DiaCLESp fix A.3.5: V (B) F/V/ɸ L clusters to ɸʎ (part of phi rules), except for bl (-pl- has gone to -bl) [CM]
+[+lab,-son] [+lab,-son] [+lat] > ɸ ʎ / [-cons] __ [+syl]
+[+lab,+cont,-son] [+lat] > ɸ ʎ / [-cons] __ [+syl]
+
+$part of phi rules proposal. TODO MARK IN FIXES LOG
+ʎ > l / # [+lab,-strid,-voi] __ [+lo,+syl] [+front,-syl] 
+
+$DiaCLESp fix B.2.2. Moved postalveolar affricate to alveolar shift to after lambda re-coronalization. The former counterbleeds the latter. [CM]
+{t͡ʃ;d͡ʒ} > {t͡s;d͡z} $[+strid,-cont] > [-hi,+ant] $ dentalization $(100) rule does not work with our layout - using disjunction
+
+∅ > e / # __ [+strid,+cont,+ant,-lab] [-cont,-delrel] $ prothesis
+
+~Old Spanish
+
+[+lat] > w / [+syl,+lo] __ [-cont,+cor,-voi] {[+cons];[+syl,-lo];ˈɑ j} $lateral vocalization
+[+lat] > w / [+syl,+lo] __ [+lab,-cont] $lateral vocalization
+$[+lat] > w / [+syl,+lo] __ [+nas] 
+
+$v > b / __ (ɾ) [-cons] $ "betacism. DiaCLESp change C.2.E : betacism now only prevocoid (or -rV). Previously context free, but that counterbleeds unification of vl phenomena with phi aspiration. [CM]
+
+$previous version, prior to 5/30 -- [+lab,+cont,-voi] > h / __ [-cons] $ phi aspiration DiaCLESp change B.1.C., C.1.D.
+$  As of 5/30~31, C.3.B. phi-deletion broadened to include v too, with new unifying contexts. [CM] (5/30~31)
+${ɸ;v} > {h;h} / __ {[+son,+cont,-round] [+syl];[+syl]}
+
+v > hʷ / [+back,+syl] __ $ abracadabra syncope rule. Maybe it will work
+ɸ > h / __ {[+son,+cont,-round] [+syl];[+syl]}
+
+$ɸ > f $ phi_eff DiaCLESp change B.1.C.
+
+$h > ∅ $ h_deletion DiaCLESp change B.1.C.
+
+[-cons,-syl,+front] > [+cons,-son] / {[+syl]; #} __ [-cons] $recurrent,modern glide fortition 
+
+[+hi,+syl] > [-hi] / [+syl,+prim] (@)* ([-syl])* __ # $ final -i,-u > -e,-o in polysyllable. May need to double check if implementation here is as Hartman intended. 
+
+ʎ > d͡ʒ / [+syl] __  $ lateral affrication
+
+$[+son,+voi,-nas,-lat] > [-cont,-delrel] / [+nas] __ $recurrent rule, stopping *reformulated by KS and CM
+
+d͡ʒ > ʒ $j_y_merger, for dʒ
+
+ɟ > ʒ $ j_y merger for palatal stop. This is how Hartman has it, but it doesn't feel like the best way to do it. I believe the only Palatal stops that should exist by this point are from this persistent stopping, which hartman's system can easily accommodate but ours cannot. Could it be better to have a rule that changes ʝ into ʒ in the environments that it would become a stop (for DiaCLESP)? Come back to this.
+
+ʝ > ʒ / {#;[-syl]} __ [+round] $ j_y_merger, for ʝ
+
+$[+lat] > ʎ / [-son] __ $lambdacism
+
+$[+cons,-voi] > ∅ / # __ [+lat] $pl_ll_late
+
+[-voi,+cons] [+lat] > t͡ʃ / @ __ $ "cheismo" palatal lateral > tʃ . Examples manklya (mankʎa), amplyo (ampʎo) > mancha, ancho, but rules as such do not seem to explicitly reference palatality of the lateral or the prior ...nasal? (Nor is the nasal referenced in any sort of metadescription for the rule....)  
+
+
+
+
+
+$[-lo, +syl, -stres] > ∅ / [+prim] ([-cons])* (@) [+cons] __ [+cons] @ $syncope late, after primary stress. This rule is meant to trigger between two consonants in a non-final syllable that occurs after the primary stress.
+
+
+
+
+r > ɾ 
+
+ɾ ɾ > r $ trilling. TODO check this -- was missing in one version. 
+
+
+
+[-lo,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons] (-cons)* [+prim] @ $ syncope late, before primary stress. may be inexact. As of checking @ Aug 30 (CM) seems correct, except that Hartmann's rule has an unexpected side effect that is not mentioned in his documentation: apparent place assimilation in primary clusters (amdare > andare, βengare > βeŋgare) but not secondary ones (amedes > amdes, kwemede > kwemde). Since this is not stated it can be excluded for now (?). Perhaps reexamine (TODO). 11/01 (LF) Added @ to stop the o in laksos from being deleted. Hartman's cascade does not delete the vowel of the final syllable ever, so this is meant to capture that. (11/08 LF) separated into two rules for before and after the stress. This rule is meant to apply between consonants in the syllable immediately before the primary stress. Seems to work.
+
+
+{l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl] $ was originally: [+son,+cons,αnas] [+son,+cons,αnas] > [+hi,+front,αnas] ∅ $ geminate palatal,ll > ʎ nn > ɲ . TODO check this -- was apparently bled in first runthrough. Although in comments Hartmann says it  goes before a vowel "or glide" his rules do not actually have it happen before glides -- counterbleeding evident wrt words affected in obstruent degemination. However, that's now moved earlier. Non-obstruent remainder handled below. Testing moving this to before late syncope
+
+{l l;n̪ n̪;m m} > {l;n̪;m} $ testing moving this sonorant degemination before late syncope.
+
+
+
+[-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @ $ new posttonic late syncope rule, laterals and nasals
+
+[-lo,-hi,+syl,-stres] > ∅ / [+prim] ([-cons]) {[-cont];[+nas];[+lat]} [+cons] __ r [+syl]
+
+[-lo,-hi,+syl,-stres] > ∅ / [+prim] [+nas] __ [+nas]
+[-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] [+cons] __ n̪ e # $ DiaCLESp Claude fix 4a (Nov 30 2026): posttonic syncope in -Cine/-Cene proparoxytones after a consonant cluster (sanguinem, lendinem), which rule above misses because it allows only one consonant between stress and syncopated vowel.
+n̪ > ɾ / [+prim] [+cons] [-son,-cont] __ e # $ DiaCLESp Claude fix 4b (Nov 30 2026): the n newly brought into contact with a preceding stop dissimilates to ɾ (sangne > sangre, lendne > liendre), as n > ɾ after nasals/ɡ elsewhere in the cascade.
+$[-lo,-hi,+syl,-stres] > ∅ / [+prim] ([-cons])* [+son] [+cons,+voi] __ [+son] @ $ new posttonic late syncope rule. simplified (voiced cons, sonorant)
+
+$[-lo,-hi,+syl,-stres] > ∅ / [+prim] ([-cons])* [+son] [+cons] __ {[-son];[+nas]} @ $ new posttonic late syncope rule. simplified (voiced cons, sonorant)
+
+$[-lo,+syl,-stres] > ∅ / [+prim] ([-cons])* [-son] __ {[-son];[+nas]} @ $ syncope late, after primary stress (no r before or after) other
+
+$[-lo,+syl,-stres] > ∅ / [+prim] ([-cons])* [+nas] __ {[-son];[+nas]} @ $ syncope late, after primary stress (no r before or after)
+
+$[-lo,+syl,-stres,-hi] > ∅ / [+prim] ([+son]) [+son,+cons] __ [+cons] @ $ syncope late, after primary stress
+
+$[-lo,+syl,-stres] > ∅ / [+prim] ([-cons])* [+son,+cons] [-son] __ [+cons] @ $syncope late in the case of clusters
+
+ʎ > l / __ [-cor,+cons] $ lateral depalatalization, testing inserting this lateral depalatalization rule at all.
+
+r > ɾ / __ [+cons] 
+
+${l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl] $ was originally: [+son,+cons,αnas] [+son,+cons,αnas] > [+hi,+front,αnas] ∅ $ geminate palatal,ll > ʎ nn > ɲ . TODO check this -- was apparently bled in first runthrough. Although in comments Hartmann says it  goes before a vowel "or glide" his rules do not actually have it happen before glides -- counterbleeding evident wrt words affected in obstruent degemination. However, that's now moved earlier. Non-obstruent remainder handled below. Testing moving this to before late syncope
+
+${l l;n̪ n̪;m m} > {l;n̪;m} $ testing moving this sonorant degemination before late syncope.
+
+$ʎ > l / __ [-cor,+cons] $ lateral depalatalization, testing inserting this lateral depalatalization rule at all.
+
+
+hʷ > v
+
+${l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl] $ was originally: [+son,+cons,αnas] [+son,+cons,αnas] > [+hi,+front,αnas] ∅ $ geminate palatal,ll > ʎ nn > ɲ . TODO check this -- was apparently bled in first runthrough. Although in comments Hartmann says it  goes before a vowel "or glide" his rules do not actually have it happen before glides -- counterbleeding evident wrt words affected in obstruent degemination. However, that's now moved earlier. Non-obstruent remainder handled below.
+
+${l l;n̪ n̪;m m} > {l;n̪;m}
+
+ʎ > l / [+cons,+voi] __ $ lambda_ell. TODO may need further investigation -- is this supposed to work after m? 
+
+$part of phi rules proposal. TODO MARK IN FIXES LOG. TODO PHI REEXAMINE.
+[-voi,-strid,+lab] > k / __ ʎ
+
+[-cont,-voi] > ∅ / # __ ʎ $pl_ll_late. DiaCLESp change C.2.C. TODO PHI REEXAMINE.
+
+$[+lab,+cont,-voi] > h / __ [-cons] $ phi aspiration DiaCLESp change B.1.C., C.1.D. TODO PHI REEXAMINE. -- cmt'd out 5/31. Now redundant.
+
+ɸ > f $ phi_eff DiaCLESp change B.1.C.
+
+h > ∅ $ h_deletion DiaCLESp change B.1.C.
+
+[-cons,-syl,+front] > [+cons,-son] / {[+syl]; #} __ [-cons] $recurrent,modern glide fortition 
+
+$[-lo,+syl,-stres] > ∅ / @ [+cons] __ [+cons] (-syl)* [+prim] @ $ syncope late, before primary stress. may be inexact. As of checking @ Aug 30 (CM) seems correct, except that Hartmann's rule has an unexpected side effect that is not mentioned in his documentation: apparent place assimilation in primary clusters (amdare > andare, βengare > βeŋgare) but not secondary ones (amedes > amdes, kwemede > kwemde). Since this is not stated it can be excluded for now (?). Perhaps reexamine (TODO). 11/01 (LF) Added @ to stop the o in laksos from being deleted. Hartman's cascade does not delete the vowel of the final syllable ever, so this is meant to capture that. (11/08 LF) separated into two rules for before and after the stress. This rule is meant to apply between consonants in the syllable immediately before the primary stress. Seems to work.
+
+$[-lo, +syl, -stres] > ∅ / [+prim] (-prim)* (@) [+cons] __ [+cons] @ $syncope late, after primary stress. This rule is meant to trigger between two consonants in a non-final syllable that occurs after the primary stress.
+
+$Syncope late feeds hartman's persistent implosion rule, The earlier version of implosion is reinserted below. TODO - check if we need all of these implosion rules
+[+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+cons,-son] $implosion
+
+[+cons,-strid,αvoi] > ∅ / [+cons,-nas] __ [+cons,-son,αvoi] $implosion 
+
+[+cons,-strid,αvoi] > ∅ / [+cons,αvoi] __ [+cons,-son,-strid] $ implosion
+
+[+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi] $ implosion 
+
+[+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+nas] $implosion
+
+[+cons,-strid,αvoi] > ∅ / [+cons,-nas] __ [+nas,αvoi] $implosion
+
+[+cons,-strid,+cor,αvoi] > ∅ / [-nas,+cons,αvoi] __ [+lat] $implosion
+
+[+cons,-strid,+cor,αvoi] > ∅ / [-nas,+cons] __ [+lat,αvoi] $implosion
+
+[-son] > [-voi] / [-voi] __ $ progressive_voicing
+
+m > n̪ / __ d̪ $nasal assimilation
+
+{ɑ w;ɑ j;ˌɑ w; ˌɑ j; ˈɑ w; ˈɑ j} > {o w; e j; ˌo w; ˌe j; ˈo w; ˈe j} $ a coloring, rewritten with phones, was [+syl,+lo] > [-lo,αback] / __ [-cons,-syl,αback]
+
+[+cons,+lab] > w / __ [+back,+cons] $wawism_early. vocalization of syllable-final labial
+$metaphony_late. [+cons,-voi] > j . Seems vacuous. 
+
+$second occurrence of "glide metathesis" -- after wawisim early and before progressive hushing
+$new glide metathesis rules follow (CM 10/13). Still curious that Hartmann has no examples with w yet clearly implied it should effect w with his "G:  ant (*) = back (*+1) «...»". 
+∅ > o̯ / [+syl] __ {[+ant];[-voi];[+cor,+cont]} w {[+back];[+hi]}  $ glide metathesis, beginning stage. Come back to this. Interestingly, hartman has no examples with /w/ -- just /j/.
+∅ > e̯ / [+syl] __ {[-voi,-delrel];[+cor,+cont]} j {[+back];[+hi]}
+[-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons] ∅
+ 
+[-hi,-lo,+syl,+front] > [+hi] / j __ ʎ $ metaphony raise e between palatals, relocdated earlier
+
+[+hi,+front,+syl] j > [+long] ∅ $ glide absorption, Borja suggestion, intended to enable /iːkt̪/ > /it/
+
+{s;t̪} > {ʃ;t͡ʃ} / j __ [-cons] $ progressive hushing / palatalization. Formerly: [-voi,+cor] > [+hi,-ant,+strid,+delrel,+distr] / [+hi,+front,-syl,-cons] __ [-syl,-cons,+hi,+round] > ∅ / __ [+round]
+
+$CM 10/13: apparently the second recurrence of progressive rounding was missed -- unless this reflects the web version?
+{ɡ; ɣ} > {ɡʷ; ɣʷ} / w __ $progressive_rounding $(71) Works. Could remove the gamma portions. CM 10/13: apparently the second recurrence of "monophthong" was missed -- unless this reflects the web version? 
+[+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅ / __ (@)* [+syl] $ monophthongization of homorganic glides and vowels. (CM fixed 10/13)
+
+$CM 10/13: assert persistent rule -- unlong
+[+syl] > [-long] 
+[+syl,-prim,αhi,βback,ɣfront,ðlo,θround,ɸtense] > ∅ / [+syl,αhi,βback,ɣfront,ðlo,θround,ɸtense] __ $ Vowel coalescence. DiaCLESp change A.1.1 Inserted with unlong rule to fix cases such as d̪eˈed̪o for d̪ˈed̪o that are meant to be caught by the previous rule. Gets some wrong, such as the present tense forms of -eer verbs, but that is probably from analogy.
+
+[-syl,-cons,+hi,+round] > ∅ / __ [+round] $ recurrent rule,waw absorption. TODO check later in second runthrough -- currently bled. 
+
+${s;t̪} > {ʃ;t͡ʃ} / j __ $ progressive hushing / palatalization. Formerly: [-voi,+cor] > [+hi,-ant,+strid,+delrel,+distr] / [+hi,+front,-syl,-cons] __ [-syl,-cons,+hi,+round] > ∅ / __ [+round]
+
+$CM 10/13: apparently the second recurrence of progressive rounding was missed -- unless this reflects the web version?
+{ɡ; ɣ} > {ɡʷ; ɣʷ} / w __ $progressive_rounding $(71) Works. Could remove the gamma portions.
+
+$CM 10/13: apparently the second recurrence of "monophthong" was missed -- unless this reflects the web version? 
+[+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅ / __ (@) [+syl] $ monophthongization of homorganic glides and vowels. (CM fixed 10/13)
+
+$CM 10/13: assert persistent rule -- unlong
+[+syl] > [-long] 
+
+[-syl,-cons,+hi,+round] > ∅ / __ [+round] $ recurrent rule,waw absorption. TODO check later in second runthrough -- currently bled.
+[-syl,-cons,+hi,+round] > ∅ / __ [+round] $ recurrent rule,waw absorption. TODO check later in second runthrough -- currently bled. 
+
+[-syl,-cons,+hi,+round] > ∅ / [+round] __ $ recurrent rule,waw absorption. TODO check later in second runthrough -- currently bled. 
+
+[-syl,-cons,+hi,+front] > ∅ / {[+front,+cons];[+hi,+front]} __ $ recurrent rule,yod absorption $(74) Fixed. Note that tʃ counts as hi for Hartmann but not current symbolDefs for us. 
+
+[-syl,-cons,+hi,+front] > ∅ / __ {[+front,+cons];[+hi,+front]} $ recurrent rule,yod absorption $(75) Fixed. Note that tʃ counts as hi for Hartmann but not current symbolDefs. 
+
+
+$apparently this (ew_iw) was errantly placed before progressive_hushing -- unless that reflects the online version? 
+[+syl,-back,+tense,-stres,-lo] > [+hi] / __ [+hi,+round] $ ew_iw
+
+d̪ n̪ > n̪ d̪ $sonorant metathesis
+
+d̪ m > m d̪ $sonorant metathesis. 
+
+d̪ l > l d̪ $sonorant metathesis. This one may be vacuous (was for Hartmann's OG set.) 
+
+t̪ n̪ > n̪ t̪ $sonorant metathesis. This one may be vacuous (was for Hartmann's OG set.) 
+
+t̪ l > l t̪ $sonorant metathesis. This one may be vacuous (was for Hartmann's OG set.) 
+
+ð l > l ð $sonorant metathesis. This one may be vacuous (was for Hartmann's OG set.) 
+
+ð n̪ > n̪ ð $sonorant metathesis. This one may be vacuous (was for Hartmann's OG set.) 
+
+[+syl,-lo,αstres,βprim,ɣhi,+back] [-cons,-syl,+hi] > [-syl,+hi] [+syl,αstres,βprim,ɣhi] / __ @ $[-cons,-syl] > [+syl,αhi,βstres] / [+syl,-lo,αhi,βstres] __ $ renucleation, oj, iw, uj > we, ju, wi. May need to prevent it from happening to /ej/ and /ow/? DiaCLESp change C.2.B. -- changed to exclude word final cases
+
+${ˈo j; ˈi w; ˈu j; o j; i w; u j; ˌo j; ˌi w; ˌu j} > {w ˈe; j ˈu; w ˈi; w e; j u; w i; ˌo j; ˌi w; ˌu j}
+
+$[+syl] > [-syl] / __ [+syl,-cons] $renucleation,meant to be one rule that happens at the same time. TODO suppressed (CM) @Aug 30, as this appears unnecessary and has bad side effects -- was there a copy-paste here?
+ 
+$[+cons,-cont,+voi] > [+cont] $spirantization. TODO check later in second runthrough -- currently bled. 
+
+[+hi,-back,+delrel] > [-strid,-delrel] $spirantization. TODO check later in second runthrough -- currently bled. 
+
+[-hi,-stres] [+hi,+stres,αprim] > [+stres,αprim] [-stres] $ restress
+ 
+[+syl,-lo,-hi] > [+hi] / __ {[-syl,+son];[-syl,+voi,-cont]} [-cons,-syl] $raising by diphthong (metaphony)
+
+{kʷ;ɡʷ} > {k w; ɡ w}
+
+v > b / __ (ɾ) [-cons] $ "betacism. DiaCLESp change C.2.E : betacism now only prevocoid (or -rV). Previously context free, but that counterbleeds unification of vl phenomena with phi aspiration. [CM]. Testing betacism later to see if it helps metaphony. 
+
+$[+syl,-lo,-prim] > [+hi] / __ [-syl,alab,+voi] ([alab])* [-cons,-syl] $raising_by_diphthong extra effect on unstressed vowels two Cs away from glide, need to reformulate this one. More data could help
+
+[+syl,+hi] > [-hi] / __ ([+cons]) ([+cons]) [+hi,+front,+syl] $ vecino. vowel dissimilation. CM (@Aug31) apparently also effects /u/, not just /i/. 
+
+[-son] > ∅ / __ [+delrel] $ affricate reduction
+
+[-son] > ∅ / [+delrel] __ $ affricate reduction
+
+e > ∅ / [+syl] {[+cor,+ant,-cont,+voi];ɾ;[+lat,+ant];[+nas,+cor,+ant];[+strid,-front]} __ # $ apocope,"Delete final /e/ after an intervocalic,coronal,and delayed-release (whether obstruent,nasal,lateral,flap) consonant". CM @Aug30:  Although his documentation says "delayed-release", the actual behavior of this rule deletes -e after ɾ, ð, l -- as well as dz, ts -- so coronal sonorants, tap ɾ, and alveolar affricates, it seems. Previous form [+syl,-lo,-hi] > ∅ / [+syl] [+cons,+cor,+delrel] __ # DiaCLESp Claude fix 5 (Nov 30 2026): coronal-stop context restricted to [+voi] so -e is kept after t̪, which at this point only continues an original geminate/cluster (siete < septem; cf. leche, noche, parte).
+
+$ð > j / [+hi] __ [-son] $ dental vocalization, tridgo case. CM note @Aug31: consider removal in DiaCLESp, this seems to be a lexical rule. DiaCLESp change D.3. deleted the rule to avoid overfitting.
+
+$ð > j / [-hi] __ [+nas] $ dental vocalization, peine case (which does not actually work within Hartman's cascade, but attributed as such). CM note @Aug31: consider removal in DiaCLESp, this seems to be a lexical rule (which doesn't even work for its only target word as it seems to be bled anyways. DiaCLESp change D.3. deleted the rule to avoid overfitting.
+
+[+round,-syl,-cons] > ∅ / [+lab] [+son,+cons] __ [+syl] $ waw expulsion 
+
+$ɸ > h / __ [-cons] $ phi aspiration TODO fix this rule. It is likely -cons, but messes up a lot of things
+
+$ɸ > [+strid] $ phi_eff
+
+h > ∅ $ h_deletion
+
+$[+syl,+front,-lo] > [+hi] / [-syl,+front,-lo] __ [+hi,+front] $bilateral raising. CM note @Aug31: this is not supposed to target /a/ because apparently Hartmann is treating it as +back. Fixed to dodge lo as this was causing an error not in Hartmann. TODO also, largely bled in first runthrough -- check again in second.
+
+$[+syl,+front,-lo] > [+hi] / [-cons,-syl,+front,-lo] __ [-ant] [+cons] $bilateral raising. CM note @Aug31: this is not supposed to target /a/ because apparently Hartmann is treating it as +back. Fixed to dodge lo as this was causing an error not in Hartmann. TODO largely bled in first runthrough -- check again in second.
+
+[-syl,-cons,+hi,+front] > ∅ / {[+front,+cons];[+hi,+front]} __ $ recurrent rule,yod absorption $(74) Fixed. Note that tʃ counts as hi for Hartmann but not current symbolDefs for us. 
+
+[-syl,-cons,+hi,+front] > ∅ / __ {[+front,+cons];[+hi,+front]} $ recurrent rule,yod absorption $(75) Fixed. Note that tʃ counts as hi for Hartmann but not current symbolDefs. 
+
+
+[+lab,-son] > w / __ [-son] $wawism_late
+
+w > ∅ / [+round,+syl] __ $ back monophthongization (+round so we don't apply on low-back vowel.) added to account for Hartman's persistent rules. 
+
+n̪ > ɾ / [+nas,-cor] __ $ recurrent rule, nasal dissimilation. TODO seems good but currently this rule is bled for most of its domain so check again. 
+
+n̪ > ɾ /ɡ __
+
+n̪ ɾ > ɾ n̪ / [+prim] __ $ DiaCLESp Claude fix 3 (Nov 30 2026): posttonic metathesis of n'r > rn (tenerum > tierno, generum > yerno, Veneris > viernes), applying before epenthetic d. Pretonic n'r (cineráta > cendrada) and futures still get epenthesis.
+{m;n̪;l} > {m b;n̪ d̪;l d̪} / __ [+cor,+son,-lat,-nas] $epenthetic b d -- occurs before r, ɾ; old version: [+son,+cons,αcor,βant,ɣdistr,θlab] > [+son,+cons,αcor,βant,ɣdistr,θlab] [+cons,+voi,-cont,αcor,βant,ɣdistr,θlab]  / __ [-nas,-lat,+son] 
+
+m > n̪ / __ [+cor,+cons] $ nasal assimilation. This seems to be the only context where the rule applies again. Maybe refine
+
+$[+hi,+stres] [-hi,-stres] > [-stres] [+stres] $ restress -- CM(@Aug31) -- was this rule inserted by accident here? It has no effect currently and has already been realized.
+
+[+strid,+ant,+delrel] > [+cont,+distr] $deaffrication
+
+[+strid] > [-voi] $ unvoice,the great sibilant merger
+
+$[-son,+cor,+ant] > [+strid,+cont,-distr] / __ [-son] $ "azgo" (Seems to only have affected one morpheme -adgo which is not in lexicon? Investigate.) (However ,this had to be changed from the default direct translation of his features use dodesnțt capture hat, apparently, ʃ is not targeted by "+obstr +cor". Also bizarre that he had +delrel... anyhow.) TODO look at this again. TODO also -- it apparently effects /t/ as well? That is probably not intended but is it too generous to attribute removal of this to Hartmann? 
+
+s̪ > s / __ [-son]
+
+~Middle Spanish
+
+ʃ > x $ palatal velarization
+
+$(see below for reformulation) [+strid,+cor,+ant] > [-strid,-distr] / __ [-cons] $ interdental
+
+$s̪ > θ / __ [-cons] $ interdental - attempting to reformulate while staying faithful
+
+s̪ > θ $part two of interdental reformulation?
+
+$s > z / [-cons] __ [+cons,+voi] $regressive_voicing -- s aspect. 
+
+$[-voi] > [+voi] / [-cons] __ l $ regressive voicing, before /l/-- non /s/ aspect
+
+$[-son] > [αvoi] / [-cons] __ [-cont,αvoi] $regressive voicing, assimilation aspect (for non-/s/). Commented out 10/25. Seems to be a synchronic change.
+
+$[+front,-hi,-lo] > [+hi] / __ [+cons,+front] @ $ e>i before palatals and postalveolar. TODO revise, also may be analogy
+
+$kʷ > k w $ "q bisegmental",comment in span15.pho asking "why?"; original format: [+cons,+round,-voi,-cont] > [-round] w . CM @Aug31 - suppressed. No reason for this.
+
+ɾ > r / # __ $ initial trill. CM @Aug31 -- weirdly this semes to by accident effect #fr initials in Hartmann's Phono output but I don't think this is intended, nor desired, so let's not put it in. As of present this appears to bled -- reexamine.
+ɾ > l / [+prim] ([-syl]) {r;ɾ} ([-syl])* [+syl,-stres] __ # $ DiaCLESp Claude fix 1a (Nov 30 2026): liquid dissimilation r...r > r...l in final unstressed syllable (carcerem > cárcel, marmor > mármol, arborem > árbol, stercorem > estiércol).
+ɾ > l / # r [+prim] ([-syl]) __ [+syl] # $ DiaCLESp Claude fix 1b (Nov 30 2026): same dissimilation after initial r- (roborem > roble, rarum > ralo).
+
+[-prim] > [-stres] $ Deletion of secondary stress. TODO - Move back in the cascade
+ʎ > ʝ $Yeismo. Relatively modern change not reflected in Hartmann's rules but which is apparent in most modern Spanish.
+
+$ŋ > n̪ $ Nasal merger. TODO - move back in the cascade or fix the rule that creates these nasals originally

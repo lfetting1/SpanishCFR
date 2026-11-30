@@ -1,25 +1,21 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 239:
-#fˌiksikˈɑːre# >>> *#eskˈɑɾ# ( GOLD : #fisɡˈɑɾ#) :
-f ˌi k s i k ˈɑː r e 
-Late Latin stage form : *#fˌiksikˈɑːre#
-*#fˌixsikˈɑːre# | 38 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#fˌixsikˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#fˌixsikˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#fˌexsekˈɑːre# | 59 : [+syl,-long] > [-hi] 
-*#fˌexsekˈɑre# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#fˌexsekˈɑre#
-*#fˌexseɡˈɑre# | 123 : [-cont] > [+voi] / [+syl] __ [+son]
-*#fˌejseɡˈɑre# | 131 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
-*#ɸˌejseɡˈɑre# | 152 : f > ɸ / __ [+syl]
-Old Spanish stage form : *#ɸˌejseɡˈɑre#
-*#hˌejseɡˈɑre# | 166 : ɸ > h / __ [+syl]
-*#hˌejseɡˈɑɾe# | 176 : r > ɾ 
-*#hˌejsɡˈɑɾe# | 178 : [-lo,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons] ( [-cons] )* [+prim] @
-*#ˌejsɡˈɑɾe# | 193 : h > ∅ 
-*#ˌejskˈɑɾe# | 204 : [-son] > [-voi] / [-voi] __
-*#ˌeːskˈɑɾe# | 223 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
-*#ˌeskˈɑɾe# | 224 : [+syl] > [-long,-splng] 
-*#ˌeskˈɑɾ# | 255 : e > ∅ / [+syl] [+cor,+ant,-cont] __ #
-Middle Spanish stage form : *#ˌeskˈɑɾ#
-*#eskˈɑɾ# | 278 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#eskˈɑɾ#
+#fˈiːlium# >>> *#ˈixo# ( GOLD : #ˈixo#) :
+f ˈiː l i u m
+Late Latin stage form : *#fˈiːlium#
+*#fˈiːliu# | 34 : [+nas] > ∅ / [-stres] __ #
+*#fˈiːlju# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#fˈiːljo# | 59 : [+syl,-long] > [-hi] 
+*#fˈiljo# | 60 : [+syl] > [-long,-splng] 
+*#fˈiʎjo# | 71 : [+lat] > ʎ / __ j
+*#fˈiʎo# | 85 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#fˈiʎo#
+*#ɸˈiʎo# | 152 : f > ɸ / __ [+syl]
+Old Spanish stage form : *#ɸˈiʎo#
+*#hˈiʎo# | 166 : ɸ > h / __ [+syl]
+*#hˈid͡ʒo# | 170 : ʎ > d͡ʒ / [+syl] __
+*#hˈiʒo# | 171 : d͡ʒ > ʒ 
+*#ˈiʒo# | 193 : h > ∅ 
+*#ˈiʃo# | 273 : [+strid] > [-voi] 
+Middle Spanish stage form : *#ˈiʃo#
+*#ˈixo# | 275 : ʃ > x 
+Final form : *#ˈixo#

@@ -1,17 +1,20 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 507:
-#kompˌɑrˈɑːre# >>> *#kompɑɾˈɑɾ# ( GOLD : #kompɾˈɑɾ#) :
-k o m p ˌɑ r ˈɑː r e 
-*#kon̪pˌɑrˈɑːre# | 13 : [+nas] > n̪ / __ [+cons]
-*#kompˌɑrˈɑːre# | 14 : n̪ > m / __ [+lab,-round]
-Late Latin stage form : *#kompˌɑrˈɑːre#
-*#kompˌɑrˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#kɔmpˌɑrˈɑːrɛ# | 55 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
-*#kompˌɑrˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#kompˌɑrˈɑre# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#kompˌɑrˈɑre#
-Old Spanish stage form : *#kompˌɑrˈɑre#
-*#kompˌɑɾˈɑɾe# | 176 : r > ɾ 
-*#kompˌɑɾˈɑɾ# | 255 : e > ∅ / [+syl] [+cor,+ant,-cont] __ #
-Middle Spanish stage form : *#kompˌɑɾˈɑɾ#
-*#kompɑɾˈɑɾ# | 278 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#kompɑɾˈɑɾ#
+#kˈolliɡis# >>> *#kˈoxes# ( GOLD : #kˈoxes#) :
+k ˈo l l i ɡ i s 
+Late Latin stage form : *#kˈolliɡis#
+*#kˈolliis# | 43 : [+back,-cont,+voi] > ∅ / [+syl,-long] __ [+front]
+*#kˈolljis# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#kˈɔlljis# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#kˈɔlljes# | 59 : [+syl,-long] > [-hi] 
+*#kˈɔlʎjes# | 71 : [+lat] > ʎ / __ j
+*#kˈɔʎjes# | 72 : l > ∅ / __ ʎ
+*#kˈɔʎes# | 73 : [-cons,-lo,αround,-syl] > ∅ / __ [-lo,+syl,αround]
+Proto-Ibero-Romance stage form : *#kˈɔʎes#
+*#kˈoʎes# | 136 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
+Old Spanish stage form : *#kˈoʎes#
+*#kˈod͡ʒes# | 170 : ʎ > d͡ʒ / [+syl] __
+*#kˈoʒes# | 171 : d͡ʒ > ʒ 
+*#kˈoʃes# | 273 : [+strid] > [-voi] 
+Middle Spanish stage form : *#kˈoʃes#
+*#kˈoxes# | 275 : ʃ > x 
+Final form : *#kˈoxes#

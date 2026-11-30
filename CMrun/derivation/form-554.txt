@@ -1,17 +1,22 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 554:
-#kˌompˈɑn̪iɑm# >>> *#kompˈɑɲɑ# ( GOLD : #kompˈɑɲɑ#) :
-k ˌo m p ˈɑ n̪ i ɑ m 
-*#kˌon̪pˈɑn̪iɑm# | 13 : [+nas] > n̪ / __ [+cons]
-*#kˌompˈɑn̪iɑm# | 14 : n̪ > m / __ [+lab,-round]
-Late Latin stage form : *#kˌompˈɑn̪iɑm#
-*#kˌompˈɑn̪iɑ# | 34 : [+nas] > ∅ / [-stres] __ #
-*#kˌompˈɑn̪jɑ# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#kˌɔmpˈɑn̪jɑ# | 55 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
-*#kˌompˈɑn̪jɑ# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#kˌompˈɑɲjɑ# | 69 : [+nas,+cor] > ɲ / __ j
-*#kˌompˈɑɲɑ# | 85 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#kˌompˈɑɲɑ#
-Old Spanish stage form : *#kˌompˈɑɲɑ#
-Middle Spanish stage form : *#kˌompˈɑɲɑ#
-*#kompˈɑɲɑ# | 278 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#kompˈɑɲɑ#
+#kˌord̪ˈolium# >>> *#koɾd̪ˈoxo# ( GOLD : #koɾd̪ˈoxo#) :
+k ˌo r d̪ ˈo l i u m
+Late Latin stage form : *#kˌord̪ˈolium#
+*#kˌord̪ˈoliu# | 34 : [+nas] > ∅ / [-stres] __ #
+*#kˌord̪ˈolju# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#kˌɔrd̪ˈɔlju# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#kˌord̪ˈɔlju# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#kˌord̪ˈɔljo# | 59 : [+syl,-long] > [-hi] 
+*#kˌord̪ˈɔʎjo# | 71 : [+lat] > ʎ / __ j
+*#kˌord̪ˈɔʎo# | 85 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#kˌord̪ˈɔʎo#
+*#kˌord̪ˈoʎo# | 136 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
+Old Spanish stage form : *#kˌord̪ˈoʎo#
+*#kˌord̪ˈod͡ʒo# | 170 : ʎ > d͡ʒ / [+syl] __
+*#kˌord̪ˈoʒo# | 171 : d͡ʒ > ʒ 
+*#kˌoɾd̪ˈoʒo# | 176 : r > ɾ 
+*#kˌoɾd̪ˈoʃo# | 273 : [+strid] > [-voi] 
+Middle Spanish stage form : *#kˌoɾd̪ˈoʃo#
+*#kˌoɾd̪ˈoxo# | 275 : ʃ > x 
+*#koɾd̪ˈoxo# | 278 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#koɾd̪ˈoxo#

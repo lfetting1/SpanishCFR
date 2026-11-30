@@ -1,15 +1,18 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 1565:
-#ˌɑssˈuːmpt̪um# >>> *#ɑsˈun̪t̪o# ( GOLD : #ɑsˈun̪t̪o#) :
-ˌɑ s s ˈuː m p t̪ u m 
-*#ˌɑssˈuːmt̪um# | 8 : [+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi]
-*#ˌɑssˈuːn̪t̪um# | 13 : [+nas] > n̪ / __ [+cons]
-Late Latin stage form : *#ˌɑssˈuːn̪t̪um#
-*#ˌɑssˈuːn̪t̪u# | 34 : [+nas] > ∅ / [-stres] __ #
-*#ˌɑssˈuːn̪t̪o# | 59 : [+syl,-long] > [-hi] 
-*#ˌɑssˈun̪t̪o# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#ˌɑssˈun̪t̪o#
-*#ˌɑsˈun̪t̪o# | 151 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
-Old Spanish stage form : *#ˌɑsˈun̪t̪o#
-Middle Spanish stage form : *#ˌɑsˈun̪t̪o#
-*#ɑsˈun̪t̪o# | 278 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#ɑsˈun̪t̪o#
+#ˈɑːerem# >>> *#ˈeɾ# ( GOLD : #ˈɑjɾe#) :
+ˈɑː e r e m 
+Late Latin stage form : *#ˈɑːerem#
+*#ˈɑːere# | 34 : [+nas] > ∅ / [-stres] __ #
+*#ˈɑːɛrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ˈɑːere# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˈɑere# | 60 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#ˈɑere#
+*#ˈɑjre# | 127 : [+front,+syl,-stres] > j / [+syl,+back] __
+Old Spanish stage form : *#ˈɑjre#
+*#ˈɑjɾe# | 176 : r > ɾ 
+*#ˈejɾe# | 206 : {ɑ w;ɑ j;ˌɑ w;ˌɑ j;ˈɑ w;ˈɑ j} > {o w;e j;ˌo w;ˌe j;ˈo w;ˈe j} 
+*#ˈeːɾe# | 223 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
+*#ˈeɾe# | 224 : [+syl] > [-long,-splng] 
+*#ˈeɾ# | 255 : e > ∅ / [+syl] [+cor,+ant,-cont] __ #
+Middle Spanish stage form : *#ˈeɾ#
+Final form : *#ˈeɾ#

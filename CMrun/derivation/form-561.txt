@@ -1,17 +1,14 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 561:
-#kˌon̪t̪ˈempt̪um# >>> *#kon̪t̪ˈen̪t̪o# ( GOLD : #kon̪t̪ˈen̪t̪o#) :
-k ˌo n̪ t̪ ˈe m p t̪ u m 
-*#kˌon̪t̪ˈeːmpt̪um# | 3 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [-son] [-son]
-*#kˌon̪t̪ˈeːmt̪um# | 8 : [+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi]
-*#kˌon̪t̪ˈeːn̪t̪um# | 13 : [+nas] > n̪ / __ [+cons]
-Late Latin stage form : *#kˌon̪t̪ˈeːn̪t̪um#
-*#kˌon̪t̪ˈeːn̪t̪u# | 34 : [+nas] > ∅ / [-stres] __ #
-*#kˌɔn̪t̪ˈeːn̪t̪u# | 55 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
-*#kˌon̪t̪ˈeːn̪t̪u# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#kˌon̪t̪ˈeːn̪t̪o# | 59 : [+syl,-long] > [-hi] 
-*#kˌon̪t̪ˈen̪t̪o# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#kˌon̪t̪ˈen̪t̪o#
-Old Spanish stage form : *#kˌon̪t̪ˈen̪t̪o#
-Middle Spanish stage form : *#kˌon̪t̪ˈen̪t̪o#
-*#kon̪t̪ˈen̪t̪o# | 278 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#kon̪t̪ˈen̪t̪o#
+#kˌorˈoːn̪ɑm# >>> *#koɾˈon̪ɑ# ( GOLD : #koɾˈon̪ɑ#) :
+k ˌo r ˈoː n̪ ɑ m
+Late Latin stage form : *#kˌorˈoːn̪ɑm#
+*#kˌorˈoːn̪ɑ# | 34 : [+nas] > ∅ / [-stres] __ #
+*#kˌɔrˈoːn̪ɑ# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#kˌorˈoːn̪ɑ# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#kˌorˈon̪ɑ# | 60 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#kˌorˈon̪ɑ#
+Old Spanish stage form : *#kˌorˈon̪ɑ#
+*#kˌoɾˈon̪ɑ# | 176 : r > ɾ 
+Middle Spanish stage form : *#kˌoɾˈon̪ɑ#
+*#koɾˈon̪ɑ# | 278 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#koɾˈon̪ɑ#

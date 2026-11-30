@@ -1,16 +1,21 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 562:
-#kˌon̪t̪ˌin̪ˈeːre# >>> *#kon̪t̪en̪ˈeɾ# ( GOLD : #kon̪t̪en̪ˈeɾ#) :
-k ˌo n̪ t̪ ˌi n̪ ˈeː r e 
-Late Latin stage form : *#kˌon̪t̪ˌin̪ˈeːre#
-*#kˌon̪t̪ˌin̪ˈeːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#kˌɔn̪t̪ˌin̪ˈeːrɛ# | 55 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
-*#kˌon̪t̪ˌin̪ˈeːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#kˌon̪t̪ˌen̪ˈeːre# | 59 : [+syl,-long] > [-hi] 
-*#kˌon̪t̪ˌen̪ˈere# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#kˌon̪t̪ˌen̪ˈere#
-Old Spanish stage form : *#kˌon̪t̪ˌen̪ˈere#
-*#kˌon̪t̪ˌen̪ˈeɾe# | 176 : r > ɾ 
-*#kˌon̪t̪ˌen̪ˈeɾ# | 255 : e > ∅ / [+syl] [+cor,+ant,-cont] __ #
-Middle Spanish stage form : *#kˌon̪t̪ˌen̪ˈeɾ#
-*#kon̪t̪en̪ˈeɾ# | 278 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#kon̪t̪en̪ˈeɾ#
+#kˌorred̪ˈɑːre# >>> *#kwerˈɑɾ# ( GOLD : #koreˈɑɾ#) :
+k ˌo r r e d̪ ˈɑː r e
+Late Latin stage form : *#kˌorred̪ˈɑːre#
+*#kˌorrɛd̪ˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#kˌɔrrɛd̪ˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#kˌorred̪ˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#kˌorred̪ˈɑre# | 60 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#kˌorred̪ˈɑre#
+*#kˌorreˈɑre# | 115 : d̪ > ∅ / [+syl,-hi,-lo] __ [+syl]
+*#kˌorrjˈɑre# | 126 : [+front,+syl,-stres] > j / __ [+syl,+back]
+Old Spanish stage form : *#kˌorrjˈɑre#
+*#kˌoɾɾjˈɑɾe# | 176 : r > ɾ 
+*#kˌorjˈɑɾe# | 177 : ɾ ɾ > r 
+*#kˌoe̯rjˈɑɾe# | 216 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
+*#kˌojrˈɑɾe# | 218 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
+*#kwˌerˈɑɾe# | 245 : [+syl,-lo,αstres,βprim,ɣhi,+back] [-cons,-syl,+hi] > [-syl,+hi,0stres,0prim] [+syl,αstres,βprim,ɣhi,+son]/ __ @
+*#kwˌerˈɑɾ# | 255 : e > ∅ / [+syl] [+cor,+ant,-cont] __ #
+Middle Spanish stage form : *#kwˌerˈɑɾ#
+*#kwerˈɑɾ# | 278 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#kwerˈɑɾ#

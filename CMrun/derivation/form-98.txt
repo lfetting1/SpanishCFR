@@ -1,18 +1,19 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 98:
-#d̪ˌeːsˈert̪um# >>> *#d̪esjˈeɾt̪o# ( GOLD : #d̪esjˈeɾt̪o#) :
-d̪ ˌeː s ˈe r t̪ u m 
-Late Latin stage form : *#d̪ˌeːsˈert̪um#
-*#d̪ˌeːsˈert̪u# | 34 : [+nas] > ∅ / [-stres] __ #
-*#d̪ˌeːsˈɛrt̪u# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#d̪ˌeːsˈɛrt̪o# | 59 : [+syl,-long] > [-hi] 
-*#d̪ˌesˈɛrt̪o# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#d̪ˌesˈɛrt̪o#
-*#d̪ˌezˈɛrt̪o# | 122 : [-son,+cont] > [+voi] / [-cons] __ [+son]
-*#d̪ˌezˈɛert̪o# | 139 : ∅ > e / [-tense,+prim] __
-*#d̪ˌezjˈert̪o# | 140 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-Old Spanish stage form : *#d̪ˌezjˈert̪o#
-*#d̪ˌezjˈeɾt̪o# | 176 : r > ɾ 
-*#d̪ˌesjˈeɾt̪o# | 273 : [+strid] > [-voi] 
-Middle Spanish stage form : *#d̪ˌesjˈeɾt̪o#
-*#d̪esjˈeɾt̪o# | 278 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#d̪esjˈeɾt̪o#
+#d̪ˌeːspˈekt̪um# >>> *#d̪espˈet͡ʃo# ( GOLD : #d̪espˈet͡ʃo#) :
+d̪ ˌeː s p ˈe k t̪ u m 
+Late Latin stage form : *#d̪ˌeːspˈekt̪um#
+*#d̪ˌeːspˈekt̪u# | 34 : [+nas] > ∅ / [-stres] __ #
+*#d̪ˌeːspˈext̪u# | 38 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
+*#d̪ˌeːspˈɛxt̪u# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#d̪ˌeːspˈɛxt̪o# | 59 : [+syl,-long] > [-hi] 
+*#d̪ˌespˈɛxt̪o# | 60 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#d̪ˌespˈɛxt̪o#
+*#d̪ˌespˈɛjt̪o# | 131 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
+*#d̪ˌespˈejt̪o# | 136 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
+Old Spanish stage form : *#d̪ˌespˈejt̪o#
+*#d̪ˌespˈejt͡ʃo# | 221 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
+*#d̪ˌespˈeːt͡ʃo# | 223 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
+*#d̪ˌespˈet͡ʃo# | 224 : [+syl] > [-long,-splng] 
+Middle Spanish stage form : *#d̪ˌespˈet͡ʃo#
+*#d̪espˈet͡ʃo# | 278 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#d̪espˈet͡ʃo#
