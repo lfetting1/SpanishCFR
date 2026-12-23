@@ -71,6 +71,7 @@ r > s / __ s
 [+lat] > ʎ / j __
 [+lat] > ʎ / __ j
 l > ∅ / __ ʎ
+l > ∅ / __ ɲ
 [-cons,-lo,αround,-syl] > ∅ / __ [-lo,+syl,αround]
 [-cont,-son] > [αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] / __ [-son,+cons,αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround]
 [+nas] > [βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi] / __ [+nas,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi]
@@ -184,6 +185,8 @@ r > ɾ
 [-lo,-hi,+syl,-stres] > ∅ / [+prim] ( [-cons] ) [+nas] [+cons] __ r [+syl]
 [-lo,-hi,+syl,-stres] > ∅ / [+prim] ( [-cons] ) [+lat] [+cons] __ r [+syl]
 [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+nas] __ [+nas]
+[-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] [+cons] __ n̪ e #
+n̪ > ɾ / [+prim] [+cons] [-son,-cont] __ e #
 ʎ > l / __ [-cor,+cons]
 r > ɾ / __ [+cons]
 hʷ > v 
@@ -253,7 +256,7 @@ v > b / __ ( ɾ ) [-cons]
 [+syl,+hi] > [-hi] / __ ( [+cons] ) ( [+cons] ) [+hi,+front,+syl]
 [-son] > ∅ / __ [+delrel]
 [-son] > ∅ / [+delrel] __
-e > ∅ / [+syl] [+cor,+ant,-cont] __ #
+e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
 e > ∅ / [+syl] ɾ __ #
 e > ∅ / [+syl] [+lat,+ant] __ #
 e > ∅ / [+syl] [+nas,+cor,+ant] __ #
@@ -268,6 +271,7 @@ h > ∅
 w > ∅ / [+round,+syl] __
 n̪ > ɾ / [+nas,-cor] __
 n̪ > ɾ / ɡ __
+n̪ ɾ > ɾ n̪ / [+prim] __
 {m;n̪;l} > {m b;n̪ d̪;l d̪} / __ [+cor,+son,-lat,-nas]
 m > n̪ / __ [+cor,+cons]
 [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
@@ -276,5 +280,8 @@ s̪ > s / __ [-son]
 ʃ > x 
 s̪ > θ 
 ɾ > r / # __
+ɾ > l / [+prim] ( [-syl] ) r ( [-syl] )* [+syl,-stres] __ #
+ɾ > l / [+prim] ( [-syl] ) ɾ ( [-syl] )* [+syl,-stres] __ #
+ɾ > l / # r [+prim] ( [-syl] ) __ [+syl] #
 [-prim] > [-stres,-prim,+syl,+son] 
 ʎ > ʝ 
