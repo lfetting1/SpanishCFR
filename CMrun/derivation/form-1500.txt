@@ -1,22 +1,16 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 1500:
-#ˌɑppˌɑrˈikulum# >>> *#ɑpɑɾˈexo# ( GOLD : #ɑpɑɾˈexo#) :
-ˌɑ p p ˌɑ r ˈi k u l u m 
-Late Latin stage form : *#ˌɑppˌɑrˈikulum#
-*#ˌɑppˌɑrˈiklum# | 27 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [-syl,-son] __ [+son,+cons,+lat] ( [-syl] )* [+syl]
-*#ˌɑppˌɑrˈiklu# | 34 : [+nas] > ∅ / [-stres] __ #
-*#ˌɑppˌɑrˈixlu# | 38 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#ˌɑppˌɑrˈexlo# | 59 : [+syl,-long] > [-hi] 
-*#ˌɑppˌɑrˈejlo# | 67 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+lat]
-*#ˌɑppˌɑrˈejʎo# | 70 : [+lat] > ʎ / j __
-*#ˌɑppˌɑrˈeʎo# | 88 : [-syl,-cons,+hi,+front] > ∅ / __ [+front,+cons]
-Proto-Ibero-Romance stage form : *#ˌɑppˌɑrˈeʎo#
-*#ˌɑpˌɑrˈeʎo# | 152 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
-Old Spanish stage form : *#ˌɑpˌɑrˈeʎo#
-*#ˌɑpˌɑrˈed͡ʒo# | 171 : ʎ > d͡ʒ / [+syl] __
-*#ˌɑpˌɑrˈeʒo# | 172 : d͡ʒ > ʒ 
-*#ˌɑpˌɑɾˈeʒo# | 177 : r > ɾ 
-*#ˌɑpˌɑɾˈeʃo# | 277 : [+strid] > [-voi] 
-Middle Spanish stage form : *#ˌɑpˌɑɾˈeʃo#
-*#ˌɑpˌɑɾˈexo# | 279 : ʃ > x 
-*#ɑpɑɾˈexo# | 285 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#ɑpɑɾˈexo#
+#ˌɑppˈosit̪um# >>> *#ɑpwˈest̪o# ( GOLD : #ɑpwˈest̪o#) :
+ˌɑ p p ˈo s i t̪ u m 
+Late Latin stage form : *#ˌɑppˈosit̪um#
+*#ˌɑppˈost̪um# | 25 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [+cor,+strid] __ [+cons,-back] ( [-syl] )* [+syl]
+*#ˌɑppˈost̪u# | 34 : [+nas] > ∅ / [-stres] __ #
+*#ˌɑppˈɔst̪u# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#ˌɑppˈɔst̪o# | 59 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#ˌɑppˈɔst̪o#
+*#ˌɑppˈɔest̪o# | 140 : ∅ > e / [-tense,+prim] __
+*#ˌɑppwˈest̪o# | 141 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#ˌɑpwˈest̪o# | 153 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
+Old Spanish stage form : *#ˌɑpwˈest̪o#
+Middle Spanish stage form : *#ˌɑpwˈest̪o#
+*#ɑpwˈest̪o# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#ɑpwˈest̪o#

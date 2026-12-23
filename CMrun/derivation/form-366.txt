@@ -1,16 +1,19 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 366:
-#fˈɑːbulɑm# >>> *#ˈɑblɑ# ( GOLD : #ˈɑblɑ#) :
-f ˈɑː b u l ɑ m 
-Late Latin stage form : *#fˈɑːbulɑm#
-*#fˈɑːblɑm# | 27 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [-syl,-son] __ [+son,+cons,+lat] ( [-syl] )* [+syl]
-*#fˈɑːblɑ# | 34 : [+nas] > ∅ / [-stres] __ #
-*#fˈɑblɑ# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#fˈɑblɑ#
-*#fˈɑbʎɑ# | 149 : [+lat] > ʎ / [-son] __ [-round]
-*#ɸˈɑbʎɑ# | 153 : f > ɸ / __ [+syl]
-Old Spanish stage form : *#ɸˈɑbʎɑ#
-*#hˈɑbʎɑ# | 167 : ɸ > h / __ [+syl]
-*#hˈɑblɑ# | 192 : ʎ > l / [+cons,+voi] __
-*#ˈɑblɑ# | 196 : h > ∅ 
-Middle Spanish stage form : *#ˈɑblɑ#
-Final form : *#ˈɑblɑ#
+#fˌɑːbulˈɑːre# >>> *#ɑblˈɑɾ# ( GOLD : #ɑblˈɑɾ#) :
+f ˌɑː b u l ˈɑː r e 
+Late Latin stage form : *#fˌɑːbulˈɑːre#
+*#fˌɑːbulˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#fˌɑːbulˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#fˌɑːbolˈɑːre# | 59 : [+syl,-long] > [-hi] 
+*#fˌɑbolˈɑre# | 60 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#fˌɑbolˈɑre#
+*#ɸˌɑbolˈɑre# | 154 : f > ɸ / __ [+syl]
+*#ɸˌɑbolˈɑɾe# | 162 : r > ɾ 
+Old Spanish stage form : *#ɸˌɑbolˈɑɾe#
+*#hˌɑbolˈɑɾe# | 175 : ɸ > h / __ [+syl]
+*#hˌɑblˈɑɾe# | 183 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+*#ˌɑblˈɑɾe# | 199 : h > ∅ 
+*#ˌɑblˈɑɾ# | 261 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+Middle Spanish stage form : *#ˌɑblˈɑɾ#
+*#ɑblˈɑɾ# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#ɑblˈɑɾ#

@@ -1,19 +1,20 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 496:
-#komprˌeːhen̪d̪ˈeːre# >>> *#kompɾen̪d̪ˈeɾ# ( GOLD : #kompɾen̪d̪ˈeɾ#) :
-k o m p r ˌeː h e n̪ d̪ ˈeː r e
-*#komprˌeːen̪d̪ˈeːre# | 0 : h > ∅ 
-*#kon̪prˌeːen̪d̪ˈeːre# | 13 : [+nas] > n̪ / __ [+cons]
-*#komprˌeːen̪d̪ˈeːre# | 14 : n̪ > m / __ [+lab,-round]
-Late Latin stage form : *#komprˌeːen̪d̪ˈeːre#
-*#komprˌeːeːn̪d̪ˈeːre# | 41 : [+syl,αback] > [+long] / [+cor,+son] [+syl,αback] __
-*#komprˌeːeːn̪d̪ˈeːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#komprˌeːeːn̪d̪ˈeːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#komprˌeen̪d̪ˈere# | 60 : [+syl] > [-long,-splng] 
-*#komprˌen̪d̪ˈere# | 61 : [+syl,-prim,αhi,βback,ɣfront,ðlo,θround,ɸtense] > ∅ / [+syl,αhi,βback,ɣfront,ðlo,θround,ɸtense] __
-Proto-Ibero-Romance stage form : *#komprˌen̪d̪ˈere#
-Old Spanish stage form : *#komprˌen̪d̪ˈere#
-*#kompɾˌen̪d̪ˈeɾe# | 177 : r > ɾ 
-*#kompɾˌen̪d̪ˈeɾ# | 258 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#kompɾˌen̪d̪ˈeɾ#
-*#kompɾen̪d̪ˈeɾ# | 285 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#kompɾen̪d̪ˈeɾ#
+#kompˌɑːn̪iˈoːn̪em# >>> *#kompɑɲˈon̪# ( GOLD : #kompˈɑɲo#) :
+k o m p ˌɑː n̪ i ˈoː n̪ e m 
+*#kon̪pˌɑːn̪iˈoːn̪em# | 13 : [+nas] > n̪ / __ [+cons]
+*#kompˌɑːn̪iˈoːn̪em# | 14 : n̪ > m / __ [+lab,-round]
+Late Latin stage form : *#kompˌɑːn̪iˈoːn̪em#
+*#kompˌɑːn̪iˈoːn̪e# | 34 : [+nas] > ∅ / [-stres] __ #
+*#kompˌɑːn̪jˈoːn̪e# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#kompˌɑːn̪jˈoːn̪ɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#kɔmpˌɑːn̪jˈoːn̪ɛ# | 55 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
+*#kompˌɑːn̪jˈoːn̪e# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#kompˌɑn̪jˈon̪e# | 60 : [+syl] > [-long,-splng] 
+*#kompˌɑɲjˈon̪e# | 69 : [+nas,+cor] > ɲ / __ j
+*#kompˌɑɲˈon̪e# | 86 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#kompˌɑɲˈon̪e#
+Old Spanish stage form : *#kompˌɑɲˈon̪e#
+*#kompˌɑɲˈon̪# | 264 : e > ∅ / [+syl] [+nas,+cor,+ant] __ #
+Middle Spanish stage form : *#kompˌɑɲˈon̪#
+*#kompɑɲˈon̪# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#kompɑɲˈon̪#

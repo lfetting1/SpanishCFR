@@ -1,18 +1,21 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 378:
-#hˈospit̪em# >>> *#wˈesped̪# ( GOLD : #wˈesped̪#) :
-h ˈo s p i t̪ e m 
-*#ˈospit̪em# | 0 : h > ∅ 
-Late Latin stage form : *#ˈospit̪em#
-*#ˈospit̪e# | 34 : [+nas] > ∅ / [-stres] __ #
-*#ˈospit̪ɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ˈɔspit̪ɛ# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
-*#ˈɔspit̪e# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ˈɔspet̪e# | 59 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#ˈɔspet̪e#
-*#ˈɔsped̪e# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
-*#ˈɔesped̪e# | 140 : ∅ > e / [-tense,+prim] __
-*#wˈesped̪e# | 141 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-Old Spanish stage form : *#wˈesped̪e#
-*#wˈesped̪# | 258 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#wˈesped̪#
-Final form : *#wˈesped̪#
+#hˌospit̪ˈɑːlem# >>> *#ost̪ˈɑl# ( GOLD : #ost̪ˈɑl#) :
+h ˌo s p i t̪ ˈɑː l e m 
+*#ˌospit̪ˈɑːlem# | 0 : h > ∅ 
+Late Latin stage form : *#ˌospit̪ˈɑːlem#
+*#ˌospit̪ˈɑːle# | 34 : [+nas] > ∅ / [-stres] __ #
+*#ˌospit̪ˈɑːlɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ˌɔspit̪ˈɑːlɛ# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#ˌospit̪ˈɑːle# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˌospet̪ˈɑːle# | 59 : [+syl,-long] > [-hi] 
+*#ˌospet̪ˈɑle# | 60 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#ˌospet̪ˈɑle#
+*#ˌosped̪ˈɑle# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
+Old Spanish stage form : *#ˌosped̪ˈɑle#
+*#ˌospd̪ˈɑle# | 183 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+*#ˌosd̪ˈɑle# | 202 : [+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+cons,-son]
+*#ˌost̪ˈɑle# | 210 : [-son] > [-voi] / [-voi] __
+*#ˌost̪ˈɑl# | 263 : e > ∅ / [+syl] [+lat,+ant] __ #
+Middle Spanish stage form : *#ˌost̪ˈɑl#
+*#ost̪ˈɑl# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#ost̪ˈɑl#

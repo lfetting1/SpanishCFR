@@ -388,6 +388,7 @@ $DiaCLESp change C.3.A 5-30 ʝ deletion (formerly blocked before round vowels) i
 ʝ > ∅ / [+syl,-back] __ [+syl]
 
 $DiaCLESp change C.1.C. Broadened context of modern syneresis from [-prim] to [-stres]
+[+syl,+front,+hi,-prim] > [-hi] / # ([-syl]) ([-syl]) __ [+syl,+prim,+back] $ DiaCLESp Claude fix 10 (Dec 23 2026): e kept in hiatus before a stressed back vowel in the first syllable: peor, leal, real, mear. Known exception: liar.
 [+hi,-stres,+syl] > [-syl] / __ [+syl] $recurrent, modern syneresis -- DiaCLESp change C.1.C.
 [+hi,-stres,+syl] > [-syl] / [+syl] __ $recurrent,modern syneresis DiaCLESp change C.1.C.
 
@@ -423,10 +424,23 @@ $DiaCLESp fix B.2.2. Moved postalveolar affricate to alveolar shift to after lam
 
 ∅ > e / # __ [+strid,+cont,+ant,-lab] [-cont,-delrel] $ prothesis
 
-~Old Spanish
-
+$ DiaCLESp Claude fix 7 (Dec 23 2026): trill rules moved here from after Old Spanish, whose forms already have ɾ vs r; loans entering there no longer lose the trill: guitarra, arroz, perro.
+r > ɾ 
+ɾ ɾ > r $ trilling. TODO check this -- was missing in one version. 
+ɾ > r / # __ $ DiaCLESp Claude fix 7 (Dec 23 2026): initial trill, copied from Middle Spanish.
+$ DiaCLESp Claude fix 8 (Dec 23 2026): l > w moved here from after Old Spanish; Arabic al- loans no longer undergo it: albornoz, albarda.
 [+lat] > w / [+syl,+lo] __ [-cont,+cor,-voi] {[+cons];[+syl,-lo];ˈɑ j} $lateral vocalization
 [+lat] > w / [+syl,+lo] __ [+lab,-cont] $lateral vocalization
+$ DiaCLESp Claude fix 9 (Dec 23 2026): ʎ > ʒ, ll > ʎ, nn > ɲ and degemination moved here from after Old Spanish; loans with ll no longer give j: batalla, orgullo, capellán.
+ʎ > d͡ʒ / [+syl] __  $ lateral affrication
+d͡ʒ > ʒ $j_y_merger, for dʒ
+{l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl] $ was originally: [+son,+cons,αnas] [+son,+cons,αnas] > [+hi,+front,αnas] ∅ $ geminate palatal,ll > ʎ nn > ɲ . TODO check this -- was apparently bled in first runthrough. Although in comments Hartmann says it  goes before a vowel "or glide" his rules do not actually have it happen before glides -- counterbleeding evident wrt words affected in obstruent degemination. However, that's now moved earlier. Non-obstruent remainder handled below. Testing moving this to before late syncope
+{l l;n̪ n̪;m m} > {l;n̪;m} $ testing moving this sonorant degemination before late syncope.
+
+~Old Spanish
+
+$[+lat] > w / [+syl,+lo] __ [-cont,+cor,-voi] {[+cons];[+syl,-lo];ˈɑ j} $lateral vocalization MOVED before Old Spanish, DiaCLESp Claude fix 8 (Dec 23 2026)
+$[+lat] > w / [+syl,+lo] __ [+lab,-cont] $lateral vocalization MOVED before Old Spanish, DiaCLESp Claude fix 8 (Dec 23 2026)
 $[+lat] > w / [+syl,+lo] __ [+nas] 
 
 $v > b / __ (ɾ) [-cons] $ "betacism. DiaCLESp change C.2.E : betacism now only prevocoid (or -rV). Previously context free, but that counterbleeds unification of vl phenomena with phi aspiration. [CM]
@@ -446,11 +460,11 @@ $h > ∅ $ h_deletion DiaCLESp change B.1.C.
 
 [+hi,+syl] > [-hi] / [+syl,+prim] (@)* ([-syl])* __ # $ final -i,-u > -e,-o in polysyllable. May need to double check if implementation here is as Hartman intended. 
 
-ʎ > d͡ʒ / [+syl] __  $ lateral affrication
+$ʎ > d͡ʒ / [+syl] __  $ lateral affrication MOVED before Old Spanish, DiaCLESp Claude fix 9 (Dec 23 2026)
 
 $[+son,+voi,-nas,-lat] > [-cont,-delrel] / [+nas] __ $recurrent rule, stopping *reformulated by KS and CM
 
-d͡ʒ > ʒ $j_y_merger, for dʒ
+$d͡ʒ > ʒ $j_y_merger, for dʒ MOVED before Old Spanish, DiaCLESp Claude fix 9 (Dec 23 2026)
 
 ɟ > ʒ $ j_y merger for palatal stop. This is how Hartman has it, but it doesn't feel like the best way to do it. I believe the only Palatal stops that should exist by this point are from this persistent stopping, which hartman's system can easily accommodate but ours cannot. Could it be better to have a rule that changes ʝ into ʒ in the environments that it would become a stop (for DiaCLESP)? Come back to this.
 
@@ -471,18 +485,18 @@ $[-lo, +syl, -stres] > ∅ / [+prim] ([-cons])* (@) [+cons] __ [+cons] @ $syncop
 
 
 
-r > ɾ 
+$r > ɾ  MOVED before Old Spanish, DiaCLESp Claude fix 7 (Dec 23 2026)
 
-ɾ ɾ > r $ trilling. TODO check this -- was missing in one version. 
-
-
-
-[-lo,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons] ([-cons])* [+prim] @ $ syncope late, before primary stress. may be inexact. As of checking @ Aug 30 (CM) seems correct, except that Hartmann's rule has an unexpected side effect that is not mentioned in his documentation: apparent place assimilation in primary clusters (amdare > andare, βengare > βeŋgare) but not secondary ones (amedes > amdes, kwemede > kwemde). Since this is not stated it can be excluded for now (?). Perhaps reexamine (TODO). 11/01 (LF) Added @ to stop the o in laksos from being deleted. Hartman's cascade does not delete the vowel of the final syllable ever, so this is meant to capture that. (11/08 LF) separated into two rules for before and after the stress. This rule is meant to apply between consonants in the syllable immediately before the primary stress. Seems to work.
+$ɾ ɾ > r $ trilling. TODO check this -- was missing in one version.  MOVED before Old Spanish, DiaCLESp Claude fix 7 (Dec 23 2026)
 
 
-{l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl] $ was originally: [+son,+cons,αnas] [+son,+cons,αnas] > [+hi,+front,αnas] ∅ $ geminate palatal,ll > ʎ nn > ɲ . TODO check this -- was apparently bled in first runthrough. Although in comments Hartmann says it  goes before a vowel "or glide" his rules do not actually have it happen before glides -- counterbleeding evident wrt words affected in obstruent degemination. However, that's now moved earlier. Non-obstruent remainder handled below. Testing moving this to before late syncope
 
-{l l;n̪ n̪;m m} > {l;n̪;m} $ testing moving this sonorant degemination before late syncope.
+[-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ([-cons])* [+prim] @ $ syncope late, before primary stress. may be inexact. As of checking @ Aug 30 (CM) seems correct, except that Hartmann's rule has an unexpected side effect that is not mentioned in his documentation: apparent place assimilation in primary clusters (amdare > andare, βengare > βeŋgare) but not secondary ones (amedes > amdes, kwemede > kwemde). Since this is not stated it can be excluded for now (?). Perhaps reexamine (TODO). 11/01 (LF) Added @ to stop the o in laksos from being deleted. Hartman's cascade does not delete the vowel of the final syllable ever, so this is meant to capture that. (11/08 LF) separated into two rules for before and after the stress. This rule is meant to apply between consonants in the syllable immediately before the primary stress. Seems to work. DiaCLESp Claude fix 6 (Dec 23 2026): -hi added, i and u (< long i, u) do not syncopate: respirar, madurar, saludar, cocinero. DiaCLESp Claude fix 9 (Dec 23 2026): following C is -front so that ʎ, ɲ (now simplified before Old Spanish) still block it: otoñar, avellana.
+
+
+${l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl] $ was originally: [+son,+cons,αnas] [+son,+cons,αnas] > [+hi,+front,αnas] ∅ $ geminate palatal,ll > ʎ nn > ɲ . TODO check this -- was apparently bled in first runthrough. Although in comments Hartmann says it  goes before a vowel "or glide" his rules do not actually have it happen before glides -- counterbleeding evident wrt words affected in obstruent degemination. However, that's now moved earlier. Non-obstruent remainder handled below. Testing moving this to before late syncope MOVED before Old Spanish, DiaCLESp Claude fix 9 (Dec 23 2026)
+
+${l l;n̪ n̪;m m} > {l;n̪;m} $ testing moving this sonorant degemination before late syncope. MOVED before Old Spanish, DiaCLESp Claude fix 9 (Dec 23 2026)
 
 
 
@@ -517,6 +531,7 @@ $ʎ > l / __ [-cor,+cons] $ lateral depalatalization, testing inserting this lat
 
 
 hʷ > v
+ɲ > n̪ / __ [+cons] $ DiaCLESp Claude fix 9 (Dec 23 2026): depalatalization in coda after syncope: doncella.
 
 ${l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl] $ was originally: [+son,+cons,αnas] [+son,+cons,αnas] > [+hi,+front,αnas] ∅ $ geminate palatal,ll > ʎ nn > ɲ . TODO check this -- was apparently bled in first runthrough. Although in comments Hartmann says it  goes before a vowel "or glide" his rules do not actually have it happen before glides -- counterbleeding evident wrt words affected in obstruent degemination. However, that's now moved earlier. Non-obstruent remainder handled below.
 

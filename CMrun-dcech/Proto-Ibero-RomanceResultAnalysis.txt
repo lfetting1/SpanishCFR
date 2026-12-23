@@ -1,0 +1,59 @@
+Analysis for Result
+
+ACCURACY REPORT:
+Overall accuracy:                        0.00000000
+Accuracy within 1 phone:                 0.00000000
+Accuracy within 2 phones:                1.00000000
+Average edit distance from gold:         0.28571429
+Average feature edit distance from gold: 0.07692308
+
+Performance associated with each phone in Result
+Phone in Result	Associated final miss likelihood	Mean Associated Normalized Lev.Dist.	Mean Associated Feat Edit Dist
+ˌe	|	0.0	|	NaN	|	NaN
+kʷ	|	0.0	|	NaN	|	NaN
+ɑ	|	0.0	|	NaN	|	NaN
+l	|	0.0	|	NaN	|	NaN
+e	|	0.0	|	NaN	|	NaN
+t̪	|	0.0	|	NaN	|	NaN
+ˈɑ	|	0.0	|	NaN	|	NaN
+s̪	|	0.0	|	NaN	|	NaN
+ˈi	|	0.0	|	NaN	|	NaN
+v	|	0.0	|	NaN	|	NaN
+o	|	6.459948320413437E-4	|	2.0	|	0.07692307692307693
+w	|	0.0	|	NaN	|	NaN
+j	|	0.0	|	NaN	|	NaN
+r	|	0.0	|	NaN	|	NaN
+u	|	0.02	|	2.0	|	0.07692307692307693
+d͡ʒ	|	0.0	|	NaN	|	NaN
+t͡ʃ	|	0.0	|	NaN	|	NaN
+k	|	0.0019157088122605363	|	2.0	|	0.07692307692307693
+n̪	|	8.688097306689834E-4	|	2.0	|	0.07692307692307693
+b	|	0.0	|	NaN	|	NaN
+ˈɛ	|	0.0	|	NaN	|	NaN
+ɲ	|	0.0	|	NaN	|	NaN
+ˈe	|	0.002008032128514056	|	2.0	|	0.07692307692307693
+f	|	0.0	|	NaN	|	NaN
+d̪	|	0.0	|	NaN	|	NaN
+s	|	0.001076426264800861	|	2.0	|	0.07692307692307693
+ˈɔ	|	0.0	|	NaN	|	NaN
+x	|	0.0	|	NaN	|	NaN
+ˌɑ	|	0.0	|	NaN	|	NaN
+ˌo	|	0.0	|	NaN	|	NaN
+ˈu	|	0.0	|	NaN	|	NaN
+m	|	0.0	|	NaN	|	NaN
+ˈo	|	0.0	|	NaN	|	NaN
+ʎ	|	0.0	|	NaN	|	NaN
+p	|	0.0	|	NaN	|	NaN
+ɡ	|	0.0	|	NaN	|	NaN
+i	|	0.0	|	NaN	|	NaN
+ˌi	|	0.0	|	NaN	|	NaN
+ˌu	|	0.0	|	NaN	|	NaN
+ʝ	|	0.0	|	NaN	|	NaN
+ɣ	|	0.0	|	NaN	|	NaN
+e̯	|	0.0	|	NaN	|	NaN
+ɾ	|	0.0	|	NaN	|	NaN
+ɡʷ	|	0.0	|	NaN	|	NaN
+z	|	0.0	|	NaN	|	NaN
+h	|	0.0	|	NaN	|	NaN
+d͡z	|	0.0	|	NaN	|	NaN
+θ	|	0.0	|	NaN	|	NaN

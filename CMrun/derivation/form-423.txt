@@ -1,17 +1,17 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 423:
-#jˈun̪kt̪um# >>> *#xˈun̪t̪o# ( GOLD : #xˈun̪t̪o#) :
-j ˈu n̪ k t̪ u m 
-*#jˈuːn̪kt̪um# | 3 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [-son] [-son]
-*#jˈuːn̪t̪um# | 8 : [+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi]
-Late Latin stage form : *#jˈuːn̪t̪um#
-*#jˈuːn̪t̪u# | 34 : [+nas] > ∅ / [-stres] __ #
-*#jˈuːn̪t̪o# | 59 : [+syl,-long] > [-hi] 
-*#jˈun̪t̪o# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#jˈun̪t̪o#
-Old Spanish stage form : *#jˈun̪t̪o#
-*#ʝˈun̪t̪o# | 169 : [-cons,-syl,+front] > [+cons,-son,0tense] / # __ [-cons]
-*#ʒˈun̪t̪o# | 174 : ʝ > ʒ / # __ [+round]
-*#ʃˈun̪t̪o# | 277 : [+strid] > [-voi] 
-Middle Spanish stage form : *#ʃˈun̪t̪o#
-*#xˈun̪t̪o# | 279 : ʃ > x 
-Final form : *#xˈun̪t̪o#
+#jˈɑkt̪um# >>> *#ʝˈet͡ʃo# ( GOLD : ...) :
+j ˈɑ k t̪ u m 
+Late Latin stage form : *#jˈɑkt̪um#
+*#jˈɑkt̪u# | 34 : [+nas] > ∅ / [-stres] __ #
+*#jˈɑxt̪u# | 38 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
+*#jˈɑxt̪o# | 59 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#jˈɑxt̪o#
+*#jˈɑjt̪o# | 132 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
+Old Spanish stage form : *#jˈɑjt̪o#
+*#ʝˈɑjt̪o# | 177 : [-cons,-syl,+front] > [+cons,-son,0tense] / # __ [-cons]
+*#ʝˈejt̪o# | 212 : {ɑ w;ɑ j;ˌɑ w;ˌɑ j;ˈɑ w;ˈɑ j} > {o w;e j;ˌo w;ˌe j;ˈo w;ˈe j} 
+*#ʝˈejt͡ʃo# | 227 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
+*#ʝˈeːt͡ʃo# | 229 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
+*#ʝˈet͡ʃo# | 230 : [+syl] > [-long,-splng] 
+Middle Spanish stage form : *#ʝˈet͡ʃo#
+Final form : *#ʝˈet͡ʃo#

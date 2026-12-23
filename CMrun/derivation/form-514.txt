@@ -1,13 +1,17 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 514:
-#kˈon̪kʰɑm# >>> *#kwˈen̪kɑ# ( GOLD : #kwˈen̪kɑ#) :
-k ˈo n̪ kʰ ɑ m
-*#kˈon̪kɑm# | 1 : [-cont] > [-sg] 
-Late Latin stage form : *#kˈon̪kɑm#
-*#kˈon̪kɑ# | 34 : [+nas] > ∅ / [-stres] __ #
-*#kˈɔn̪kɑ# | 55 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
-Proto-Ibero-Romance stage form : *#kˈɔn̪kɑ#
-*#kˈɔen̪kɑ# | 140 : ∅ > e / [-tense,+prim] __
-*#kwˈen̪kɑ# | 141 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-Old Spanish stage form : *#kwˈen̪kɑ#
-Middle Spanish stage form : *#kwˈen̪kɑ#
-Final form : *#kwˈen̪kɑ#
+#kˈorium# >>> *#kwˈeɾo# ( GOLD : #kwˈeɾo#) :
+k ˈo r i u m 
+Late Latin stage form : *#kˈorium#
+*#kˈoriu# | 34 : [+nas] > ∅ / [-stres] __ #
+*#kˈorju# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#kˈɔrju# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#kˈɔrjo# | 59 : [+syl,-long] > [-hi] 
+*#kˈɔe̯rjo# | 104 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
+*#kˈɔjro# | 112 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
+Proto-Ibero-Romance stage form : *#kˈɔjro#
+*#kˈojro# | 137 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
+*#kˈojɾo# | 162 : r > ɾ 
+Old Spanish stage form : *#kˈojɾo#
+*#kwˈeɾo# | 251 : [+syl,-lo,αstres,βprim,ɣhi,+back] [-cons,-syl,+hi] > [-syl,+hi,0stres,0prim] [+syl,αstres,βprim,ɣhi,+son]/ __ @
+Middle Spanish stage form : *#kwˈeɾo#
+Final form : *#kwˈeɾo#

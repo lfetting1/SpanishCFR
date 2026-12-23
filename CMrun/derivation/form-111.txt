@@ -1,18 +1,21 @@
 Derivation file for run '../SpanishCFR/CMrun'; form ID 111:
-#d̪ˌikt̪ˈɑːt̪um# >>> *#d̪et͡ʃˈɑd̪o# ( GOLD : #d̪et͡ʃˈɑd̪o#) :
-d̪ ˌi k t̪ ˈɑː t̪ u m 
-Late Latin stage form : *#d̪ˌikt̪ˈɑːt̪um#
-*#d̪ˌikt̪ˈɑːt̪u# | 34 : [+nas] > ∅ / [-stres] __ #
-*#d̪ˌixt̪ˈɑːt̪u# | 38 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#d̪ˌext̪ˈɑːt̪o# | 59 : [+syl,-long] > [-hi] 
-*#d̪ˌext̪ˈɑt̪o# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#d̪ˌext̪ˈɑt̪o#
-*#d̪ˌext̪ˈɑd̪o# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
-*#d̪ˌejt̪ˈɑd̪o# | 132 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
-Old Spanish stage form : *#d̪ˌejt̪ˈɑd̪o#
-*#d̪ˌejt͡ʃˈɑd̪o# | 224 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
-*#d̪ˌeːt͡ʃˈɑd̪o# | 226 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
-*#d̪ˌet͡ʃˈɑd̪o# | 227 : [+syl] > [-long,-splng] 
-Middle Spanish stage form : *#d̪ˌet͡ʃˈɑd̪o#
-*#d̪et͡ʃˈɑd̪o# | 285 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#d̪et͡ʃˈɑd̪o#
+#d̪ˌisfˌollˈɑːre# >>> *#d̪esoʝˈɑɾ# ( GOLD : #d̪esoʝˈɑɾ#) :
+d̪ ˌi s f ˌo l l ˈɑː r e 
+Late Latin stage form : *#d̪ˌisfˌollˈɑːre#
+*#d̪ˌisfˌollˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#d̪ˌisfˌɔllˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#d̪ˌisfˌollˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#d̪ˌesfˌollˈɑːre# | 59 : [+syl,-long] > [-hi] 
+*#d̪ˌesfˌollˈɑre# | 60 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#d̪ˌesfˌollˈɑre#
+*#d̪ˌesɸˌollˈɑre# | 154 : f > ɸ / __ [+syl]
+*#d̪ˌesɸˌollˈɑɾe# | 162 : r > ɾ 
+*#d̪ˌesɸˌoʎˈɑɾe# | 171 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
+Old Spanish stage form : *#d̪ˌesɸˌoʎˈɑɾe#
+*#d̪ˌeshˌoʎˈɑɾe# | 175 : ɸ > h / __ [+syl]
+*#d̪ˌesˌoʎˈɑɾe# | 199 : h > ∅ 
+*#d̪ˌesˌoʎˈɑɾ# | 261 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+Middle Spanish stage form : *#d̪ˌesˌoʎˈɑɾ#
+*#d̪esoʎˈɑɾ# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
+*#d̪esoʝˈɑɾ# | 289 : ʎ > ʝ 
+Final form : *#d̪esoʝˈɑɾ#
