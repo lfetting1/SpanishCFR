@@ -1,18 +1,23 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4015:
-#prɑe̯sˈid̪iɑ# >>> *#pɾɑe̯sˈiɑ# ( GOLD : #pɾesˈeɑ#) :
-p r ɑ e̯ s ˈi d̪ i ɑ 
-Late Latin stage form : *#prɑe̯sˈid̪iɑ#
-*#prɑe̯sˈid̪jɑ# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#prɑe̯sˈed̪jɑ# | 59 : [+syl,-long] > [-hi] 
-*#prɑe̯sˈed͡ʒjɑ# | 81 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#prɑe̯sˈed͡ʒɑ# | 86 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#prɑe̯sˈed͡ʒɑ#
-*#prɑe̯sˈeʝɑ# | 115 : d͡ʒ > ʝ 
-*#prɑe̯zˈeʝɑ# | 123 : [-son,+cont] > [+voi] / [-cons] __ [+son]
-*#prɑe̯zˈiʝɑ# | 134 : [+front,+tense,+syl,-lo] > [+hi] / __ ( [-syl] )* ( [+syl] ( [-syl] )* ) [+hi,+front,-nas,-lat] [+syl,+back]
-*#prɑe̯zˈiɑ# | 146 : ʝ > ∅ / [+syl,-back] __ [+syl]
-*#pɾɑe̯zˈiɑ# | 162 : r > ɾ 
-Old Spanish stage form : *#pɾɑe̯zˈiɑ#
-*#pɾɑe̯sˈiɑ# | 280 : [+strid] > [-voi] 
-Middle Spanish stage form : *#pɾɑe̯sˈiɑ#
-Final form : *#pɾɑe̯sˈiɑ#
+#prae̯sˈid̪iɑ# >>> *#pɾesˈiɑ# ( GOLD : #pɾesˈeɑ#) :
+p r a e̯ s ˈi d̪ i ɑ 
+Late Latin stage form : *#prae̯sˈid̪iɑ#
+*#prɛe̯sˈid̪iɑ# | 19 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
+*#prɛːsˈid̪iɑ# | 20 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
+*#prɛːsˈid̪jɑ# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#preːsˈid̪jɑ# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#preːsˈed̪jɑ# | 59 : [+syl,-long] > [-hi] 
+*#presˈed̪jɑ# | 60 : [+syl] > [-long,-splng] 
+*#presˈed͡ʒjɑ# | 81 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#presˈed͡ʒɑ# | 86 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#presˈed͡ʒɑ#
+*#presˈeʝɑ# | 115 : d͡ʒ > ʝ 
+*#prezˈeʝɑ# | 123 : [-son,+cont] > [+voi] / [-cons] __ [+son]
+*#prizˈiʝɑ# | 134 : [+front,+tense,+syl,-lo] > [+hi] / __ ( [-syl] )* ( [+syl] ( [-syl] )* ) [+hi,+front,-nas,-lat] [+syl,+back]
+*#prizˈiɑ# | 146 : ʝ > ∅ / [+syl,-back] __ [+syl]
+*#pɾizˈiɑ# | 162 : r > ɾ 
+Old Spanish stage form : *#pɾizˈiɑ#
+*#pɾezˈiɑ# | 258 : [+syl,+hi] > [-hi] / __ ( [+cons] ) ( [+cons] ) [+hi,+front,+syl]
+*#pɾesˈiɑ# | 280 : [+strid] > [-voi] 
+Middle Spanish stage form : *#pɾesˈiɑ#
+Final form : *#pɾesˈiɑ#
