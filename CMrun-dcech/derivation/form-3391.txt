@@ -1,24 +1,14 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3391:
-#ˌin̪fˌɑn̪t̪iˈoːn̪em# >>> *#impɑn̪θˈon̪# ( GOLD : #in̪fɑn̪θˈon̪#) :
-ˌi n̪ f ˌɑ n̪ t̪ i ˈoː n̪ e m 
-*#ˌiːn̪fˌɑn̪t̪iˈoːn̪em# | 2 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [+cont,-son]
-*#ˌiːmfˌɑn̪t̪iˈoːn̪em# | 14 : n̪ > m / __ [+lab,-round]
-Late Latin stage form : *#ˌiːmfˌɑn̪t̪iˈoːn̪em#
-*#ˌiːmfˌɑn̪t̪iˈoːn̪e# | 34 : [+nas] > ∅ / [-stres] __ #
-*#ˌiːmfˌɑn̪t̪jˈoːn̪e# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#ˌiːmfˌɑn̪t̪jˈoːn̪ɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ˌiːmfˌɑn̪t̪jˈoːn̪e# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ˌimfˌɑn̪t̪jˈon̪e# | 60 : [+syl] > [-long,-splng] 
-*#ˌimfˌɑn̪t͡ʃjˈon̪e# | 81 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#ˌimfˌɑn̪t͡ʃˈon̪e# | 86 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#ˌimfˌɑn̪t͡ʃˈon̪e#
-*#ˌimɸˌɑn̪t͡ʃˈon̪e# | 154 : f > ɸ / __ [+syl]
-*#ˌimpˌɑn̪t͡ʃˈon̪e# | 156 : ɸ > p / [+nas] __
-*#ˌimpˌɑn̪t͡sˈon̪e# | 160 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-Old Spanish stage form : *#ˌimpˌɑn̪t͡sˈon̪e#
-*#ˌimpˌɑn̪t͡sˈon̪# | 264 : e > ∅ / [+syl] [+nas,+cor,+ant] __ #
-*#ˌimpˌɑn̪s̪ˈon̪# | 279 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-Middle Spanish stage form : *#ˌimpˌɑn̪s̪ˈon̪#
-*#ˌimpˌɑn̪θˈon̪# | 283 : s̪ > θ 
-*#impɑn̪θˈon̪# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#impɑn̪θˈon̪#
+#ˈorkum# >>> *#wˈeɾko# ( GOLD : #wˈeɾko#) :
+ˈo r k u m 
+Late Latin stage form : *#ˈorkum#
+*#ˈorku# | 35 : [+nas] > ∅ / [-stres] __ #
+*#ˈɔrku# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#ˈɔrko# | 60 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#ˈɔrko#
+*#ˈɔerko# | 141 : ∅ > e / [-tense,+prim] __
+*#wˈerko# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#wˈeɾko# | 163 : r > ɾ 
+Old Spanish stage form : *#wˈeɾko#
+Middle Spanish stage form : *#wˈeɾko#
+Final form : *#wˈeɾko#

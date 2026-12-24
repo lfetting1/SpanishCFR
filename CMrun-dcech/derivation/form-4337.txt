@@ -1,13 +1,24 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4337:
-#t̪ˈin̪ɡere# >>> *#t̪ˈen̪ɡɾe# ( GOLD : #t̪eɲˈiɾ#) :
-t̪ ˈi n̪ ɡ e r e 
-Late Latin stage form : *#t̪ˈin̪ɡere#
-*#t̪ˈin̪ɡre# | 28 : [+syl,-prim,-long,-lo,-hi] > ∅ / [+syl] [+nas] [+cons] __ [+cons] [+syl]
-*#t̪ˈin̪ɡrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#t̪ˈin̪ɡre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#t̪ˈen̪ɡre# | 59 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#t̪ˈen̪ɡre#
-*#t̪ˈen̪ɡɾe# | 162 : r > ɾ 
-Old Spanish stage form : *#t̪ˈen̪ɡɾe#
-Middle Spanish stage form : *#t̪ˈen̪ɡɾe#
-Final form : *#t̪ˈen̪ɡɾe#
+... >>> *#t̪ɾeθˈɑɾ# ( GOLD : #t̪ɾɑθˈɑɾ#) :
+... 
+Late Latin stage form : ...
+*#t̪rɑxt̪iˈɑːre# | 39 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
+*#t̪rɑxt̪jˈɑːre# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#t̪rɑxt̪jˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#t̪rɑxt̪jˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#t̪rɑxt̪jˈɑre# | 61 : [+syl] > [-long,-splng] 
+*#t̪rɑxt͡ʃjˈɑre# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#t̪rɑxt͡ʃˈɑre# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#t̪rɑxt͡ʃˈɑre#
+*#t̪rɑjt͡ʃˈɑre# | 133 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
+*#t̪rɑjt͡sˈɑre# | 161 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+*#t̪ɾɑjt͡sˈɑɾe# | 163 : r > ɾ 
+Old Spanish stage form : *#t̪ɾɑjt͡sˈɑɾe#
+*#t̪ɾejt͡sˈɑɾe# | 213 : {ɑ w;ɑ j;ˌɑ w;ˌɑ j;ˈɑ w;ˈɑ j} > {o w;e j;ˌo w;ˌe j;ˈo w;ˈe j} 
+*#t̪ɾeːt͡sˈɑɾe# | 230 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
+*#t̪ɾet͡sˈɑɾe# | 231 : [+syl] > [-long,-splng] 
+*#t̪ɾet͡sˈɑɾ# | 262 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+*#t̪ɾes̪ˈɑɾ# | 279 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#t̪ɾes̪ˈɑɾ#
+*#t̪ɾeθˈɑɾ# | 286 : s̪ > θ 
+Final form : *#t̪ɾeθˈɑɾ#

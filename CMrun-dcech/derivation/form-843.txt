@@ -1,18 +1,15 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 843:
-#lˈɑksius# >>> *#lˈexos# ( GOLD : #lˈexos#) :
-l ˈɑ k s i u s 
-Late Latin stage form : *#lˈɑksius#
-*#lˈɑxsius# | 38 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#lˈɑxsjus# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#lˈɑxsjos# | 59 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#lˈɑxsjos#
-*#lˈɑjsjos# | 132 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
-Old Spanish stage form : *#lˈɑjsjos#
-*#lˈejsjos# | 212 : {ɑ w;ɑ j;ˌɑ w;ˌɑ j;ˈɑ w;ˈɑ j} > {o w;e j;ˌo w;ˌe j;ˈo w;ˈe j} 
-*#lˈejʃjos# | 227 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
-*#lˈeːʃjos# | 229 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
-*#lˈeʃjos# | 230 : [+syl] > [-long,-splng] 
-*#lˈeʃos# | 239 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Middle Spanish stage form : *#lˈeʃos#
-*#lˈexos# | 282 : ʃ > x 
-Final form : *#lˈexos#
+#mˈerulum# >>> *#mjˈeɾlo# ( GOLD : #mˈiɾlo#) :
+m ˈe r u l u m 
+Late Latin stage form : *#mˈerulum#
+*#mˈerlum# | 27 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [+son,+cons,-nas] __ [+cons,-back,+lat] ( [-syl] )* [+syl]
+*#mˈerlu# | 35 : [+nas] > ∅ / [-stres] __ #
+*#mˈɛrlu# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#mˈɛrlo# | 60 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#mˈɛrlo#
+*#mˈɛerlo# | 141 : ∅ > e / [-tense,+prim] __
+*#mjˈerlo# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#mjˈeɾlo# | 163 : r > ɾ 
+Old Spanish stage form : *#mjˈeɾlo#
+Middle Spanish stage form : *#mjˈeɾlo#
+Final form : *#mjˈeɾlo#

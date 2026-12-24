@@ -1,23 +1,16 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3001:
-#kˌon̪fˌekt̪ˈɑːre# >>> *#kompet͡ʃˈɑɾ# ( GOLD : #koet͡ʃˈɑɾ#) :
-k ˌo n̪ f ˌe k t̪ ˈɑː r e 
-*#kˌoːn̪fˌekt̪ˈɑːre# | 2 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [+cont,-son]
-*#kˌoːmfˌekt̪ˈɑːre# | 14 : n̪ > m / __ [+lab,-round]
-Late Latin stage form : *#kˌoːmfˌekt̪ˈɑːre#
-*#kˌoːmfˌext̪ˈɑːre# | 38 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#kˌoːmfˌɛxt̪ˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#kˌoːmfˌext̪ˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#kˌomfˌext̪ˈɑre# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#kˌomfˌext̪ˈɑre#
-*#kˌomfˌejt̪ˈɑre# | 132 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
-*#kˌomɸˌejt̪ˈɑre# | 154 : f > ɸ / __ [+syl]
-*#kˌompˌejt̪ˈɑre# | 156 : ɸ > p / [+nas] __
-*#kˌompˌejt̪ˈɑɾe# | 162 : r > ɾ 
-Old Spanish stage form : *#kˌompˌejt̪ˈɑɾe#
-*#kˌompˌejt͡ʃˈɑɾe# | 227 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
-*#kˌompˌeːt͡ʃˈɑɾe# | 229 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
-*#kˌompˌet͡ʃˈɑɾe# | 230 : [+syl] > [-long,-splng] 
-*#kˌompˌet͡ʃˈɑɾ# | 261 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#kˌompˌet͡ʃˈɑɾ#
-*#kompet͡ʃˈɑɾ# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#kompet͡ʃˈɑɾ#
+#d̪ˈomin̪um# >>> *#d̪wˈembɾo# ( GOLD : #d̪ˈon̪#) :
+d̪ ˈo m i n̪ u m 
+Late Latin stage form : *#d̪ˈomin̪um#
+*#d̪ˈomin̪u# | 35 : [+nas] > ∅ / [-stres] __ #
+*#d̪ˈɔmin̪u# | 56 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
+*#d̪ˈɔmen̪o# | 60 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#d̪ˈɔmen̪o#
+*#d̪ˈɔemen̪o# | 141 : ∅ > e / [-tense,+prim] __
+*#d̪wˈemen̪o# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+Old Spanish stage form : *#d̪wˈemen̪o#
+*#d̪wˈemn̪o# | 186 : [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @
+*#d̪wˈemɾo# | 274 : n̪ > ɾ / [+nas,-cor] __
+*#d̪wˈembɾo# | 277 : {m;n̪;l} > {m b;n̪ d̪;l d̪} / __ [+cor,+son,-lat,-nas]
+Middle Spanish stage form : *#d̪wˈembɾo#
+Final form : *#d̪wˈembɾo#

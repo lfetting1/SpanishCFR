@@ -38,6 +38,9 @@ $ [+lat] > [αdistr,ðant] / __ [+cor,αdistr,ðant] $ lateral assimilation 10/0
 
 ~Late Latin
 
+$ CMARR december 2026 rule -- Vdinem > -Vminem, seems shared with Romance 
+d̪ > m / [-cons] __ [-stres] n̪ [-stres]
+
 $[+cont,+cons,+voi,-nas,-lat] > [-cont,-delrel] / [+nas] __ $recurrent rule, stopping *reformulated by KS and CM
 
 $w > ∅ / [+round,+syl] __ $ back monophthongization (+round so we don't apply on low-back vowel.)
@@ -456,7 +459,9 @@ $ɸ > f $ phi_eff DiaCLESp change B.1.C.
 
 $h > ∅ $ h_deletion DiaCLESp change B.1.C.
 
-[-cons,-syl,+front] > [+cons,-son] / {[+syl]; #} __ [-cons] $recurrent,modern glide fortition 
+$[-cons,-syl,+front] > [+cons,-son] / {[+syl]; #} __ [-cons] $recurrent,modern glide fortition  SPLIT, DiaCLESp Claude fix 12 (Dec 24 2026): early only between vowels and initially before round vowels; elsewhere after h-loss in Middle Spanish.
+[-cons,-syl,+front] > [+cons,-son] / [+syl] __ [-cons] $ glide fortition between vowels (playa, mayo). DiaCLESp Claude fix 12 (Dec 24 2026)
+[-cons,-syl,+front] > [+cons,-son] / # __ [+round] $ glide fortition, initial before o/u, feeding ʝ > ʒ (juego, justo). DiaCLESp Claude fix 12 (Dec 24 2026)
 
 [+hi,+syl] > [-hi] / [+syl,+prim] (@)* ([-syl])* __ # $ final -i,-u > -e,-o in polysyllable. May need to double check if implementation here is as Hartman intended. 
 
@@ -489,6 +494,8 @@ $r > ɾ  MOVED before Old Spanish, DiaCLESp Claude fix 7 (Dec 23 2026)
 
 $ɾ ɾ > r $ trilling. TODO check this -- was missing in one version.  MOVED before Old Spanish, DiaCLESp Claude fix 7 (Dec 23 2026)
 
+$ CMARR December 2026 minor rule -- #ale > #ala before loss of relevant vowels: alaxor, alama, alaga, alabe 
+e > ɑ / # [+lo] l __ [+cons,mant,mlab] [-hi,+syl]
 
 
 [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ([-cons])* [+prim] @ $ syncope late, before primary stress. may be inexact. As of checking @ Aug 30 (CM) seems correct, except that Hartmann's rule has an unexpected side effect that is not mentioned in his documentation: apparent place assimilation in primary clusters (amdare > andare, βengare > βeŋgare) but not secondary ones (amedes > amdes, kwemede > kwemde). Since this is not stated it can be excluded for now (?). Perhaps reexamine (TODO). 11/01 (LF) Added @ to stop the o in laksos from being deleted. Hartman's cascade does not delete the vowel of the final syllable ever, so this is meant to capture that. (11/08 LF) separated into two rules for before and after the stress. This rule is meant to apply between consonants in the syllable immediately before the primary stress. Seems to work. DiaCLESp Claude fix 6 (Dec 23 2026): -hi added, i and u (< long i, u) do not syncopate: respirar, madurar, saludar, cocinero. DiaCLESp Claude fix 9 (Dec 23 2026): following C is -front so that ʎ, ɲ (now simplified before Old Spanish) still block it: otoñar, avellana.
@@ -548,9 +555,11 @@ $[+lab,+cont,-voi] > h / __ [-cons] $ phi aspiration DiaCLESp change B.1.C., C.1
 
 ɸ > f $ phi_eff DiaCLESp change B.1.C.
 
-h > ∅ $ h_deletion DiaCLESp change B.1.C.
+$h > ∅ $ h_deletion DiaCLESp change B.1.C. MOVED to just after Middle Spanish, DiaCLESp Claude fix 11 (Dec 24 2026)
 
-[-cons,-syl,+front] > [+cons,-son] / {[+syl]; #} __ [-cons] $recurrent,modern glide fortition 
+$[-cons,-syl,+front] > [+cons,-son] / {[+syl]; #} __ [-cons] $recurrent,modern glide fortition  SPLIT, DiaCLESp Claude fix 12 (Dec 24 2026): early only between vowels and initially before round vowels; elsewhere after h-loss in Middle Spanish.
+[-cons,-syl,+front] > [+cons,-son] / [+syl] __ [-cons] $ glide fortition between vowels (playa, mayo). DiaCLESp Claude fix 12 (Dec 24 2026)
+[-cons,-syl,+front] > [+cons,-son] / # __ [+round] $ glide fortition, initial before o/u, feeding ʝ > ʒ (juego, justo). DiaCLESp Claude fix 12 (Dec 24 2026)
 
 $[-lo,+syl,-stres] > ∅ / @ [+cons] __ [+cons] (-syl)* [+prim] @ $ syncope late, before primary stress. may be inexact. As of checking @ Aug 30 (CM) seems correct, except that Hartmann's rule has an unexpected side effect that is not mentioned in his documentation: apparent place assimilation in primary clusters (amdare > andare, βengare > βeŋgare) but not secondary ones (amedes > amdes, kwemede > kwemde). Since this is not stated it can be excluded for now (?). Perhaps reexamine (TODO). 11/01 (LF) Added @ to stop the o in laksos from being deleted. Hartman's cascade does not delete the vowel of the final syllable ever, so this is meant to capture that. (11/08 LF) separated into two rules for before and after the stress. This rule is meant to apply between consonants in the syllable immediately before the primary stress. Seems to work.
 
@@ -680,7 +689,7 @@ $ɸ > h / __ [-cons] $ phi aspiration TODO fix this rule. It is likely -cons, bu
 
 $ɸ > [+strid] $ phi_eff
 
-h > ∅ $ h_deletion
+$h > ∅ $ h_deletion Suppressed, DiaCLESp Claude fix 11 (Dec 24 2026): it would delete h before Middle Spanish; replaced by the rule after the flag.
 
 $[+syl,+front,-lo] > [+hi] / [-syl,+front,-lo] __ [+hi,+front] $bilateral raising. CM note @Aug31: this is not supposed to target /a/ because apparently Hartmann is treating it as +back. Fixed to dodge lo as this was causing an error not in Hartmann. TODO also, largely bled in first runthrough -- check again in second.
 
@@ -715,6 +724,9 @@ $[-son,+cor,+ant] > [+strid,+cont,-distr] / __ [-son] $ "azgo" (Seems to only ha
 s̪ > s / __ [-son]
 
 ~Middle Spanish
+
+h > ∅ $ h_deletion. Was in Old Spanish (rule 199), moved here so that h < f lasts into Middle Spanish. DiaCLESp Claude fix 11 (Dec 24 2026)
+[-cons,-syl,+front] > [+cons,-son] / {[+syl]; #} __ [-cons] $ glide fortition, general. DiaCLESp Claude fix 12 (Dec 24 2026): follows h-loss, so that initial je- hardens alike in yegua and hierro (hierro = yerro).
 
 ʃ > x $ palatal velarization
 

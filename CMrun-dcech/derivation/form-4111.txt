@@ -1,20 +1,11 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4111:
-... >>> ... ( GOLD : ...) :
-... 
-Late Latin stage form : ...
-*#rɛlɑmpikˈɑrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#relɑmpikˈɑre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#relɑmpekˈɑre# | 59 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#relɑmpekˈɑre#
-*#relɑmpeɡˈɑre# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
-*#ɾelɑmpeɡˈɑɾe# | 162 : r > ɾ 
-*#relɑmpeɡˈɑɾe# | 164 : ɾ > r / # __
-Old Spanish stage form : *#relɑmpeɡˈɑɾe#
-*#relɑmpɡˈɑɾe# | 183 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
-*#relɑmpkˈɑɾe# | 210 : [-son] > [-voi] / [-voi] __
-*#relɑmwkˈɑɾe# | 213 : [+cons,+lab] > w / __ [+back,+cons]
-*#relɑo̯mwkˈɑɾe# | 214 : ∅ > o̯ / [+syl] __ [+ant] w [+back]
-*#relɑwmkˈɑɾe# | 224 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
-*#relɑwmkˈɑɾ# | 261 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#relɑwmkˈɑɾ#
-Final form : ...
+#sˈɑbolum# >>> *#sˈɑblo# ( GOLD : #sˈɑbɑlo#) :
+s ˈɑ b o l u m 
+Late Latin stage form : *#sˈɑbolum#
+*#sˈɑblum# | 28 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [-syl,-son] __ [+son,+cons,+lat] ( [-syl] )* [+syl]
+*#sˈɑblu# | 35 : [+nas] > ∅ / [-stres] __ #
+*#sˈɑblo# | 60 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#sˈɑblo#
+Old Spanish stage form : *#sˈɑblo#
+Middle Spanish stage form : *#sˈɑblo#
+Final form : *#sˈɑblo#

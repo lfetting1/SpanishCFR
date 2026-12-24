@@ -1,12 +1,20 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 2260:
-#ˈɑrɡomɑm# >>> *#ˈɑɾɡomɑ# ( GOLD : #ˈɑɾɡomɑ#) :
-ˈɑ r ɡ o m ɑ m 
-Late Latin stage form : *#ˈɑrɡomɑm#
-*#ˈɑrɡomɑ# | 34 : [+nas] > ∅ / [-stres] __ #
-*#ˈɑrɡɔmɑ# | 55 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
-*#ˈɑrɡomɑ# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-Proto-Ibero-Romance stage form : *#ˈɑrɡomɑ#
-*#ˈɑɾɡomɑ# | 162 : r > ɾ 
-Old Spanish stage form : *#ˈɑɾɡomɑ#
-Middle Spanish stage form : *#ˈɑɾɡomɑ#
-Final form : *#ˈɑɾɡomɑ#
+#ˌosikˈɑːre# >>> *#osɡˈɑɾ# ( GOLD : #ˈɑsko#) :
+ˌo s i k ˈɑː r e 
+Late Latin stage form : *#ˌosikˈɑːre#
+*#ˌosikˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ˌɔsikˈɑːrɛ# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#ˌosikˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˌosekˈɑːre# | 60 : [+syl,-long] > [-hi] 
+*#ˌosekˈɑre# | 61 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#ˌosekˈɑre#
+*#ˌozekˈɑre# | 124 : [-son,+cont] > [+voi] / [-cons] __ [+son]
+*#ˌozeɡˈɑre# | 125 : [-cont] > [+voi] / [+syl] __ [+son]
+*#ˌozeɡˈɑɾe# | 163 : r > ɾ 
+Old Spanish stage form : *#ˌozeɡˈɑɾe#
+*#ˌozɡˈɑɾe# | 185 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+*#ˌozɡˈɑɾ# | 262 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+*#ˌosɡˈɑɾ# | 280 : [+strid] > [-voi] 
+Middle Spanish stage form : *#ˌosɡˈɑɾ#
+*#osɡˈɑɾ# | 291 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#osɡˈɑɾ#

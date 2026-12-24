@@ -1,15 +1,25 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 365:
-#hˈed̪erɑ# >>> *#ʝˈed̪ɾɑ# ( GOLD : #ʝˈed̪ɾɑ#) :
-h ˈe d̪ e r ɑ 
-*#ˈed̪erɑ# | 0 : h > ∅ 
-Late Latin stage form : *#ˈed̪erɑ#
-*#ˈed̪rɑ# | 30 : [+syl,-prim,-long,-lo] > ∅ / [-cons] [+cons] __ r [+syl]
-*#ˈɛd̪rɑ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-Proto-Ibero-Romance stage form : *#ˈɛd̪rɑ#
-*#ˈɛed̪rɑ# | 140 : ∅ > e / [-tense,+prim] __
-*#jˈed̪rɑ# | 141 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-*#jˈed̪ɾɑ# | 162 : r > ɾ 
-Old Spanish stage form : *#jˈed̪ɾɑ#
-*#ʝˈed̪ɾɑ# | 177 : [-cons,-syl,+front] > [+cons,-son,0tense] / # __ [-cons]
-Middle Spanish stage form : *#ʝˈed̪ɾɑ#
-Final form : *#ʝˈed̪ɾɑ#
+#hˌord̪ˈeolum# >>> *#oɾθwˈelo# ( GOLD : #oɾθwˈelo#) :
+h ˌo r d̪ ˈe o l u m 
+*#ˌord̪ˈeolum# | 0 : h > ∅ 
+Late Latin stage form : *#ˌord̪ˈeolum#
+*#ˌord̪ˈeolu# | 35 : [+nas] > ∅ / [-stres] __ #
+*#ˌord̪eˈolu# | 43 : [+prim,-lo] [-stres] > [-stres,-prim,+syl,+son] [+prim,+stres,+syl,+son]/ __ [-strid,+cor]
+*#ˌord̪jˈolu# | 53 : [+syl,-prim,-lo,-back] > [-syl,-long,+hi,0stres,0prim,-splng] / __ [+syl,+back]
+*#ˌɔrd̪jˈɔlu# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#ˌord̪jˈɔlu# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˌord̪jˈɔlo# | 60 : [+syl,-long] > [-hi] 
+*#ˌord͡ʒjˈɔlo# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#ˌord͡ʒˈɔlo# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#ˌord͡ʒˈɔlo#
+*#ˌort͡ʃˈɔlo# | 115 : d͡ʒ > t͡ʃ / [-syl] __
+*#ˌort͡ʃˈɔelo# | 141 : ∅ > e / [-tense,+prim] __
+*#ˌort͡ʃwˈelo# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#ˌort͡swˈelo# | 161 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+*#ˌoɾt͡swˈelo# | 163 : r > ɾ 
+Old Spanish stage form : *#ˌoɾt͡swˈelo#
+*#ˌoɾs̪wˈelo# | 279 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#ˌoɾs̪wˈelo#
+*#ˌoɾθwˈelo# | 286 : s̪ > θ 
+*#oɾθwˈelo# | 291 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#oɾθwˈelo#

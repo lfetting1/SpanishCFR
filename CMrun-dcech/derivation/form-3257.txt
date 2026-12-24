@@ -1,14 +1,27 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3257:
-#ɡrˈuem# >>> *#ɡɾˈoj# ( GOLD : #ɡɾˈuʝɑ#) :
-ɡ r ˈu e m 
-Late Latin stage form : *#ɡrˈuem#
-*#ɡrˈue# | 34 : [+nas] > ∅ / [-stres] __ #
-*#ɡrˈuɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ɡrˈue# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ɡrˈoe# | 59 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#ɡrˈoe#
-*#ɡrˈoj# | 128 : [+front,+syl,-stres] > j / [+syl,+back] __
-*#ɡɾˈoj# | 162 : r > ɾ 
-Old Spanish stage form : *#ɡɾˈoj#
-Middle Spanish stage form : *#ɡɾˈoj#
-Final form : *#ɡɾˈoj#
+#wˈomikem# >>> ... ( GOLD : ...) :
+w ˈo m i k e m 
+Late Latin stage form : *#wˈomikem#
+*#ɣʷˈomikem# | 17 : w > ɣʷ / __ [+syl]
+*#ɣʷˈomike# | 35 : [+nas] > ∅ / [-stres] __ #
+*#ɣʷˈomikɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ɣʷˈɔmikɛ# | 56 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
+*#ɣʷˈɔmike# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ɣʷˈɔmeke# | 60 : [+syl,-long] > [-hi] 
+*#ɣʷˈɔmekje# | 80 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#ɣʷˈɔmet͡ʃje# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#ɣʷˈɔmet͡ʃe# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+*#vˈɔmet͡ʃe# | 91 : ɣʷ > v 
+Proto-Ibero-Romance stage form : *#vˈɔmet͡ʃe#
+*#vˈɔmed͡ʒe# | 125 : [-cont] > [+voi] / [+syl] __ [+son]
+*#vˈɔemed͡ʒe# | 141 : ∅ > e / [-tense,+prim] __
+*#vwˈemed͡ʒe# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#vwˈemed͡ze# | 161 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#vwˈemed͡ze#
+*#vwˈemd͡ze# | 186 : [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @
+*#bwˈemd͡ze# | 258 : v > b / __ ( ɾ ) [-cons]
+*#bwˈen̪d͡ze# | 278 : m > n̪ / __ [+cor,+cons]
+*#bwˈen̪z̪e# | 279 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+*#bwˈen̪s̪e# | 280 : [+strid] > [-voi] 
+Middle Spanish stage form : *#bwˈen̪s̪e#
+Final form : ...

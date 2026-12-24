@@ -1,21 +1,18 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 2916:
-#lˌɑksˈɑːre# >>> *#lexˈɑɾ# ( GOLD : #d̪exˈɑɾ#) :
-l ˌɑ k s ˈɑː r e 
-Late Latin stage form : *#lˌɑksˈɑːre#
-*#lˌɑxsˈɑːre# | 38 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#lˌɑxsˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#lˌɑxsˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#lˌɑxsˈɑre# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#lˌɑxsˈɑre#
-*#lˌɑjsˈɑre# | 132 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
-*#lˌɑjsˈɑɾe# | 162 : r > ɾ 
-Old Spanish stage form : *#lˌɑjsˈɑɾe#
-*#lˌejsˈɑɾe# | 212 : {ɑ w;ɑ j;ˌɑ w;ˌɑ j;ˈɑ w;ˈɑ j} > {o w;e j;ˌo w;ˌe j;ˈo w;ˈe j} 
-*#lˌejʃˈɑɾe# | 227 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
-*#lˌeːʃˈɑɾe# | 229 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
-*#lˌeʃˈɑɾe# | 230 : [+syl] > [-long,-splng] 
-*#lˌeʃˈɑɾ# | 261 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#lˌeʃˈɑɾ#
-*#lˌexˈɑɾ# | 282 : ʃ > x 
-*#lexˈɑɾ# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#lexˈɑɾ#
+#sˌubˈellɑm# >>> *#sobˈiʝɑ# ( GOLD : ...) :
+s ˌu b ˈe l l ɑ m 
+Late Latin stage form : *#sˌubˈellɑm#
+*#sˌubˈellɑ# | 35 : [+nas] > ∅ / [-stres] __ #
+*#sˌubˈɛllɑ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#sˌobˈɛllɑ# | 60 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#sˌobˈɛllɑ#
+*#sˌobˈɛellɑ# | 141 : ∅ > e / [-tense,+prim] __
+*#sˌobjˈellɑ# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#sˌobjˈeʎɑ# | 172 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
+Old Spanish stage form : *#sˌobjˈeʎɑ#
+*#sˌobjˈiʎɑ# | 226 : [-hi,-lo,+syl,+front] > [+hi] / j __ ʎ
+*#sˌobˈiʎɑ# | 243 : [-syl,-cons,+hi,+front] > ∅ / __ [+hi,+front]
+Middle Spanish stage form : *#sˌobˈiʎɑ#
+*#sobˈiʎɑ# | 291 : [-prim] > [-stres,-prim,+syl,+son] 
+*#sobˈiʝɑ# | 292 : ʎ > ʝ 
+Final form : *#sobˈiʝɑ#

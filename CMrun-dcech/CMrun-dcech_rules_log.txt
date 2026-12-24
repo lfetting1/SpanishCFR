@@ -14,6 +14,7 @@ h > ∅
 [+nas] > n̪ / __ [+cons]
 n̪ > m / __ [+lab,-round]
 ð > d̪ / l __
+d̪ > m / [-cons] __ [-stres] n̪ [-stres]
 w > ɣʷ / __ [+syl]
 j > ʝ / [+syl] __ [+syl]
 [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
@@ -175,12 +176,13 @@ v > hʷ / [+back,+syl] __
 ɸ > h / __ [+son,+cont,-round] [+syl]
 ɸ > h / __ [+syl]
 [-cons,-syl,+front] > [+cons,-son,0tense] / [+syl] __ [-cons]
-[-cons,-syl,+front] > [+cons,-son,0tense] / # __ [-cons]
+[-cons,-syl,+front] > [+cons,-son,0tense] / # __ [+round]
 [+hi,+syl] > [-hi] / [+syl,+prim] ( @ )* ( [-syl] )* __ #
 ɟ > ʒ 
 ʝ > ʒ / # __ [+round]
 ʝ > ʒ / [-syl] __ [+round]
 [-voi,+cons] [+lat] > t͡ʃ/ @ __
+e > ɑ / # [+lo] l __ [+cons,mant,mlab] [-hi,+syl]
 [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
 [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @
 [-lo,-hi,+syl,-stres] > ∅ / [+prim] ( [-cons] ) [-cont] [+cons] __ r [+syl]
@@ -197,9 +199,8 @@ hʷ > v
 [-voi,-strid,+lab] > k / __ ʎ
 [-cont,-voi] > ∅ / # __ ʎ
 ɸ > f 
-h > ∅ 
 [-cons,-syl,+front] > [+cons,-son,0tense] / [+syl] __ [-cons]
-[-cons,-syl,+front] > [+cons,-son,0tense] / # __ [-cons]
+[-cons,-syl,+front] > [+cons,-son,0tense] / # __ [+round]
 [+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+cons,-son]
 [+cons,-strid,αvoi] > ∅ / [+cons,-nas] __ [+cons,-son,αvoi]
 [+cons,-strid,αvoi] > ∅ / [+cons,αvoi] __ [+cons,-son,-strid]
@@ -265,7 +266,6 @@ e > ∅ / [+syl] [+lat,+ant] __ #
 e > ∅ / [+syl] [+nas,+cor,+ant] __ #
 e > ∅ / [+syl] [+strid,-front] __ #
 [+round,-syl,-cons] > ∅ / [+lab] [+son,+cons] __ [+syl]
-h > ∅ 
 [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
 [-syl,-cons,+hi,+front] > ∅ / [+hi,+front] __
 [-syl,-cons,+hi,+front] > ∅ / __ [+front,+cons]
@@ -280,6 +280,9 @@ m > n̪ / __ [+cor,+cons]
 [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
 [+strid] > [-voi] 
 s̪ > s / __ [-son]
+h > ∅ 
+[-cons,-syl,+front] > [+cons,-son,0tense] / [+syl] __ [-cons]
+[-cons,-syl,+front] > [+cons,-son,0tense] / # __ [-cons]
 ʃ > x 
 s̪ > θ 
 ɾ > r / # __

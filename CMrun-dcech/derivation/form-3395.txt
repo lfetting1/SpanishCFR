@@ -1,17 +1,21 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3395:
-#ˌin̪sˈert̪um# >>> *#in̪sjˈeɾt̪o# ( GOLD : #in̪xˈeɾt̪o#) :
-ˌi n̪ s ˈe r t̪ u m 
-*#ˌiːn̪sˈert̪um# | 2 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [+cont,-son]
-Late Latin stage form : *#ˌiːn̪sˈert̪um#
-*#ˌiːn̪sˈert̪u# | 34 : [+nas] > ∅ / [-stres] __ #
-*#ˌiːn̪sˈɛrt̪u# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ˌiːn̪sˈɛrt̪o# | 59 : [+syl,-long] > [-hi] 
-*#ˌin̪sˈɛrt̪o# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#ˌin̪sˈɛrt̪o#
-*#ˌin̪sˈɛert̪o# | 140 : ∅ > e / [-tense,+prim] __
-*#ˌin̪sjˈert̪o# | 141 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-*#ˌin̪sjˈeɾt̪o# | 162 : r > ɾ 
-Old Spanish stage form : *#ˌin̪sjˈeɾt̪o#
-Middle Spanish stage form : *#ˌin̪sjˈeɾt̪o#
-*#in̪sjˈeɾt̪o# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#in̪sjˈeɾt̪o#
+#hˌospit̪ˈɑːriː# >>> *#ost̪ˈɑɾ# ( GOLD : #osped̪ˈɑɾ#) :
+h ˌo s p i t̪ ˈɑː r iː 
+*#ˌospit̪ˈɑːriː# | 0 : h > ∅ 
+Late Latin stage form : *#ˌospit̪ˈɑːriː#
+*#ˌɔspit̪ˈɑːriː# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#ˌospit̪ˈɑːriː# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˌospet̪ˈɑːriː# | 60 : [+syl,-long] > [-hi] 
+*#ˌospet̪ˈɑri# | 61 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#ˌospet̪ˈɑri#
+*#ˌosped̪ˈɑri# | 125 : [-cont] > [+voi] / [+syl] __ [+son]
+*#ˌosped̪ˈɑɾi# | 163 : r > ɾ 
+Old Spanish stage form : *#ˌosped̪ˈɑɾi#
+*#ˌosped̪ˈɑɾe# | 179 : [+hi,+syl] > [-hi] / [+syl,+prim] ( @ )* ( [-syl] )* __ #
+*#ˌospd̪ˈɑɾe# | 185 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+*#ˌosd̪ˈɑɾe# | 203 : [+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+cons,-son]
+*#ˌost̪ˈɑɾe# | 211 : [-son] > [-voi] / [-voi] __
+*#ˌost̪ˈɑɾ# | 262 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+Middle Spanish stage form : *#ˌost̪ˈɑɾ#
+*#ost̪ˈɑɾ# | 291 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#ost̪ˈɑɾ#

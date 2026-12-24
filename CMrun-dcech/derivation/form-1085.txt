@@ -1,22 +1,18 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1085:
-#pˌun̪kt̪iˈɑːre# >>> *#pun̪θˈɑɾ# ( GOLD : #pun̪θˈɑɾ#) :
-p ˌu n̪ k t̪ i ˈɑː r e 
-*#pˌuːn̪kt̪iˈɑːre# | 3 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [-son] [-son]
-*#pˌuːn̪t̪iˈɑːre# | 8 : [+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi]
-Late Latin stage form : *#pˌuːn̪t̪iˈɑːre#
-*#pˌuːn̪t̪jˈɑːre# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#pˌuːn̪t̪jˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#pˌuːn̪t̪jˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#pˌun̪t̪jˈɑre# | 60 : [+syl] > [-long,-splng] 
-*#pˌun̪t͡ʃjˈɑre# | 81 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#pˌun̪t͡ʃˈɑre# | 86 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#pˌun̪t͡ʃˈɑre#
-*#pˌun̪t͡sˈɑre# | 160 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-*#pˌun̪t͡sˈɑɾe# | 162 : r > ɾ 
-Old Spanish stage form : *#pˌun̪t͡sˈɑɾe#
-*#pˌun̪t͡sˈɑɾ# | 261 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-*#pˌun̪s̪ˈɑɾ# | 279 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-Middle Spanish stage form : *#pˌun̪s̪ˈɑɾ#
-*#pˌun̪θˈɑɾ# | 283 : s̪ > θ 
-*#pun̪θˈɑɾ# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#pun̪θˈɑɾ#
+#rˈet̪in̪ɑm# >>> *#rjˈen̪d̪ɑ# ( GOLD : #rjˈen̪d̪ɑ#) :
+r ˈe t̪ i n̪ ɑ m 
+Late Latin stage form : *#rˈet̪in̪ɑm#
+*#rˈet̪in̪ɑ# | 35 : [+nas] > ∅ / [-stres] __ #
+*#rˈɛt̪in̪ɑ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#rˈɛt̪en̪ɑ# | 60 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#rˈɛt̪en̪ɑ#
+*#rˈɛd̪en̪ɑ# | 125 : [-cont] > [+voi] / [+syl] __ [+son]
+*#rˈɛed̪en̪ɑ# | 141 : ∅ > e / [-tense,+prim] __
+*#rjˈed̪en̪ɑ# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#ɾjˈed̪en̪ɑ# | 163 : r > ɾ 
+*#rjˈed̪en̪ɑ# | 165 : ɾ > r / # __
+Old Spanish stage form : *#rjˈed̪en̪ɑ#
+*#rjˈed̪n̪ɑ# | 186 : [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @
+*#rjˈen̪d̪ɑ# | 245 : d̪ n̪ > n̪ d̪ 
+Middle Spanish stage form : *#rjˈen̪d̪ɑ#
+Final form : *#rjˈen̪d̪ɑ#

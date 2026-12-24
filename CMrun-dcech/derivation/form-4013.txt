@@ -1,18 +1,20 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4013:
-#prˌae̯st̪ˈɑːre# >>> *#pɾest̪ˈɑɾ# ( GOLD : #pɾest̪ˈɑɾ#) :
-p r ˌa e̯ s t̪ ˈɑː r e 
-Late Latin stage form : *#prˌae̯st̪ˈɑːre#
-*#prˌae̯s̪t̪ˈɑːre# | 18 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#prˌɛe̯s̪t̪ˈɑːre# | 19 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
-*#prˌɛːs̪t̪ˈɑːre# | 20 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
-*#prˌɛːs̪t̪ˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#prˌeːs̪t̪ˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#prˌes̪t̪ˈɑre# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#prˌes̪t̪ˈɑre#
-*#pɾˌes̪t̪ˈɑɾe# | 162 : r > ɾ 
-Old Spanish stage form : *#pɾˌes̪t̪ˈɑɾe#
-*#pɾˌes̪t̪ˈɑɾ# | 261 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-*#pɾˌest̪ˈɑɾ# | 281 : s̪ > s / __ [-son]
-Middle Spanish stage form : *#pɾˌest̪ˈɑɾ#
-*#pɾest̪ˈɑɾ# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#pɾest̪ˈɑɾ#
+#rˌɑːsˈoːrium# >>> *#rɑswˈeɾo# ( GOLD : #rɑsˈeɾo#) :
+r ˌɑː s ˈoː r i u m 
+Late Latin stage form : *#rˌɑːsˈoːrium#
+*#rˌɑːsˈoːriu# | 35 : [+nas] > ∅ / [-stres] __ #
+*#rˌɑːsˈoːrju# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#rˌɑːsˈoːrjo# | 60 : [+syl,-long] > [-hi] 
+*#rˌɑsˈorjo# | 61 : [+syl] > [-long,-splng] 
+*#rˌɑsˈoe̯rjo# | 105 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
+*#rˌɑsˈojro# | 113 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
+Proto-Ibero-Romance stage form : *#rˌɑsˈojro#
+*#rˌɑzˈojro# | 124 : [-son,+cont] > [+voi] / [-cons] __ [+son]
+*#ɾˌɑzˈojɾo# | 163 : r > ɾ 
+*#rˌɑzˈojɾo# | 165 : ɾ > r / # __
+Old Spanish stage form : *#rˌɑzˈojɾo#
+*#rˌɑzwˈeɾo# | 252 : [+syl,-lo,αstres,βprim,ɣhi,+back] [-cons,-syl,+hi] > [-syl,+hi,0stres,0prim] [+syl,αstres,βprim,ɣhi,+son]/ __ @
+*#rˌɑswˈeɾo# | 280 : [+strid] > [-voi] 
+Middle Spanish stage form : *#rˌɑswˈeɾo#
+*#rɑswˈeɾo# | 291 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#rɑswˈeɾo#

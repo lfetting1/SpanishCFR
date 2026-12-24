@@ -1,21 +1,22 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1475:
-#ˌɑmbit̪ˈɑːre# >>> *#ɑn̪d̪ˈɑɾ# ( GOLD : #ɑn̪d̪ˈɑɾ#) :
-ˌɑ m b i t̪ ˈɑː r e 
-*#ˌɑn̪bit̪ˈɑːre# | 13 : [+nas] > n̪ / __ [+cons]
-*#ˌɑmbit̪ˈɑːre# | 14 : n̪ > m / __ [+lab,-round]
-Late Latin stage form : *#ˌɑmbit̪ˈɑːre#
-*#ˌɑmbit̪ˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ˌɑmbit̪ˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ˌɑmbet̪ˈɑːre# | 59 : [+syl,-long] > [-hi] 
-*#ˌɑmbet̪ˈɑre# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#ˌɑmbet̪ˈɑre#
-*#ˌɑmbed̪ˈɑre# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
-*#ˌɑmbed̪ˈɑɾe# | 162 : r > ɾ 
-Old Spanish stage form : *#ˌɑmbed̪ˈɑɾe#
-*#ˌɑmbd̪ˈɑɾe# | 183 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
-*#ˌɑmd̪ˈɑɾe# | 204 : [+cons,-strid,αvoi] > ∅ / [+cons,αvoi] __ [+cons,-son,-strid]
-*#ˌɑn̪d̪ˈɑɾe# | 211 : m > n̪ / __ d̪
-*#ˌɑn̪d̪ˈɑɾ# | 261 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#ˌɑn̪d̪ˈɑɾ#
-*#ɑn̪d̪ˈɑɾ# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#ɑn̪d̪ˈɑɾ#
+#ˌɑrˈeolɑm# >>> *#iɾwˈelɑ# ( GOLD : #iɾwˈelɑ#) :
+ˌɑ r ˈe o l ɑ m 
+Late Latin stage form : *#ˌɑrˈeolɑm#
+*#ˌɑrˈeolɑ# | 35 : [+nas] > ∅ / [-stres] __ #
+*#ˌɑreˈolɑ# | 43 : [+prim,-lo] [-stres] > [-stres,-prim,+syl,+son] [+prim,+stres,+syl,+son]/ __ [-strid,+cor]
+*#ˌɑrjˈolɑ# | 53 : [+syl,-prim,-lo,-back] > [-syl,-long,+hi,0stres,0prim,-splng] / __ [+syl,+back]
+*#ˌɑrjˈɔlɑ# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#ˌɑe̯rjˈɔlɑ# | 105 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
+*#ˌɑjrˈɔlɑ# | 113 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
+Proto-Ibero-Romance stage form : *#ˌɑjrˈɔlɑ#
+*#ˌɑjrˈɔelɑ# | 141 : ∅ > e / [-tense,+prim] __
+*#ˌɑjrwˈelɑ# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#ˌɑjɾwˈelɑ# | 163 : r > ɾ 
+Old Spanish stage form : *#ˌɑjɾwˈelɑ#
+*#ˌejɾwˈelɑ# | 213 : {ɑ w;ɑ j;ˌɑ w;ˌɑ j;ˈɑ w;ˈɑ j} > {o w;e j;ˌo w;ˌe j;ˈo w;ˈe j} 
+*#ˌeːɾwˈelɑ# | 230 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
+*#ˌeɾwˈelɑ# | 231 : [+syl] > [-long,-splng] 
+*#ˌiɾwˈelɑ# | 255 : [+syl,-lo,-hi] > [+hi] / __ [-syl,+son] [-cons,-syl]
+Middle Spanish stage form : *#ˌiɾwˈelɑ#
+*#iɾwˈelɑ# | 291 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#iɾwˈelɑ#
