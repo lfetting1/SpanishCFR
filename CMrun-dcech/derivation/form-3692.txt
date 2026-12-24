@@ -1,18 +1,20 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3692:
-#mˌed̪ˈipsimum# >>> *#meˈesmo# ( GOLD : #mˈismo#) :
-m ˌe d̪ ˈi p s i m u m 
-Late Latin stage form : *#mˌed̪ˈipsimum#
-*#mˌed̪ˈipsmum# | 26 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [+cor,+strid] __ [+cons,-back] ( [-syl] )* [+syl]
-*#mˌed̪ˈipsmu# | 35 : [+nas] > ∅ / [-stres] __ #
-*#mˌed̪ˈismu# | 38 : [+cons] > ∅ / __ [+strid,+cor] [+cons]
-*#mˌɛd̪ˈismu# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#mˌed̪ˈismu# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#mˌed̪ˈesmo# | 60 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#mˌed̪ˈesmo#
-*#mˌeˈesmo# | 117 : d̪ > ∅ / [+syl,-hi,-lo] __ [+syl]
-*#mˌeˈezmo# | 124 : [-son,+cont] > [+voi] / [-cons] __ [+son]
-Old Spanish stage form : *#mˌeˈezmo#
-*#mˌeˈesmo# | 280 : [+strid] > [-voi] 
-Middle Spanish stage form : *#mˌeˈesmo#
-*#meˈesmo# | 291 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#meˈesmo#
+#mˌisˈellum# >>> *#mesˈiʝo# ( GOLD : ...) :
+m ˌi s ˈe l l u m 
+Late Latin stage form : *#mˌisˈellum#
+*#mˌisˈellu# | 35 : [+nas] > ∅ / [-stres] __ #
+*#mˌisˈɛllu# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#mˌesˈɛllo# | 60 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#mˌesˈɛllo#
+*#mˌezˈɛllo# | 125 : [-son,+cont] > [+voi] / [-cons] __ [+son]
+*#mˌezˈɛello# | 145 : ∅ > e / [-tense,+prim] __
+*#mˌezjˈello# | 146 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#mˌezjˈeʎo# | 176 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
+Old Spanish stage form : *#mˌezjˈeʎo#
+*#mˌezjˈiʎo# | 230 : [-hi,-lo,+syl,+front] > [+hi] / j __ ʎ
+*#mˌezˈiʎo# | 247 : [-syl,-cons,+hi,+front] > ∅ / __ [+hi,+front]
+*#mˌesˈiʎo# | 284 : [+strid] > [-voi] 
+Middle Spanish stage form : *#mˌesˈiʎo#
+*#mesˈiʎo# | 295 : [-prim] > [-stres,-prim,+syl,+son] 
+*#mesˈiʝo# | 296 : ʎ > ʝ 
+Final form : *#mesˈiʝo#

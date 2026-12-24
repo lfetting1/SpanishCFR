@@ -1,25 +1,16 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 2734:
-#d̪ˌeːhˌon̪est̪ˈɑːre# >>> *#xon̪est̪ˈɑɾ# ( GOLD : #d̪ˌen̪ost̪ˈɑɾ#) :
-d̪ ˌeː h ˌo n̪ e s t̪ ˈɑː r e 
-*#d̪ˌeːˌon̪est̪ˈɑːre# | 0 : h > ∅ 
-Late Latin stage form : *#d̪ˌeːˌon̪est̪ˈɑːre#
-*#d̪ˌeːˌon̪es̪t̪ˈɑːre# | 19 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#d̪jˌon̪es̪t̪ˈɑːre# | 53 : [+syl,-prim,-lo,-back] > [-syl,-long,+hi,0stres,0prim,-splng] / __ [+syl,+back]
-*#d̪jˌon̪ɛs̪t̪ˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#d̪jˌɔn̪ɛs̪t̪ˈɑːrɛ# | 56 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
-*#d̪jˌon̪es̪t̪ˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#d̪jˌon̪es̪t̪ˈɑre# | 61 : [+syl] > [-long,-splng] 
-*#d͡ʒjˌon̪es̪t̪ˈɑre# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#d͡ʒˌon̪es̪t̪ˈɑre# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#d͡ʒˌon̪es̪t̪ˈɑre#
-*#ʝˌon̪es̪t̪ˈɑre# | 116 : d͡ʒ > ʝ 
-*#ʝˌon̪es̪t̪ˈɑɾe# | 163 : r > ɾ 
-Old Spanish stage form : *#ʝˌon̪es̪t̪ˈɑɾe#
-*#ʒˌon̪es̪t̪ˈɑɾe# | 181 : ʝ > ʒ / # __ [+round]
-*#ʒˌon̪es̪t̪ˈɑɾ# | 262 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-*#ʃˌon̪es̪t̪ˈɑɾ# | 280 : [+strid] > [-voi] 
-*#ʃˌon̪est̪ˈɑɾ# | 281 : s̪ > s / __ [-son]
-Middle Spanish stage form : *#ʃˌon̪est̪ˈɑɾ#
-*#xˌon̪est̪ˈɑɾ# | 285 : ʃ > x 
-*#xon̪est̪ˈɑɾ# | 291 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#xon̪est̪ˈɑɾ#
+#d̪ˌeːn̪ˌot̪ˈɑːre# >>> *#d̪en̪od̪ˈɑɾ# ( GOLD : #d̪ˌen̪od̪ˈɑɾ#) :
+d̪ ˌeː n̪ ˌo t̪ ˈɑː r e 
+Late Latin stage form : *#d̪ˌeːn̪ˌot̪ˈɑːre#
+*#d̪ˌeːn̪ˌot̪ˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#d̪ˌeːn̪ˌɔt̪ˈɑːrɛ# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#d̪ˌeːn̪ˌot̪ˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#d̪ˌen̪ˌot̪ˈɑre# | 61 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#d̪ˌen̪ˌot̪ˈɑre#
+*#d̪ˌen̪ˌod̪ˈɑre# | 126 : [-cont] > [+voi] / [+syl] __ [+son]
+*#d̪ˌen̪ˌod̪ˈɑɾe# | 167 : r > ɾ 
+Old Spanish stage form : *#d̪ˌen̪ˌod̪ˈɑɾe#
+*#d̪ˌen̪ˌod̪ˈɑɾ# | 266 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+Middle Spanish stage form : *#d̪ˌen̪ˌod̪ˈɑɾ#
+*#d̪en̪od̪ˈɑɾ# | 295 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#d̪en̪od̪ˈɑɾ#

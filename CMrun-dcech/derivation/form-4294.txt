@@ -1,15 +1,14 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4294:
-#t̪ˈest̪em# >>> ... ( GOLD : ...) :
-t̪ ˈe s t̪ e m 
-Late Latin stage form : *#t̪ˈest̪em#
-*#t̪ˈes̪t̪em# | 19 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#t̪ˈes̪t̪e# | 35 : [+nas] > ∅ / [-stres] __ #
-*#t̪ˈɛs̪t̪ɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#t̪ˈɛs̪t̪e# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-Proto-Ibero-Romance stage form : *#t̪ˈɛs̪t̪e#
-*#t̪ˈɛes̪t̪e# | 141 : ∅ > e / [-tense,+prim] __
-*#t̪jˈes̪t̪e# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-Old Spanish stage form : *#t̪jˈes̪t̪e#
-*#t̪jˈest̪e# | 281 : s̪ > s / __ [-son]
-Middle Spanish stage form : *#t̪jˈest̪e#
-Final form : ...
+#t̪ˈerkos# >>> *#t̪jˈeɾkos# ( GOLD : #t̪ˈeɾko#) :
+t̪ ˈe r k o s 
+Late Latin stage form : *#t̪ˈerkos#
+*#t̪ˈɛrkos# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#t̪ˈɛrkɔs# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#t̪ˈɛrkos# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+Proto-Ibero-Romance stage form : *#t̪ˈɛrkos#
+*#t̪ˈɛerkos# | 145 : ∅ > e / [-tense,+prim] __
+*#t̪jˈerkos# | 146 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#t̪jˈeɾkos# | 167 : r > ɾ 
+Old Spanish stage form : *#t̪jˈeɾkos#
+Middle Spanish stage form : *#t̪jˈeɾkos#
+Final form : *#t̪jˈeɾkos#

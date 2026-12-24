@@ -1,15 +1,19 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3921:
-#t̪rˈiped̪es# >>> *#t̪ɾˈebes# ( GOLD : #t̪ɾˈebed̪es#) :
-t̪ r ˈi p e d̪ e s 
-Late Latin stage form : *#t̪rˈiped̪es#
-*#t̪rˈipɛd̪ɛs# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#t̪rˈiped̪es# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#t̪rˈeped̪es# | 60 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#t̪rˈeped̪es#
-*#t̪rˈepees# | 117 : d̪ > ∅ / [+syl,-hi,-lo] __ [+syl]
-*#t̪rˈebees# | 125 : [-cont] > [+voi] / [+syl] __ [+son]
-*#t̪ɾˈebees# | 163 : r > ɾ 
-Old Spanish stage form : *#t̪ɾˈebees#
-*#t̪ɾˈebes# | 232 : [+syl,-prim,αhi,βback,ɣfront,ðlo,θround,ɸtense] > ∅ / [+syl,αhi,βback,ɣfront,ðlo,θround,ɸtense] __
-Middle Spanish stage form : *#t̪ɾˈebes#
-Final form : *#t̪ɾˈebes#
+#pˈed̪isˈun̪ɡulɑm# >>> *#pjˈesˈon̪ɡlɑ# ( GOLD : #peθˈuɲɑ#) :
+p ˈe d̪ i s ˈu n̪ ɡ u l ɑ m 
+Late Latin stage form : *#pˈed̪isˈun̪ɡulɑm#
+*#pˈed̪isˈun̪ɡlɑm# | 28 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [-syl,-son] __ [+son,+cons,+lat] ( [-syl] )* [+syl]
+*#pˈed̪isˈun̪ɡlɑ# | 35 : [+nas] > ∅ / [-stres] __ #
+*#pˈɛd̪isˈun̪ɡlɑ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#pˈɛd̪esˈon̪ɡlɑ# | 60 : [+syl,-long] > [-hi] 
+*#pˈɛd̪sˈon̪ɡlɑ# | 116 : [-stres,-lo,-hi] > ∅ / [+syl,+prim] ( [+son,+cont] ) [-cont,-lab,-delrel] __ [-voi] [+syl]
+Proto-Ibero-Romance stage form : *#pˈɛd̪sˈon̪ɡlɑ#
+*#pˈɛssˈon̪ɡlɑ# | 134 : [-cont,-son] > [αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] / __ [-son,+cons,αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround]
+*#pˈɛessˈon̪ɡlɑ# | 145 : ∅ > e / [-tense,+prim] __
+*#pjˈessˈon̪ɡlɑ# | 146 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#pjˈessˈon̪ɡʎɑ# | 155 : [+lat] > ʎ / [-son] __ [-round]
+*#pjˈesˈon̪ɡʎɑ# | 158 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
+Old Spanish stage form : *#pjˈesˈon̪ɡʎɑ#
+*#pjˈesˈon̪ɡlɑ# | 201 : ʎ > l / [+cons,+voi] __
+Middle Spanish stage form : *#pjˈesˈon̪ɡlɑ#
+Final form : *#pjˈesˈon̪ɡlɑ#

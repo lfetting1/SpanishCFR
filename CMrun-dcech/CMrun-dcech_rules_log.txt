@@ -113,17 +113,21 @@ e r > r e / __ #
 ∅ > e̯ / [+syl] __ [+cor,+cont] j [+hi]
 [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
 [+round,+tense] > [+hi] / __ ɲ
+[-stres,-lo,-hi] > ∅ / [aprim,+syl,-lab] [+nas] ( [-son] ) __ [-voi,-back] [!astres,+syl]
+[-stres,-lo,-hi] > ∅ / [+syl,+prim] ( [+son,+cont] ) [-cont,-lab,-delrel] __ [-voi] [+syl]
+[-stres,-lo,-hi] > ∅ / # ( [-syl] )* [+syl,aprim,-hi] [+cont,-son] __ [-voi] [+syl,!astres] #
 d͡ʒ > t͡ʃ / [-syl] __
 d͡ʒ > ʝ 
 d̪ > ∅ / [+syl,-hi,-lo] __ [+syl]
-d̪ > ∅ / [-cons,+hi] __ [-round,+syl]
-d̪ > ∅ / [-cons,+hi] __ [+hi,+syl]
-d̪ > ∅ / [-cons,+lo] __ [+hi,+syl]
-d̪ > ∅ / [-cons,+lo] __ [-round,+syl]
+d̪ > ∅ / [-cons,ihi,!ilo] __ [-round,+syl]
+d̪ > ∅ / [-cons,ihi,!ilo] __ [+hi,+syl]
 [-son,+voi,+lab] > ∅ / [+front,+hi,-cons] __ [+back,+syl]
 [-son,+voi,+lab] > ∅ / m __ [+back,+syl,-stres]
 [-son,+cont] > [+voi] / [-cons] __ [+son]
 [-cont] > [+voi] / [+syl] __ [+son]
+d̪ > ∅ / n̪ __ t̪
+[+cor,-cont] > [+voi] / m __ [+syl]
+[+cor,-cont] > [+voi] / [-son,+voi] __ [+syl]
 [+lat] > j / [+round,+tense] __ [-son,+cor,-front]
 [+front,+syl,-stres,+hi] > j / __ [+syl]
 [+front,+syl,-stres] > j / __ [+syl,+back]

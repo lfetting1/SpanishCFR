@@ -192,7 +192,7 @@ l > ∅ / __ ɲ $ DiaCLESp Claude fix 2 (Nov 30 2026): lateral absorbed before a
 [-cons,-lo,αround,-syl] > ∅ / __ [-lo,+syl,αround] $ synalepha, "glide absorbed by homorganic vowel" $(64) works on forms in our cascade, however all cases are ee/oo - no je/wo. according to rule spec that would work as well though.
 
 [-cont,-son] > [αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] / __ [-son,+cons,αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] $ total consonant assimilation $(65) $FIXED EC 4/25...used to miss bk, tts, dβ, and many others !NEEDS ADJUSTED - underspecified in current form, misses bk, tts, dβ, and many others 
-
+	$Dec 25 2026 fix -- limited to palatals 
 [+nas] > [βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi] / __ [+nas,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi] $ total consonant assimilation $(66) currently no etyma effected but this part should work adequately.
 
 $ʎ > l / [+cons,+voi] __ $ lambda_ell $(67) no effect on casc but should work based on formulation
@@ -287,17 +287,22 @@ $ CMARR DECEMBER ADDITION: bleeding voicing of t͡ʃ nad t, syncope of intertoni
 					$ unclear why cantueso does not voice. 
 	$ does not apply to k : manica > manga, dominicum > domengo etc. 
 	$ no attested cases for p or voiceless continuants, going maximally with [-voi,+ant] as context  
-[-stres,-lo,-hi] > ∅ / [aprim,+syl,-lab] [+nas] ([-son]) __ [-voi,+ant] [-astres,+syl]
-
-[-stres,-lo,-hi] > ∅ / [+syl,aprim] ( [ason,acont] ) [-cont,-lab] __ [-voi] [+syl,!astres]
-[-stres,-lo,-hi] > ∅ / @ [+syl,aprim,-hi] [+cont,-son] __ [-voi] [+syl,!astres]
+[-stres,-lo,-hi] > ∅ / [aprim,+syl,-lab] [+nas] ([-son]) __ [-voi,-back] [-astres,+syl] $ [-back] rather than [+ant], so that t͡ʃ is included (romance) and k is not. DiaCLESp Claude fix 13 (Dec 24 2026)
 
 ~Proto-Ibero-Romance
 $TODO may need to be moved back further. 
 
+
+$ CMARR DECEMBER ADDITION -- syncope in stop __ obstruent and fricative __ obstruent. Not shared wiht Galician it seems -- portazgo vs. portadego 
+[-stres,-lo,-hi] > ∅ / [+syl,+prim] ([+son,+cont]) [-cont,-lab,-delrel] __ [-voi] [+syl] $ perdita > pierda, sedecim > seze. After d, counterbled by the d-deletion rules just below, which would otherwise remove the d that conditions it. Only after the main stress (heredar keeps its vowel), and not after t͡ʃ (plazo, rezar). DiaCLESp Claude fix 13 (Dec 24 2026)
+[-stres,-lo,-hi] > ∅ / # ([-syl])* [+syl,aprim,-hi] [+cont,-son] __ [-voi] [+syl,!astres] # $Posterior vowel must be final. lewitum > lieudo, movita > OSp muebdo, trasica > trasca 
+
+$ CMARR DECEMBER ADDITION -- revival of -azgo rule: portaticus > OSp portadgo > portazgo; primazgo; piezgo; yezgo. Passes to null in trigo, and l in nalga 
+[-cont,+cor] > d͡z / __ [-son,+back]
+
 $DiaCLESp insertion A.3.2 devoicing of d͡ʒ in clusters, bleeding dʒ > ʝ phenomena (hordeolum, virdia, verecundia, gaudium; gingiva, argilla; admordium). Bled by A.3.1 though.
 		$ verecundia > has both vergüenza and vergüeña... 
-			$formwith -ñ- may be loaned? -- Catalan vergonya, Aragonese vergüenya, Portuguese vergonha [Galician also has both a form with -ñ- and one with -nz-. Fala/Asturian has -nz-] 
+			$form with -ñ- may be loaned? -- Catalan vergonya, Aragonese vergüenya, Portuguese vergonha [Galician also has both a form with -ñ- and one with -nz-. Fala/Asturian has -nz-] 
 	$ not shared with Gallo-Romance or Aragonese: verecundia > Catalan vergonya, Aragonese vergüenya
 	$ seems only partially shared with Galician-Portuguese -- 
 		$ shared for hordeolum > Asturian arzol-in, Galician orizó
@@ -326,11 +331,9 @@ $Diaclesp change 2/14 B.1.A -- Relocated gamma deletion to much earlier.
 $[-son,+voi, -front, -lab, -strid] > ∅ / [-cons] __ [+syl,-round]
 $[-son,+voi, -front, -lab, -strid] > ∅ / [-cons] __ [+syl,-hi] 
 
-d̪ > ∅ / [+syl,-hi,-lo] __ [+syl] $ Diaclesp chang C.1.B. -- broadened -- d/delta deleted before all vowels (Hartmann excluded before round vowels), with the condition that o cannot be in hiatus with a non mid vowel  
-d̪ > ∅ / [-cons,+hi] __ [-round,+syl]
-d̪ > ∅ / [-cons,+hi] __ [+hi,+syl]
-d̪ > ∅ / [-cons,+lo] __ [+hi,+syl]
-d̪ > ∅ / [-cons,+lo] __ [-round,+syl]
+d̪ > ∅ / [+syl,-hi,-lo] __ [+syl] $ Diaclesp change C.1.B. -- broadened -- d/delta deleted before all vowels (Hartmann excluded before round vowels), with the condition that o cannot be in hiatus with a non mid vowel  
+d̪ > ∅ / [-cons,ihi,-ilo] __ [-round,+syl]
+d̪ > ∅ / [-cons,ihi,-ilo] __ [+hi,+syl]
 
 [-son,+voi,+lab] > ∅ / [+front,+hi,-cons] __ [+back,+syl] $ delete beta/b in i __ Vback DiaCLESP change C.1.A. $DiaCLESp change C.1.G. : b-deletion broadened to cover v too. [CM] $1/29, only 4 words affected, are we missing any deletions?
 
@@ -341,6 +344,11 @@ $[-son,+voi,+lab] > ∅ / [-cons] __ [+syl,+hi,+round] $original Hartman rule
 [-son,+cont] > [+voi] / [-cons] __ [+son] $voicing part 1 $(97) good. CM 10/13 -- fixed for greater faithfulness. For stops, boicing happens only after proper vowels; for fricatives, it can happen after glides as well; explicit in the branching of D to F or G, and G representing the fricative condition. Continued in part 2 below.
 
 [-cont] > [+voi] / [+syl] __ [+son] $ voicing part 2 -- see above.
+
+d̪ > ∅ / n̪ __ t̪ $ vendita > venta; must precede the progressive voicing below. DiaCLESp Claude fix 13 (Dec 24 2026)
+
+[+cor,-cont] > [+voi] / {m;[-son,+voi]} __ [+syl] $ progressive voicing of t, t͡ʃ after m and voiced obstruents, fed by the early syncope above (senda, linde, andar, pierda, seze). Must precede total stop assimilation below. The following vowel is required because of contar (tt < pt after m). DiaCLESp Claude fix 13 (Dec 24 2026)
+k > ɡ / [-son,+voi] __ [+syl] $ progressive voicing of k after voiced obstruents: d͡zk > d͡zɡ (portazgo, yezgo). DiaCLESp Claude fix 14 (Dec 25 2026)
 
 
 $[+lat] > w / [+syl,+lo] __ [-cont] ɾ
@@ -365,7 +373,9 @@ $[+lat] > w / [+lo] __ [-son] $ lateral vocalization after low vowels, e.g. talp
 
 $b > v $ beta_vee $(104) definitely bled but works. Rule judged to be spurious DiaCLESp change D.2.
 
-[-cont,-son] > [αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] / __ [-son,+cons,αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] $ total consonant assimilation $(65) !NEEDS ADJUSTED - underspecified in current form, misses bk, tts, dβ, and many others 
+$ [-cont,-son] > [αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] / __ [-son,+cons,αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] $ total consonant assimilation $(65) !NEEDS ADJUSTED - underspecified in current form, misses bk, tts, dβ, and many others 
+[-cont,-son] > t͡ʃ / __ t͡ʃ $ total assimilation, limited to before affricates: elsewhere it fixed nothing and blocked -azgo (d͡zk > kk). DiaCLESp Claude fix 14 (Dec 25 2026)
+[-cont,-son] > d͡ʒ / __ d͡ʒ $ as above. DiaCLESp Claude fix 14 (Dec 25 2026)
 
 [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+nas] $ velar yod late
 [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+lat]
@@ -690,7 +700,7 @@ $[+syl,-lo,-prim] > [+hi] / __ [-syl,alab,+voi] ([alab])* [-cons,-syl] $raising_
 
 [-son] > ∅ / __ [+delrel] $ affricate reduction
 
-[-son] > ∅ / [+delrel] __ $ affricate reduction
+[-son,-back] > ∅ / [+delrel] __ $ affricate reduction $ [-back] added so that k, ɡ survive (portazgo, mezquita). DiaCLESp Claude fix 14 (Dec 25 2026)
 
 e > ∅ / [+syl] {[+cor,+ant,-cont,+voi];ɾ;[+lat,+ant];[+nas,+cor,+ant];[+strid,-front]} __ # $ apocope,"Delete final /e/ after an intervocalic,coronal,and delayed-release (whether obstruent,nasal,lateral,flap) consonant". CM @Aug30:  Although his documentation says "delayed-release", the actual behavior of this rule deletes -e after ɾ, ð, l -- as well as dz, ts -- so coronal sonorants, tap ɾ, and alveolar affricates, it seems. Previous form [+syl,-lo,-hi] > ∅ / [+syl] [+cons,+cor,+delrel] __ # DiaCLESp Claude fix 5 (Nov 30 2026): coronal-stop context restricted to [+voi] so -e is kept after t̪, which at this point only continues an original geminate/cluster (siete < septem; cf. leche, noche, parte).
 
@@ -736,7 +746,7 @@ $[+hi,+stres] [-hi,-stres] > [-stres] [+stres] $ restress -- CM(@Aug31) -- was t
 
 $[-son,+cor,+ant] > [+strid,+cont,-distr] / __ [-son] $ "azgo" (Seems to only have affected one morpheme -adgo which is not in lexicon? Investigate.) (However ,this had to be changed from the default direct translation of his features use dodesnțt capture hat, apparently, ʃ is not targeted by "+obstr +cor". Also bizarre that he had +delrel... anyhow.) TODO look at this again. TODO also -- it apparently effects /t/ as well? That is probably not intended but is it too generous to attribute removal of this to Hartmann? 
 
-s̪ > s / __ [-son]
+s̪ > s / __ [-son,-back] $ [-back] added so that s̪ can become θ before k, ɡ (portazgo, mezquita). DiaCLESp Claude fix 14 (Dec 25 2026)
 
 ~Middle Spanish
 
