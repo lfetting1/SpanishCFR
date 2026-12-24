@@ -1,23 +1,16 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1133:
-#sˌae̯t̪ˈɑːkeum# >>> *#sed̪ˈɑθo# ( GOLD : #θed̪ˈɑθo#) :
-s ˌa e̯ t̪ ˈɑː k e u m 
-Late Latin stage form : *#sˌae̯t̪ˈɑːkeum#
-*#sˌɛe̯t̪ˈɑːkeum# | 20 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
-*#sˌɛːt̪ˈɑːkeum# | 21 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
-*#sˌɛːt̪ˈɑːkeu# | 35 : [+nas] > ∅ / [-stres] __ #
-*#sˌɛːt̪ˈɑːkju# | 53 : [+syl,-prim,-lo,-back] > [-syl,-long,+hi,0stres,0prim,-splng] / __ [+syl,+back]
-*#sˌeːt̪ˈɑːkju# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#sˌeːt̪ˈɑːkjo# | 60 : [+syl,-long] > [-hi] 
-*#sˌet̪ˈɑkjo# | 61 : [+syl] > [-long,-splng] 
-*#sˌet̪ˈɑt͡ʃjo# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#sˌet̪ˈɑt͡ʃo# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#sˌet̪ˈɑt͡ʃo#
-*#sˌed̪ˈɑd͡ʒo# | 126 : [-cont] > [+voi] / [+syl] __ [+son]
-*#sˌed̪ˈɑd͡zo# | 165 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-Old Spanish stage form : *#sˌed̪ˈɑd͡zo#
-*#sˌed̪ˈɑz̪o# | 283 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-*#sˌed̪ˈɑs̪o# | 284 : [+strid] > [-voi] 
-Middle Spanish stage form : *#sˌed̪ˈɑs̪o#
-*#sˌed̪ˈɑθo# | 290 : s̪ > θ 
-*#sed̪ˈɑθo# | 295 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#sed̪ˈɑθo#
+#sˈed̪eɑt̪# >>> *#sˈeɑ# ( GOLD : #sˈeɑ#) :
+s ˈe d̪ e ɑ t̪ 
+Late Latin stage form : *#sˈed̪eɑt̪#
+*#sˈed̪eɑ# | 36 : [+cons,-cont] > ∅ / __ #
+*#sˈed̪jɑ# | 53 : [+syl,-prim,-lo,-back] > [-syl,-long,+hi,0stres,0prim,-splng] / __ [+syl,+back]
+*#sˈɛd̪jɑ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#sˈɛd͡ʒjɑ# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#sˈɛd͡ʒɑ# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#sˈɛd͡ʒɑ#
+*#sˈɛʝɑ# | 120 : d͡ʒ > ʝ 
+*#sˈeʝɑ# | 145 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
+*#sˈeɑ# | 154 : ʝ > ∅ / [+syl,-back] __ [+syl]
+Old Spanish stage form : *#sˈeɑ#
+Middle Spanish stage form : *#sˈeɑ#
+Final form : *#sˈeɑ#

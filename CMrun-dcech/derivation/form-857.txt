@@ -1,23 +1,16 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 857:
-#mˌikst̪ˈiːkium# >>> *#mest̪ˈiθo# ( GOLD : #mest̪ˈiθo#) :
-m ˌi k s t̪ ˈiː k i u m 
-Late Latin stage form : *#mˌikst̪ˈiːkium#
-*#mˌiks̪t̪ˈiːkium# | 19 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#mˌiks̪t̪ˈiːkiu# | 35 : [+nas] > ∅ / [-stres] __ #
-*#mˌis̪t̪ˈiːkiu# | 38 : [+cons] > ∅ / __ [+strid,+cor] [+cons]
-*#mˌis̪t̪ˈiːkju# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#mˌes̪t̪ˈiːkjo# | 60 : [+syl,-long] > [-hi] 
-*#mˌes̪t̪ˈikjo# | 61 : [+syl] > [-long,-splng] 
-*#mˌes̪t̪ˈit͡ʃjo# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#mˌes̪t̪ˈit͡ʃo# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#mˌes̪t̪ˈit͡ʃo#
-*#mˌes̪t̪ˈid͡ʒo# | 126 : [-cont] > [+voi] / [+syl] __ [+son]
-*#mˌes̪t̪ˈid͡zo# | 165 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-Old Spanish stage form : *#mˌes̪t̪ˈid͡zo#
-*#mˌes̪t̪ˈiz̪o# | 283 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-*#mˌes̪t̪ˈis̪o# | 284 : [+strid] > [-voi] 
-*#mˌest̪ˈis̪o# | 285 : s̪ > s / __ [-son]
-Middle Spanish stage form : *#mˌest̪ˈis̪o#
-*#mˌest̪ˈiθo# | 290 : s̪ > θ 
-*#mest̪ˈiθo# | 295 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#mest̪ˈiθo#
+#mˌin̪imˈɑːre# >>> *#men̪mˈɑɾ# ( GOLD : #meɾmˈɑɾ#) :
+m ˌi n̪ i m ˈɑː r e 
+Late Latin stage form : *#mˌin̪imˈɑːre#
+*#mˌin̪imˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#mˌin̪imˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#mˌen̪emˈɑːre# | 60 : [+syl,-long] > [-hi] 
+*#mˌen̪emˈɑre# | 61 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#mˌen̪emˈɑre#
+*#mˌen̪emˈɑɾe# | 170 : r > ɾ 
+Old Spanish stage form : *#mˌen̪emˈɑɾe#
+*#mˌen̪mˈɑɾe# | 192 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+*#mˌen̪mˈɑɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+Middle Spanish stage form : *#mˌen̪mˈɑɾ#
+*#men̪mˈɑɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#men̪mˈɑɾ#

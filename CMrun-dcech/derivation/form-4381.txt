@@ -1,17 +1,21 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4381:
-#jˈun̪ɡere# >>> *#xˈon̪ɡɾe# ( GOLD : ...) :
-j ˈu n̪ ɡ e r e 
-Late Latin stage form : *#jˈun̪ɡere#
-*#jˈun̪ɡre# | 29 : [+syl,-prim,-long,-lo,-hi] > ∅ / [+syl] [+nas] [+cons] __ [+cons] [+syl]
-*#jˈun̪ɡrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#jˈun̪ɡre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#jˈon̪ɡre# | 60 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#jˈon̪ɡre#
-*#jˈon̪ɡɾe# | 167 : r > ɾ 
-Old Spanish stage form : *#jˈon̪ɡɾe#
-*#ʝˈon̪ɡɾe# | 182 : [-cons,-syl,+front] > [+cons,-son,0tense] / # __ [+round]
-*#ʒˈon̪ɡɾe# | 185 : ʝ > ʒ / # __ [+round]
-*#ʃˈon̪ɡɾe# | 284 : [+strid] > [-voi] 
-Middle Spanish stage form : *#ʃˈon̪ɡɾe#
-*#xˈon̪ɡɾe# | 289 : ʃ > x 
-Final form : *#xˈon̪ɡɾe#
+#ˈulikem# >>> *#ˈolθe# ( GOLD : #ˈuɾθe#) :
+ˈu l i k e m 
+Late Latin stage form : *#ˈulikem#
+*#ˈulike# | 35 : [+nas] > ∅ / [-stres] __ #
+*#ˈulikɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ˈulike# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˈoleke# | 60 : [+syl,-long] > [-hi] 
+*#ˈolekje# | 80 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#ˈolet͡ʃje# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#ˈolet͡ʃe# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#ˈolet͡ʃe#
+*#ˈoled͡ʒe# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
+*#ˈoled͡ze# | 168 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#ˈoled͡ze#
+*#ˈold͡ze# | 193 : [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @
+*#ˈolz̪e# | 286 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+*#ˈols̪e# | 287 : [+strid] > [-voi] 
+Middle Spanish stage form : *#ˈols̪e#
+*#ˈolθe# | 293 : s̪ > θ 
+Final form : *#ˈolθe#

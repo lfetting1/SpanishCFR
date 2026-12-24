@@ -1,18 +1,19 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3713:
-#mˌurˈae̯n̪ɑm# >>> *#muɾjˈen̪ɑ# ( GOLD : #moɾˈen̪ɑ#) :
-m ˌu r ˈa e̯ n̪ ɑ m 
-Late Latin stage form : *#mˌurˈae̯n̪ɑm#
-*#mˌurˈɛe̯n̪ɑm# | 20 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
-*#mˌurˈɛːn̪ɑm# | 21 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
-*#mˌurˈɛːn̪ɑ# | 35 : [+nas] > ∅ / [-stres] __ #
-*#mˌorˈɛːn̪ɑ# | 60 : [+syl,-long] > [-hi] 
-*#mˌorˈɛn̪ɑ# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#mˌorˈɛn̪ɑ#
-*#mˌorˈɛen̪ɑ# | 145 : ∅ > e / [-tense,+prim] __
-*#mˌorjˈen̪ɑ# | 146 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-*#mˌoɾjˈen̪ɑ# | 167 : r > ɾ 
-Old Spanish stage form : *#mˌoɾjˈen̪ɑ#
-*#mˌuɾjˈen̪ɑ# | 259 : [+syl,-lo,-hi] > [+hi] / __ [-syl,+son] [-cons,-syl]
-Middle Spanish stage form : *#mˌuɾjˈen̪ɑ#
-*#muɾjˈen̪ɑ# | 295 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#muɾjˈen̪ɑ#
+#mˌort̪ɑlit̪ˈɑːt̪em# >>> *#moɾt̪ɑld̪ˈɑd̪# ( GOLD : #moɾt̪ɑn̪d̪ˈɑd̪#) :
+m ˌo r t̪ ɑ l i t̪ ˈɑː t̪ e m 
+Late Latin stage form : *#mˌort̪ɑlit̪ˈɑːt̪em#
+*#mˌort̪ɑlit̪ˈɑːt̪e# | 35 : [+nas] > ∅ / [-stres] __ #
+*#mˌort̪ɑlit̪ˈɑːt̪ɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#mˌɔrt̪ɑlit̪ˈɑːt̪ɛ# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#mˌort̪ɑlit̪ˈɑːt̪e# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#mˌort̪ɑlet̪ˈɑːt̪e# | 60 : [+syl,-long] > [-hi] 
+*#mˌort̪ɑlet̪ˈɑt̪e# | 61 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#mˌort̪ɑlet̪ˈɑt̪e#
+*#mˌort̪ɑled̪ˈɑd̪e# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
+*#mˌoɾt̪ɑled̪ˈɑd̪e# | 170 : r > ɾ 
+Old Spanish stage form : *#mˌoɾt̪ɑled̪ˈɑd̪e#
+*#mˌoɾt̪ɑld̪ˈɑd̪e# | 192 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+*#mˌoɾt̪ɑld̪ˈɑd̪# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+Middle Spanish stage form : *#mˌoɾt̪ɑld̪ˈɑd̪#
+*#moɾt̪ɑld̪ˈɑd̪# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#moɾt̪ɑld̪ˈɑd̪#

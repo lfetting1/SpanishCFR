@@ -1,18 +1,30 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4214:
-... >>> ... ( GOLD : ...) :
-... 
-Late Latin stage form : ...
-*#supˈerklum# | 28 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [-syl,-son] __ [+son,+cons,+lat] ( [-syl] )* [+syl]
-*#supˈerklu# | 35 : [+nas] > ∅ / [-stres] __ #
-*#supˈɛrklu# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#sopˈɛrklo# | 60 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#sopˈɛrklo#
-*#sobˈɛrklo# | 126 : [-cont] > [+voi] / [+syl] __ [+son]
-*#sobˈɛerklo# | 145 : ∅ > e / [-tense,+prim] __
-*#sobjˈerklo# | 146 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-*#sobjˈeɾklo# | 167 : r > ɾ 
-Old Spanish stage form : *#sobjˈeɾklo#
-*#sobjˈeɾt͡ʃo# | 187 : [-voi,+cons] [+lat] > t͡ʃ/ @ __
-*#subjˈeɾt͡ʃo# | 260 : [+syl,-lo,-hi] > [+hi] / __ [-syl,+voi,-cont] [-cons,-syl]
-Middle Spanish stage form : *#subjˈeɾt͡ʃo#
-Final form : ...
+#sˌubolˈeskere# >>> *#sobuljˈeθeɾ# ( GOLD : #soleθˈeɾ#) :
+s ˌu b o l ˈe s k e r e 
+Late Latin stage form : *#sˌubolˈeskere#
+*#sˌuɣʷolˈeskere# | 22 : b > ɣʷ / [-voi] ( [+son] ) [+hi,-cons] __ [+round] [+lat]
+*#sˌuɣʷolˈɛskɛrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#sˌuɣʷɔlˈɛskɛrɛ# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#sˌuɣʷolˈɛskere# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#sˌoɣʷolˈɛskere# | 60 : [+syl,-long] > [-hi] 
+*#sˌoɣʷolˈɛskjere# | 80 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#sˌoɣʷolˈɛst͡ʃjere# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#sˌoɣʷolˈɛst͡ʃere# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+*#sˌovolˈɛst͡ʃere# | 91 : ɣʷ > v 
+Proto-Ibero-Romance stage form : *#sˌovolˈɛst͡ʃere#
+*#sˌovolˈɛest͡ʃere# | 148 : ∅ > e / [-tense,+prim] __
+*#sˌovoljˈest͡ʃere# | 149 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#sˌovoljˈest͡sere# | 168 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+*#sˌovoljˈest͡seɾe# | 170 : r > ɾ 
+Old Spanish stage form : *#sˌovoljˈest͡seɾe#
+*#sˌohʷoljˈest͡seɾe# | 181 : v > hʷ / [+back,+syl] __
+*#sˌovoljˈest͡seɾe# | 202 : hʷ > v 
+*#sˌovuljˈest͡seɾe# | 262 : [+syl,-lo,-hi] > [+hi] / __ [-syl,+son] [-cons,-syl]
+*#sˌobuljˈest͡seɾe# | 265 : v > b / __ ( ɾ ) [-cons]
+*#sˌobuljˈet͡seɾe# | 267 : [-son] > ∅ / __ [+delrel]
+*#sˌobuljˈet͡seɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+*#sˌobuljˈes̪eɾ# | 286 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#sˌobuljˈes̪eɾ#
+*#sˌobuljˈeθeɾ# | 293 : s̪ > θ 
+*#sobuljˈeθeɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#sobuljˈeθeɾ#

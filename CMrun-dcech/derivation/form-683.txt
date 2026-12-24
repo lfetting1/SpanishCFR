@@ -1,18 +1,20 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 683:
-#kˌɑlɑmˈellum# >>> *#kɑlɑmˈiʝo# ( GOLD : #kɑɾɑmˈiʝo#) :
-k ˌɑ l ɑ m ˈe l l u m 
-Late Latin stage form : *#kˌɑlɑmˈellum#
-*#kˌɑlɑmˈellu# | 35 : [+nas] > ∅ / [-stres] __ #
-*#kˌɑlɑmˈɛllu# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#kˌɑlɑmˈɛllo# | 60 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#kˌɑlɑmˈɛllo#
-*#kˌɑlɑmˈɛello# | 145 : ∅ > e / [-tense,+prim] __
-*#kˌɑlɑmjˈello# | 146 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-*#kˌɑlɑmjˈeʎo# | 176 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
-Old Spanish stage form : *#kˌɑlɑmjˈeʎo#
-*#kˌɑlɑmjˈiʎo# | 230 : [-hi,-lo,+syl,+front] > [+hi] / j __ ʎ
-*#kˌɑlɑmˈiʎo# | 247 : [-syl,-cons,+hi,+front] > ∅ / __ [+hi,+front]
-Middle Spanish stage form : *#kˌɑlɑmˈiʎo#
-*#kɑlɑmˈiʎo# | 295 : [-prim] > [-stres,-prim,+syl,+son] 
-*#kɑlɑmˈiʝo# | 296 : ʎ > ʝ 
-Final form : *#kɑlɑmˈiʝo#
+#kˌɑmˈokiɑ# >>> *#kɑmwˈeθɑ# ( GOLD : #ɡɑmˈuθɑ#) :
+k ˌɑ m ˈo k i ɑ 
+Late Latin stage form : *#kˌɑmˈokiɑ#
+*#kˌɑmˈokjɑ# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#kˌɑmˈɔkjɑ# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#kˌɑmˈɔt͡ʃjɑ# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#kˌɑmˈɔt͡ʃɑ# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#kˌɑmˈɔt͡ʃɑ#
+*#kˌɑmˈɔd͡ʒɑ# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
+*#kˌɑmˈɔed͡ʒɑ# | 148 : ∅ > e / [-tense,+prim] __
+*#kˌɑmwˈed͡ʒɑ# | 149 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#kˌɑmwˈed͡zɑ# | 168 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#kˌɑmwˈed͡zɑ#
+*#kˌɑmwˈez̪ɑ# | 286 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+*#kˌɑmwˈes̪ɑ# | 287 : [+strid] > [-voi] 
+Middle Spanish stage form : *#kˌɑmwˈes̪ɑ#
+*#kˌɑmwˈeθɑ# | 293 : s̪ > θ 
+*#kɑmwˈeθɑ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#kɑmwˈeθɑ#

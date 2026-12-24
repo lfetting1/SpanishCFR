@@ -1,17 +1,19 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4269:
-#t̪rˌemulˈɑːre# >>> *#t̪ɾen̪lˈɑɾ# ( GOLD : #t̪emblˈɑɾ#) :
-t̪ r ˌe m u l ˈɑː r e 
-Late Latin stage form : *#t̪rˌemulˈɑːre#
-*#t̪rˌɛmulˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#t̪rˌemulˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#t̪rˌemolˈɑːre# | 60 : [+syl,-long] > [-hi] 
-*#t̪rˌemolˈɑre# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#t̪rˌemolˈɑre#
-*#t̪ɾˌemolˈɑɾe# | 167 : r > ɾ 
-Old Spanish stage form : *#t̪ɾˌemolˈɑɾe#
-*#t̪ɾˌemlˈɑɾe# | 189 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
-*#t̪ɾˌemlˈɑɾ# | 266 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-*#t̪ɾˌen̪lˈɑɾ# | 282 : m > n̪ / __ [+cor,+cons]
-Middle Spanish stage form : *#t̪ɾˌen̪lˈɑɾ#
-*#t̪ɾen̪lˈɑɾ# | 295 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#t̪ɾen̪lˈɑɾ#
+... >>> *#t̪empˈeɾo# ( GOLD : #t̪empˈeɾo#) :
+... 
+Late Latin stage form : ...
+*#t̪empˈeriu# | 35 : [+nas] > ∅ / [-stres] __ #
+*#t̪empˈerju# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#t̪ɛmpˈɛrju# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#t̪empˈɛrju# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#t̪empˈɛrjo# | 60 : [+syl,-long] > [-hi] 
+*#t̪empˈɛe̯rjo# | 105 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
+*#t̪empˈɛjro# | 113 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
+Proto-Ibero-Romance stage form : *#t̪empˈɛjro#
+*#t̪empˈejro# | 145 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
+*#t̪empˈejɾo# | 170 : r > ɾ 
+Old Spanish stage form : *#t̪empˈejɾo#
+*#t̪empˈeːɾo# | 237 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
+*#t̪empˈeɾo# | 238 : [+syl] > [-long,-splng] 
+Middle Spanish stage form : *#t̪empˈeɾo#
+Final form : *#t̪empˈeɾo#

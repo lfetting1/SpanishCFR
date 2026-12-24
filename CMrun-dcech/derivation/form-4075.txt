@@ -1,12 +1,17 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4075:
-... >>> *#reθˈɑɾ# ( GOLD : #ret̪oθˈɑɾ#) :
+... >>> *#rjˈesko# ( GOLD : #rjˈesɡo#) :
 ... 
 Late Latin stage form : ...
-Proto-Ibero-Romance stage form : ...
-Old Spanish stage form : ...
-*#ret̪t͡sˈɑɾ# | 189 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
-*#ret͡sˈɑɾ# | 264 : [-son] > ∅ / __ [+delrel]
-*#res̪ˈɑɾ# | 283 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-Middle Spanish stage form : *#res̪ˈɑɾ#
-*#reθˈɑɾ# | 290 : s̪ > θ 
-Final form : *#reθˈɑɾ#
+*#rˈeseku# | 35 : [+nas] > ∅ / [-stres] __ #
+*#rˈɛsɛku# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#rˈɛseku# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#rˈɛseko# | 60 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#rˈɛseko#
+*#rˈɛsko# | 117 : [-stres,-lo,-hi] > ∅ / # ( [-syl] )* [+syl,aprim,-hi] [+cont,-son] __ [-voi] [+syl,!astres] #
+*#rˈɛesko# | 148 : ∅ > e / [-tense,+prim] __
+*#rjˈesko# | 149 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#ɾjˈesko# | 170 : r > ɾ 
+*#rjˈesko# | 172 : ɾ > r / # __
+Old Spanish stage form : *#rjˈesko#
+Middle Spanish stage form : *#rjˈesko#
+Final form : *#rjˈesko#

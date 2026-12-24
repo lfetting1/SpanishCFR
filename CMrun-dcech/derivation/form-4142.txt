@@ -1,20 +1,13 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4142:
-#sˌɑn̪ɡwin̪ˈen̪t̪um# >>> *#sɑn̪fn̪jˈen̪t̪o# ( GOLD : #sɑn̪ɡɾjˈen̪t̪o#) :
-s ˌɑ n̪ ɡ w i n̪ ˈe n̪ t̪ u m 
-Late Latin stage form : *#sˌɑn̪ɡwin̪ˈen̪t̪um#
-*#sˌɑn̪ɡɣʷin̪ˈen̪t̪um# | 17 : w > ɣʷ / __ [+syl]
-*#sˌɑn̪ɡɣʷin̪ˈen̪t̪u# | 35 : [+nas] > ∅ / [-stres] __ #
-*#sˌɑn̪ɡɣʷin̪ˈɛn̪t̪u# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#sˌɑn̪ɡɣʷen̪ˈɛn̪t̪o# | 60 : [+syl,-long] > [-hi] 
-*#sˌɑn̪ɣʷɣʷen̪ˈɛn̪t̪o# | 76 : [-cont,-son] > [αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] / __ [-son,+cons,αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround]
-*#sˌɑn̪vven̪ˈɛn̪t̪o# | 91 : ɣʷ > v 
-Proto-Ibero-Romance stage form : *#sˌɑn̪vven̪ˈɛn̪t̪o#
-*#sˌɑn̪vven̪ˈɛen̪t̪o# | 145 : ∅ > e / [-tense,+prim] __
-*#sˌɑn̪vven̪jˈen̪t̪o# | 146 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-*#sˌɑn̪ven̪jˈen̪t̪o# | 158 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
-Old Spanish stage form : *#sˌɑn̪ven̪jˈen̪t̪o#
-*#sˌɑn̪vn̪jˈen̪t̪o# | 189 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
-*#sˌɑn̪fn̪jˈen̪t̪o# | 284 : [+strid] > [-voi] 
-Middle Spanish stage form : *#sˌɑn̪fn̪jˈen̪t̪o#
-*#sɑn̪fn̪jˈen̪t̪o# | 295 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#sɑn̪fn̪jˈen̪t̪o#
+#sˈɑn̪kt̪um# >>> *#sˈɑn̪t̪o# ( GOLD : #sˈɑn̪t̪o#) :
+s ˈɑ n̪ k t̪ u m 
+*#sˈɑːn̪kt̪um# | 3 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [-son] [-son]
+*#sˈɑːn̪t̪um# | 8 : [+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi]
+Late Latin stage form : *#sˈɑːn̪t̪um#
+*#sˈɑːn̪t̪u# | 35 : [+nas] > ∅ / [-stres] __ #
+*#sˈɑːn̪t̪o# | 60 : [+syl,-long] > [-hi] 
+*#sˈɑn̪t̪o# | 61 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#sˈɑn̪t̪o#
+Old Spanish stage form : *#sˈɑn̪t̪o#
+Middle Spanish stage form : *#sˈɑn̪t̪o#
+Final form : *#sˈɑn̪t̪o#

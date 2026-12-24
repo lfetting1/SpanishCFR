@@ -1,19 +1,24 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1319:
-#wˈid̪eɑt̪# >>> *#bˈiɑ# ( GOLD : #bˈeɑ#) :
-w ˈi d̪ e ɑ t̪ 
-Late Latin stage form : *#wˈid̪eɑt̪#
-*#ɣʷˈid̪eɑt̪# | 17 : w > ɣʷ / __ [+syl]
-*#ɣʷˈid̪eɑ# | 36 : [+cons,-cont] > ∅ / __ #
-*#ɣʷˈid̪jɑ# | 53 : [+syl,-prim,-lo,-back] > [-syl,-long,+hi,0stres,0prim,-splng] / __ [+syl,+back]
-*#ɣʷˈed̪jɑ# | 60 : [+syl,-long] > [-hi] 
-*#ɣʷˈed͡ʒjɑ# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#ɣʷˈed͡ʒɑ# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-*#vˈed͡ʒɑ# | 91 : ɣʷ > v 
-Proto-Ibero-Romance stage form : *#vˈed͡ʒɑ#
-*#vˈeʝɑ# | 119 : d͡ʒ > ʝ 
-*#vˈiʝɑ# | 139 : [+front,+tense,+syl,-lo] > [+hi] / __ ( [-syl] )* ( [+syl] ( [-syl] )* ) [+hi,+front,-nas,-lat] [+syl,+back]
-*#vˈiɑ# | 151 : ʝ > ∅ / [+syl,-back] __ [+syl]
-Old Spanish stage form : *#vˈiɑ#
-*#bˈiɑ# | 262 : v > b / __ ( ɾ ) [-cons]
-Middle Spanish stage form : *#bˈiɑ#
-Final form : *#bˈiɑ#
+#wˈikem# >>> *#bˈeθ# ( GOLD : #bˈeθ#) :
+w ˈi k e m 
+Late Latin stage form : *#wˈikem#
+*#ɣʷˈikem# | 17 : w > ɣʷ / __ [+syl]
+*#ɣʷˈike# | 35 : [+nas] > ∅ / [-stres] __ #
+*#ɣʷˈikɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ɣʷˈike# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ɣʷˈeke# | 60 : [+syl,-long] > [-hi] 
+*#ɣʷˈekje# | 80 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#ɣʷˈet͡ʃje# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#ɣʷˈet͡ʃe# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+*#vˈet͡ʃe# | 91 : ɣʷ > v 
+Proto-Ibero-Romance stage form : *#vˈet͡ʃe#
+*#vˈed͡ʒe# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
+*#vˈed͡ze# | 168 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#vˈed͡ze#
+*#bˈed͡ze# | 265 : v > b / __ ( ɾ ) [-cons]
+*#bˈed͡z# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+*#bˈez̪# | 286 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+*#bˈes̪# | 287 : [+strid] > [-voi] 
+Middle Spanish stage form : *#bˈes̪#
+*#bˈeθ# | 293 : s̪ > θ 
+Final form : *#bˈeθ#

@@ -1,26 +1,22 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4431:
-#wˌerekˈun̪d̪iɑm# >>> *#beɾɡˈon̪θɑ# ( GOLD : ...) :
-w ˌe r e k ˈu n̪ d̪ i ɑ m 
-Late Latin stage form : *#wˌerekˈun̪d̪iɑm#
-*#ɣʷˌerekˈun̪d̪iɑm# | 17 : w > ɣʷ / __ [+syl]
-*#ɣʷˌerekˈun̪d̪iɑ# | 35 : [+nas] > ∅ / [-stres] __ #
-*#ɣʷˌerekˈun̪d̪jɑ# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#ɣʷˌɛrɛkˈun̪d̪jɑ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ɣʷˌerekˈun̪d̪jɑ# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ɣʷˌerekˈon̪d̪jɑ# | 60 : [+syl,-long] > [-hi] 
-*#ɣʷˌerekˈon̪d͡ʒjɑ# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#ɣʷˌerekˈon̪d͡ʒɑ# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-*#vˌerekˈon̪d͡ʒɑ# | 91 : ɣʷ > v 
-Proto-Ibero-Romance stage form : *#vˌerekˈon̪d͡ʒɑ#
-*#vˌerekˈon̪t͡ʃɑ# | 118 : d͡ʒ > t͡ʃ / [-syl] __
-*#vˌereɡˈon̪t͡ʃɑ# | 126 : [-cont] > [+voi] / [+syl] __ [+son]
-*#vˌereɡˈon̪t͡sɑ# | 165 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-*#vˌeɾeɡˈon̪t͡sɑ# | 167 : r > ɾ 
-Old Spanish stage form : *#vˌeɾeɡˈon̪t͡sɑ#
-*#vˌeɾɡˈon̪t͡sɑ# | 189 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
-*#bˌeɾɡˈon̪t͡sɑ# | 262 : v > b / __ ( ɾ ) [-cons]
-*#bˌeɾɡˈon̪s̪ɑ# | 283 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-Middle Spanish stage form : *#bˌeɾɡˈon̪s̪ɑ#
-*#bˌeɾɡˈon̪θɑ# | 290 : s̪ > θ 
-*#beɾɡˈon̪θɑ# | 295 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#beɾɡˈon̪θɑ#
+#rˌewˈersum# >>> *#rebjˈeso# ( GOLD : #rebˈes#) :
+r ˌe w ˈe r s u m 
+Late Latin stage form : *#rˌewˈersum#
+*#rˌeɣʷˈersum# | 17 : w > ɣʷ / __ [+syl]
+*#rˌeɣʷˈersu# | 35 : [+nas] > ∅ / [-stres] __ #
+*#rˌeɣʷˈessu# | 40 : r > s / __ s
+*#rˌɛɣʷˈɛssu# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#rˌeɣʷˈɛssu# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#rˌeɣʷˈɛsso# | 60 : [+syl,-long] > [-hi] 
+*#rˌevˈɛsso# | 91 : ɣʷ > v 
+Proto-Ibero-Romance stage form : *#rˌevˈɛsso#
+*#rˌevˈɛesso# | 148 : ∅ > e / [-tense,+prim] __
+*#rˌevjˈesso# | 149 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#rˌevjˈeso# | 161 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
+*#ɾˌevjˈeso# | 170 : r > ɾ 
+*#rˌevjˈeso# | 172 : ɾ > r / # __
+Old Spanish stage form : *#rˌevjˈeso#
+*#rˌebjˈeso# | 265 : v > b / __ ( ɾ ) [-cons]
+Middle Spanish stage form : *#rˌebjˈeso#
+*#rebjˈeso# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#rebjˈeso#

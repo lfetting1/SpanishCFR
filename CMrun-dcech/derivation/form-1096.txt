@@ -1,19 +1,15 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1096:
-#rhˈombum# >>> *#rwˈemo# ( GOLD : #rˈomo#) :
-r h ˈo m b u m 
-*#rˈombum# | 0 : h > ∅ 
-*#rˈon̪bum# | 13 : [+nas] > n̪ / __ [+cons]
-*#rˈombum# | 14 : n̪ > m / __ [+lab,-round]
-Late Latin stage form : *#rˈombum#
-*#rˈombu# | 35 : [+nas] > ∅ / [-stres] __ #
-*#rˈɔmbu# | 56 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
-*#rˈɔmbo# | 60 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#rˈɔmbo#
-*#rˈɔmo# | 124 : [-son,+voi,+lab] > ∅ / m __ [+back,+syl,-stres]
-*#rˈɔemo# | 145 : ∅ > e / [-tense,+prim] __
-*#rwˈemo# | 146 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-*#ɾwˈemo# | 167 : r > ɾ 
-*#rwˈemo# | 169 : ɾ > r / # __
-Old Spanish stage form : *#rwˈemo#
-Middle Spanish stage form : *#rwˈemo#
-Final form : *#rwˈemo#
+#rˈiɡid̪um# >>> *#rˈeo# ( GOLD : #rˈeo#) :
+r ˈi ɡ i d̪ u m 
+Late Latin stage form : *#rˈiɡid̪um#
+*#rˈiɡid̪u# | 35 : [+nas] > ∅ / [-stres] __ #
+*#rˈiid̪u# | 44 : [+back,-cont,+voi] > ∅ / [+syl,-long] __ [+front]
+*#rˈeed̪o# | 60 : [+syl,-long] > [-hi] 
+*#rˈed̪o# | 62 : [+syl,-prim,αhi,βback,ɣfront,ðlo,θround,ɸtense] > ∅ / [+syl,αhi,βback,ɣfront,ðlo,θround,ɸtense] __
+Proto-Ibero-Romance stage form : *#rˈed̪o#
+*#rˈeo# | 121 : d̪ > ∅ / [+syl,-hi,-lo] __ [+syl]
+*#ɾˈeo# | 170 : r > ɾ 
+*#rˈeo# | 172 : ɾ > r / # __
+Old Spanish stage form : *#rˈeo#
+Middle Spanish stage form : *#rˈeo#
+Final form : *#rˈeo#

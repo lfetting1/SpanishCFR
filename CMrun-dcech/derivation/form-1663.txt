@@ -1,12 +1,16 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1663:
-... >>> ... ( GOLD : ...) :
-... 
-Late Latin stage form : ...
-Proto-Ibero-Romance stage form : ...
-Old Spanish stage form : *#bˈɑjt̪ɑn̪#
-*#bˈejt̪ɑn̪# | 217 : {ɑ w;ɑ j;ˌɑ w;ˌɑ j;ˈɑ w;ˈɑ j} > {o w;e j;ˌo w;ˌe j;ˈo w;ˈe j} 
-*#bˈejt͡ʃɑn̪# | 232 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
-*#bˈeːt͡ʃɑn̪# | 234 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
-*#bˈet͡ʃɑn̪# | 235 : [+syl] > [-long,-splng] 
-Middle Spanish stage form : *#bˈet͡ʃɑn̪#
+#wˈiːks# >>> ... ( GOLD : ...) :
+w ˈiː k s 
+Late Latin stage form : *#wˈiːks#
+*#ɣʷˈiːks# | 17 : w > ɣʷ / __ [+syl]
+*#ɣʷˈiːxs# | 39 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
+*#ɣʷˈixs# | 61 : [+syl] > [-long,-splng] 
+*#vˈixs# | 91 : ɣʷ > v 
+Proto-Ibero-Romance stage form : *#vˈixs#
+*#vˈijs# | 140 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
+Old Spanish stage form : *#vˈijs#
+*#vˈiːs# | 234 : [+hi,+front,+syl] j > [+long] ∅
+*#vˈis# | 238 : [+syl] > [-long,-splng] 
+*#bˈis# | 265 : v > b / __ ( ɾ ) [-cons]
+Middle Spanish stage form : *#bˈis#
 Final form : ...

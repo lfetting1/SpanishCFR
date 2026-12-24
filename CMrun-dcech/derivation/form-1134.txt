@@ -1,16 +1,12 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1134:
-#sˈed̪eɑt̪# >>> *#sˈeɑ# ( GOLD : #sˈeɑ#) :
-s ˈe d̪ e ɑ t̪ 
-Late Latin stage form : *#sˈed̪eɑt̪#
-*#sˈed̪eɑ# | 36 : [+cons,-cont] > ∅ / __ #
-*#sˈed̪jɑ# | 53 : [+syl,-prim,-lo,-back] > [-syl,-long,+hi,0stres,0prim,-splng] / __ [+syl,+back]
-*#sˈɛd̪jɑ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#sˈɛd͡ʒjɑ# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#sˈɛd͡ʒɑ# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#sˈɛd͡ʒɑ#
-*#sˈɛʝɑ# | 119 : d͡ʒ > ʝ 
-*#sˈeʝɑ# | 142 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
-*#sˈeɑ# | 151 : ʝ > ∅ / [+syl,-back] __ [+syl]
-Old Spanish stage form : *#sˈeɑ#
-Middle Spanish stage form : *#sˈeɑ#
-Final form : *#sˈeɑ#
+#sˈeks# >>> *#sˈejs# ( GOLD : #sˈejs#) :
+s ˈe k s 
+Late Latin stage form : *#sˈeks#
+*#sˈexs# | 39 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
+*#sˈɛxs# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+Proto-Ibero-Romance stage form : *#sˈɛxs#
+*#sˈɛjs# | 140 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
+*#sˈejs# | 145 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
+Old Spanish stage form : *#sˈejs#
+Middle Spanish stage form : *#sˈejs#
+Final form : *#sˈejs#

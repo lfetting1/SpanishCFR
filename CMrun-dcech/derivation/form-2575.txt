@@ -1,21 +1,18 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 2575:
-#ˌeksˌɑn̪ɡust̪ˈɑːre# >>> ... ( GOLD : ...) :
-ˌe k s ˌɑ n̪ ɡ u s t̪ ˈɑː r e 
-Late Latin stage form : *#ˌeksˌɑn̪ɡust̪ˈɑːre#
-*#ˌeksˌɑn̪ɡus̪t̪ˈɑːre# | 19 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#ˌexsˌɑn̪ɡus̪t̪ˈɑːre# | 39 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#ˌɛxsˌɑn̪ɡus̪t̪ˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ˌexsˌɑn̪ɡus̪t̪ˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ˌexsˌɑn̪ɡos̪t̪ˈɑːre# | 60 : [+syl,-long] > [-hi] 
-*#ˌexsˌɑn̪ɡos̪t̪ˈɑre# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#ˌexsˌɑn̪ɡos̪t̪ˈɑre#
-*#ˌejsˌɑn̪ɡos̪t̪ˈɑre# | 137 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
-*#ˌejsˌɑn̪ɡos̪t̪ˈɑɾe# | 167 : r > ɾ 
-Old Spanish stage form : *#ˌejsˌɑn̪ɡos̪t̪ˈɑɾe#
-*#ˌejʃˌɑn̪ɡos̪t̪ˈɑɾe# | 232 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
-*#ˌeːʃˌɑn̪ɡos̪t̪ˈɑɾe# | 234 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
-*#ˌeʃˌɑn̪ɡos̪t̪ˈɑɾe# | 235 : [+syl] > [-long,-splng] 
-*#ˌeʃˌɑn̪ɡos̪t̪ˈɑɾ# | 266 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-*#ˌeʃˌɑn̪ɡost̪ˈɑɾ# | 285 : s̪ > s / __ [-son]
-Middle Spanish stage form : *#ˌeʃˌɑn̪ɡost̪ˈɑɾ#
-Final form : ...
+#ˈɑn̪sɑrem# >>> *#ˈɑsɾe# ( GOLD : #ˈɑn̪sɑɾ#) :
+ˈɑ n̪ s ɑ r e m 
+*#ˈɑːn̪sɑrem# | 2 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [+cont,-son]
+Late Latin stage form : *#ˈɑːn̪sɑrem#
+*#ˈɑːn̪srem# | 26 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [+cor,+strid] __ [+cons,-back] ( [-syl] )* [+syl]
+*#ˈɑːn̪sre# | 35 : [+nas] > ∅ / [-stres] __ #
+*#ˈɑːsre# | 38 : [+cons] > ∅ / __ [+strid,+cor] [+cons]
+*#ˈɑːsrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ˈɑːsre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˈɑsre# | 61 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#ˈɑsre#
+*#ˈɑzre# | 126 : [-son,+cont] > [+voi] / [-cons] __ [+son]
+*#ˈɑzɾe# | 170 : r > ɾ 
+Old Spanish stage form : *#ˈɑzɾe#
+*#ˈɑsɾe# | 287 : [+strid] > [-voi] 
+Middle Spanish stage form : *#ˈɑsɾe#
+Final form : *#ˈɑsɾe#

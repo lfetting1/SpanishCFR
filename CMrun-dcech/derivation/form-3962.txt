@@ -1,26 +1,16 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3962:
-#prˌehˌen̪siˈoːn̪em# >>> *#pɾesˈon̪# ( GOLD : #pɾisjˈon̪#) :
-p r ˌe h ˌe n̪ s i ˈoː n̪ e m 
-*#prˌeˌen̪siˈoːn̪em# | 0 : h > ∅ 
-*#prˌeˌeːn̪siˈoːn̪em# | 2 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [+cont,-son]
-Late Latin stage form : *#prˌeˌeːn̪siˈoːn̪em#
-*#prˌeˌeːn̪siˈoːn̪e# | 35 : [+nas] > ∅ / [-stres] __ #
-*#prˌeˌeːn̪sjˈoːn̪e# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#prˌeˌeːsjˈoːn̪e# | 48 : [+nas] > ∅ / __ [-voi,+ant,+strid,-lab] [-syl]
-*#prˌɛˌeːsjˈoːn̪ɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#prˌeˌeːsjˈoːn̪e# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#prˌeˌesjˈon̪e# | 61 : [+syl] > [-long,-splng] 
-*#prˌesjˈon̪e# | 62 : [+syl,-prim,αhi,βback,ɣfront,ðlo,θround,ɸtense] > ∅ / [+syl,αhi,βback,ɣfront,ðlo,θround,ɸtense] __
-*#prˌee̯sjˈon̪e# | 103 : ∅ > e̯ / [+syl] __ [-voi] j [+back]
-*#prˌejsˈon̪e# | 113 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
-Proto-Ibero-Romance stage form : *#prˌejsˈon̪e#
-*#prˌejzˈon̪e# | 125 : [-son,+cont] > [+voi] / [-cons] __ [+son]
-*#pɾˌejzˈon̪e# | 167 : r > ɾ 
-Old Spanish stage form : *#pɾˌejzˈon̪e#
-*#pɾˌeːzˈon̪e# | 234 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
-*#pɾˌezˈon̪e# | 235 : [+syl] > [-long,-splng] 
-*#pɾˌezˈon̪# | 269 : e > ∅ / [+syl] [+nas,+cor,+ant] __ #
-*#pɾˌesˈon̪# | 284 : [+strid] > [-voi] 
-Middle Spanish stage form : *#pɾˌesˈon̪#
-*#pɾesˈon̪# | 295 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#pɾesˈon̪#
+#prˈae̯d̪ɑm# >>> ... ( GOLD : ...) :
+p r ˈa e̯ d̪ ɑ m 
+Late Latin stage form : *#prˈae̯d̪ɑm#
+*#prˈɛe̯d̪ɑm# | 20 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
+*#prˈɛːd̪ɑm# | 21 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
+*#prˈɛːd̪ɑ# | 35 : [+nas] > ∅ / [-stres] __ #
+*#prˈɛd̪ɑ# | 61 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#prˈɛd̪ɑ#
+*#prˈɛɑ# | 121 : d̪ > ∅ / [+syl,-hi,-lo] __ [+syl]
+*#prˈɛeɑ# | 148 : ∅ > e / [-tense,+prim] __
+*#prjˈeɑ# | 149 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#pɾjˈeɑ# | 170 : r > ɾ 
+Old Spanish stage form : *#pɾjˈeɑ#
+Middle Spanish stage form : *#pɾjˈeɑ#
+Final form : ...

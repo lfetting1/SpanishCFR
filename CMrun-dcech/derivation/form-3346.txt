@@ -1,24 +1,18 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3346:
-#ˌin̪fˌɑn̪t̪iˈoːn̪em# >>> *#impɑn̪θˈon̪# ( GOLD : #in̪fɑn̪θˈon̪#) :
-ˌi n̪ f ˌɑ n̪ t̪ i ˈoː n̪ e m 
-*#ˌiːn̪fˌɑn̪t̪iˈoːn̪em# | 2 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [+cont,-son]
-*#ˌiːmfˌɑn̪t̪iˈoːn̪em# | 14 : n̪ > m / __ [+lab,-round]
-Late Latin stage form : *#ˌiːmfˌɑn̪t̪iˈoːn̪em#
-*#ˌiːmfˌɑn̪t̪iˈoːn̪e# | 35 : [+nas] > ∅ / [-stres] __ #
-*#ˌiːmfˌɑn̪t̪jˈoːn̪e# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#ˌiːmfˌɑn̪t̪jˈoːn̪ɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ˌiːmfˌɑn̪t̪jˈoːn̪e# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ˌimfˌɑn̪t̪jˈon̪e# | 61 : [+syl] > [-long,-splng] 
-*#ˌimfˌɑn̪t͡ʃjˈon̪e# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#ˌimfˌɑn̪t͡ʃˈon̪e# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#ˌimfˌɑn̪t͡ʃˈon̪e#
-*#ˌimɸˌɑn̪t͡ʃˈon̪e# | 159 : f > ɸ / __ [+syl]
-*#ˌimpˌɑn̪t͡ʃˈon̪e# | 161 : ɸ > p / [+nas] __
-*#ˌimpˌɑn̪t͡sˈon̪e# | 165 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-Old Spanish stage form : *#ˌimpˌɑn̪t͡sˈon̪e#
-*#ˌimpˌɑn̪t͡sˈon̪# | 269 : e > ∅ / [+syl] [+nas,+cor,+ant] __ #
-*#ˌimpˌɑn̪s̪ˈon̪# | 283 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-Middle Spanish stage form : *#ˌimpˌɑn̪s̪ˈon̪#
-*#ˌimpˌɑn̪θˈon̪# | 290 : s̪ > θ 
-*#impɑn̪θˈon̪# | 295 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#impɑn̪θˈon̪#
+#ˌin̪sˈerere# >>> *#in̪sjˈere# ( GOLD : #in̪xeɾˈiɾ#) :
+ˌi n̪ s ˈe r e r e 
+*#ˌiːn̪sˈerere# | 2 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [+cont,-son]
+Late Latin stage form : *#ˌiːn̪sˈerere#
+*#ˌiːn̪sˈerre# | 31 : [+syl,-prim,-long,-lo] > ∅ / [-cons] [+cons] __ r [+syl]
+*#ˌiːn̪sˈɛrrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ˌiːn̪sˈɛrre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˌin̪sˈɛrre# | 61 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#ˌin̪sˈɛrre#
+*#ˌin̪sˈɛerre# | 148 : ∅ > e / [-tense,+prim] __
+*#ˌin̪sjˈerre# | 149 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#ˌin̪sjˈeɾɾe# | 170 : r > ɾ 
+*#ˌin̪sjˈere# | 171 : ɾ ɾ > r 
+Old Spanish stage form : *#ˌin̪sjˈere#
+Middle Spanish stage form : *#ˌin̪sjˈere#
+*#in̪sjˈere# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#in̪sjˈere#
