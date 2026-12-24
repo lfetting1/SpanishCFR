@@ -1,21 +1,23 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3392:
-#hˌospit̪ˈɑːriː# >>> *#ost̪ˈɑɾ# ( GOLD : #osped̪ˈɑɾ#) :
-h ˌo s p i t̪ ˈɑː r iː 
-*#ˌospit̪ˈɑːriː# | 0 : h > ∅ 
-Late Latin stage form : *#ˌospit̪ˈɑːriː#
-*#ˌɔspit̪ˈɑːriː# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
-*#ˌospit̪ˈɑːriː# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ˌospet̪ˈɑːriː# | 60 : [+syl,-long] > [-hi] 
-*#ˌospet̪ˈɑri# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#ˌospet̪ˈɑri#
-*#ˌosped̪ˈɑri# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#ˌosped̪ˈɑɾi# | 170 : r > ɾ 
-Old Spanish stage form : *#ˌosped̪ˈɑɾi#
-*#ˌosped̪ˈɑɾe# | 186 : [+hi,+syl] > [-hi] / [+syl,+prim] ( @ )* ( [-syl] )* __ #
-*#ˌospd̪ˈɑɾe# | 192 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
-*#ˌosd̪ˈɑɾe# | 210 : [+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+cons,-son]
-*#ˌost̪ˈɑɾe# | 218 : [-son] > [-voi] / [-voi] __
-*#ˌost̪ˈɑɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#ˌost̪ˈɑɾ#
-*#ost̪ˈɑɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#ost̪ˈɑɾ#
+#hˌumiliˈɑːre# >>> *#omexˈɑɾ# ( GOLD : #umiʝˈɑɾ#) :
+h ˌu m i l i ˈɑː r e 
+*#ˌumiliˈɑːre# | 0 : h > ∅ 
+Late Latin stage form : *#ˌumiliˈɑːre#
+*#ˌumiljˈɑːre# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#ˌumiljˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ˌumiljˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˌomeljˈɑːre# | 60 : [+syl,-long] > [-hi] 
+*#ˌomeljˈɑre# | 61 : [+syl] > [-long,-splng] 
+*#ˌomeʎjˈɑre# | 72 : [+lat] > ʎ / __ j
+*#ˌomeʎˈɑre# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#ˌomeʎˈɑre#
+*#ˌomeʎˈɑɾe# | 170 : r > ɾ 
+*#ˌomed͡ʒˈɑɾe# | 177 : ʎ > d͡ʒ / [+syl] __
+*#ˌomeʒˈɑɾe# | 178 : d͡ʒ > ʒ 
+Old Spanish stage form : *#ˌomeʒˈɑɾe#
+*#ˌomeʒˈɑɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+*#ˌomeʃˈɑɾ# | 287 : [+strid] > [-voi] 
+Middle Spanish stage form : *#ˌomeʃˈɑɾ#
+*#ˌomexˈɑɾ# | 292 : ʃ > x 
+*#omexˈɑɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#omexˈɑɾ#

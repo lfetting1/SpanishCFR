@@ -1,23 +1,19 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3378:
-#fˌorn̪ikˈɑːrium# >>> ... ( GOLD : ...) :
-f ˌo r n̪ i k ˈɑː r i u m 
-Late Latin stage form : *#fˌorn̪ikˈɑːrium#
-*#fˌorn̪ikˈɑːriu# | 35 : [+nas] > ∅ / [-stres] __ #
-*#fˌorn̪ikˈɑːrju# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#fˌɔrn̪ikˈɑːrju# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
-*#fˌorn̪ikˈɑːrju# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#fˌorn̪ekˈɑːrjo# | 60 : [+syl,-long] > [-hi] 
-*#fˌorn̪ekˈɑrjo# | 61 : [+syl] > [-long,-splng] 
-*#fˌorn̪ekˈɑe̯rjo# | 105 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
-*#fˌorn̪ekˈɑjro# | 113 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
-Proto-Ibero-Romance stage form : *#fˌorn̪ekˈɑjro#
-*#fˌorn̪eɡˈɑjro# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#ɸˌorn̪eɡˈɑjro# | 162 : f > ɸ / __ [+syl]
-*#ɸˌoɾn̪eɡˈɑjɾo# | 170 : r > ɾ 
-Old Spanish stage form : *#ɸˌoɾn̪eɡˈɑjɾo#
-*#hˌoɾn̪eɡˈɑjɾo# | 183 : ɸ > h / __ [+syl]
-*#hˌoɾn̪eɡˈejɾo# | 220 : {ɑ w;ɑ j;ˌɑ w;ˌɑ j;ˈɑ w;ˈɑ j} > {o w;e j;ˌo w;ˌe j;ˈo w;ˈe j} 
-*#hˌoɾn̪eɡˈeːɾo# | 237 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
-*#hˌoɾn̪eɡˈeɾo# | 238 : [+syl] > [-long,-splng] 
-Middle Spanish stage form : *#hˌoɾn̪eɡˈeɾo#
-Final form : ...
+#hˈorreum# >>> *#wˈero# ( GOLD : #ˈorreo#) :
+h ˈo r r e u m 
+*#ˈorreum# | 0 : h > ∅ 
+Late Latin stage form : *#ˈorreum#
+*#ˈorreu# | 35 : [+nas] > ∅ / [-stres] __ #
+*#ˈorrju# | 53 : [+syl,-prim,-lo,-back] > [-syl,-long,+hi,0stres,0prim,-splng] / __ [+syl,+back]
+*#ˈɔrrju# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#ˈɔrrjo# | 60 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#ˈɔrrjo#
+*#ˈorrjo# | 145 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
+*#ˈoɾɾjo# | 170 : r > ɾ 
+*#ˈorjo# | 171 : ɾ ɾ > r 
+Old Spanish stage form : *#ˈorjo#
+*#ˈoe̯rjo# | 230 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
+*#ˈojro# | 232 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
+*#wˈero# | 259 : [+syl,-lo,αstres,βprim,ɣhi,+back] [-cons,-syl,+hi] > [-syl,+hi,0stres,0prim] [+syl,αstres,βprim,ɣhi,+son]/ __ @
+Middle Spanish stage form : *#wˈero#
+Final form : *#wˈero#

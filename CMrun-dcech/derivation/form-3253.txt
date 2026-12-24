@@ -1,27 +1,14 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3253:
-#wˌomikiˈɑːre# >>> ... ( GOLD : ...) :
-w ˌo m i k i ˈɑː r e 
-Late Latin stage form : *#wˌomikiˈɑːre#
-*#ɣʷˌomikiˈɑːre# | 17 : w > ɣʷ / __ [+syl]
-*#ɣʷˌomikjˈɑːre# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#ɣʷˌomikjˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ɣʷˌɔmikjˈɑːrɛ# | 56 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
-*#ɣʷˌomikjˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ɣʷˌomekjˈɑːre# | 60 : [+syl,-long] > [-hi] 
-*#ɣʷˌomekjˈɑre# | 61 : [+syl] > [-long,-splng] 
-*#ɣʷˌomet͡ʃjˈɑre# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#ɣʷˌomet͡ʃˈɑre# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-*#vˌomet͡ʃˈɑre# | 91 : ɣʷ > v 
-Proto-Ibero-Romance stage form : *#vˌomet͡ʃˈɑre#
-*#vˌomed͡ʒˈɑre# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#vˌomed͡zˈɑre# | 168 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-*#vˌomed͡zˈɑɾe# | 170 : r > ɾ 
-Old Spanish stage form : *#vˌomed͡zˈɑɾe#
-*#vˌomd͡zˈɑɾe# | 192 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
-*#bˌomd͡zˈɑɾe# | 265 : v > b / __ ( ɾ ) [-cons]
-*#bˌomd͡zˈɑɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-*#bˌon̪d͡zˈɑɾ# | 285 : m > n̪ / __ [+cor,+cons]
-*#bˌon̪z̪ˈɑɾ# | 286 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-*#bˌon̪s̪ˈɑɾ# | 287 : [+strid] > [-voi] 
-Middle Spanish stage form : *#bˌon̪s̪ˈɑɾ#
-Final form : ...
+#mˈorbum# >>> *#mwˈeɾbo# ( GOLD : #mwˈeɾmo#) :
+m ˈo r b u m 
+Late Latin stage form : *#mˈorbum#
+*#mˈorbu# | 35 : [+nas] > ∅ / [-stres] __ #
+*#mˈɔrbu# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#mˈɔrbo# | 60 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#mˈɔrbo#
+*#mˈɔerbo# | 148 : ∅ > e / [-tense,+prim] __
+*#mwˈerbo# | 149 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#mwˈeɾbo# | 170 : r > ɾ 
+Old Spanish stage form : *#mwˈeɾbo#
+Middle Spanish stage form : *#mwˈeɾbo#
+Final form : *#mwˈeɾbo#

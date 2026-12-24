@@ -1,16 +1,24 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3962:
-#prˈae̯d̪ɑm# >>> ... ( GOLD : ...) :
-p r ˈa e̯ d̪ ɑ m 
-Late Latin stage form : *#prˈae̯d̪ɑm#
-*#prˈɛe̯d̪ɑm# | 20 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
-*#prˈɛːd̪ɑm# | 21 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
-*#prˈɛːd̪ɑ# | 35 : [+nas] > ∅ / [-stres] __ #
-*#prˈɛd̪ɑ# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#prˈɛd̪ɑ#
-*#prˈɛɑ# | 121 : d̪ > ∅ / [+syl,-hi,-lo] __ [+syl]
-*#prˈɛeɑ# | 148 : ∅ > e / [-tense,+prim] __
-*#prjˈeɑ# | 149 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-*#pɾjˈeɑ# | 170 : r > ɾ 
-Old Spanish stage form : *#pɾjˈeɑ#
-Middle Spanish stage form : *#pɾjˈeɑ#
-Final form : ...
+#prˌae̯sˈid̪iɑ# >>> *#pɾesˈiɑ# ( GOLD : #pɾesˈeɑ#) :
+p r ˌa e̯ s ˈi d̪ i ɑ 
+Late Latin stage form : *#prˌae̯sˈid̪iɑ#
+*#prˌɛe̯sˈid̪iɑ# | 20 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
+*#prˌɛːsˈid̪iɑ# | 21 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
+*#prˌɛːsˈid̪jɑ# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#prˌeːsˈid̪jɑ# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#prˌeːsˈed̪jɑ# | 60 : [+syl,-long] > [-hi] 
+*#prˌesˈed̪jɑ# | 61 : [+syl] > [-long,-splng] 
+*#prˌesˈed͡ʒjɑ# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#prˌesˈed͡ʒɑ# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#prˌesˈed͡ʒɑ#
+*#prˌesˈeʝɑ# | 120 : d͡ʒ > ʝ 
+*#prˌezˈeʝɑ# | 126 : [-son,+cont] > [+voi] / [-cons] __ [+son]
+*#prˌizˈiʝɑ# | 142 : [+front,+tense,+syl,-lo] > [+hi] / __ ( [-syl] )* ( [+syl] ( [-syl] )* ) [+hi,+front,-nas,-lat] [+syl,+back]
+*#prˌizˈiɑ# | 154 : ʝ > ∅ / [+syl,-back] __ [+syl]
+*#pɾˌizˈiɑ# | 170 : r > ɾ 
+Old Spanish stage form : *#pɾˌizˈiɑ#
+*#pɾˌezˈiɑ# | 266 : [+syl,+hi] > [-hi] / __ ( [+cons] ) ( [+cons] ) [+hi,+front,+syl]
+*#pɾˌesˈiɑ# | 287 : [+strid] > [-voi] 
+Middle Spanish stage form : *#pɾˌesˈiɑ#
+*#pɾesˈiɑ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#pɾesˈiɑ#

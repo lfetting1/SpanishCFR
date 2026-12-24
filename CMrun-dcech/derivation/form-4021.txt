@@ -1,26 +1,14 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4021:
-#rˌest̪ˈukulum# >>> *#rest̪ˈoxo# ( GOLD : #rɑst̪ɾˈoxo#) :
-r ˌe s t̪ ˈu k u l u m 
-Late Latin stage form : *#rˌest̪ˈukulum#
-*#rˌes̪t̪ˈukulum# | 19 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#rˌes̪t̪ˈuklum# | 28 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [-syl,-son] __ [+son,+cons,+lat] ( [-syl] )* [+syl]
-*#rˌes̪t̪ˈuklu# | 35 : [+nas] > ∅ / [-stres] __ #
-*#rˌes̪t̪ˈuxlu# | 39 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#rˌɛs̪t̪ˈuxlu# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#rˌes̪t̪ˈuxlu# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#rˌes̪t̪ˈoxlo# | 60 : [+syl,-long] > [-hi] 
-*#rˌes̪t̪ˈojlo# | 68 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+lat]
-*#rˌes̪t̪ˈojʎo# | 71 : [+lat] > ʎ / j __
-*#rˌes̪t̪ˈoʎo# | 89 : [-syl,-cons,+hi,+front] > ∅ / __ [+front,+cons]
-Proto-Ibero-Romance stage form : *#rˌes̪t̪ˈoʎo#
-*#ɾˌes̪t̪ˈoʎo# | 170 : r > ɾ 
-*#rˌes̪t̪ˈoʎo# | 172 : ɾ > r / # __
-*#rˌes̪t̪ˈod͡ʒo# | 177 : ʎ > d͡ʒ / [+syl] __
-*#rˌes̪t̪ˈoʒo# | 178 : d͡ʒ > ʒ 
-Old Spanish stage form : *#rˌes̪t̪ˈoʒo#
-*#rˌes̪t̪ˈoʃo# | 287 : [+strid] > [-voi] 
-*#rˌest̪ˈoʃo# | 288 : s̪ > s / __ [-son,-back]
-Middle Spanish stage form : *#rˌest̪ˈoʃo#
-*#rˌest̪ˈoxo# | 292 : ʃ > x 
-*#rest̪ˈoxo# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#rest̪ˈoxo#
+#rˈɑpt̪um# >>> *#rˈɑt̪o# ( GOLD : #rˈɑt̪o#) :
+r ˈɑ p t̪ u m 
+Late Latin stage form : *#rˈɑpt̪um#
+*#rˈɑpt̪u# | 35 : [+nas] > ∅ / [-stres] __ #
+*#rˈɑpt̪o# | 60 : [+syl,-long] > [-hi] 
+*#rˈɑt̪t̪o# | 76 : [-cont,-son] > [αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] / __ [-son,+cons,αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround]
+Proto-Ibero-Romance stage form : *#rˈɑt̪t̪o#
+*#rˈɑt̪o# | 161 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
+*#ɾˈɑt̪o# | 170 : r > ɾ 
+*#rˈɑt̪o# | 172 : ɾ > r / # __
+Old Spanish stage form : *#rˈɑt̪o#
+Middle Spanish stage form : *#rˈɑt̪o#
+Final form : *#rˈɑt̪o#

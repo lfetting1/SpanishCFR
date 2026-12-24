@@ -1,20 +1,18 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4160:
-#sˌeksɑːɡˈin̪t̪ɑ# >>> *#sexɑˈen̪t̪ɑ# ( GOLD : #sesˈen̪t̪ɑ#) :
-s ˌe k s ɑː ɡ ˈi n̪ t̪ ɑ 
-Late Latin stage form : *#sˌeksɑːɡˈin̪t̪ɑ#
-*#sˌexsɑːɡˈin̪t̪ɑ# | 39 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#sˌexsɑːˈin̪t̪ɑ# | 45 : [+back,-cont,+voi] > ∅ / [+syl,+back] __ [+front]
-*#sˌɛxsɑːˈin̪t̪ɑ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#sˌexsɑːˈin̪t̪ɑ# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#sˌexsɑːˈen̪t̪ɑ# | 60 : [+syl,-long] > [-hi] 
-*#sˌexsɑˈen̪t̪ɑ# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#sˌexsɑˈen̪t̪ɑ#
-*#sˌejsɑˈen̪t̪ɑ# | 140 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
-Old Spanish stage form : *#sˌejsɑˈen̪t̪ɑ#
-*#sˌejʃɑˈen̪t̪ɑ# | 235 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
-*#sˌeːʃɑˈen̪t̪ɑ# | 237 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
-*#sˌeʃɑˈen̪t̪ɑ# | 238 : [+syl] > [-long,-splng] 
-Middle Spanish stage form : *#sˌeʃɑˈen̪t̪ɑ#
-*#sˌexɑˈen̪t̪ɑ# | 292 : ʃ > x 
-*#sexɑˈen̪t̪ɑ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#sexɑˈen̪t̪ɑ#
+#sˌeːmin̪ˈɑːre# >>> *#sembɾˈɑɾ# ( GOLD : #sembɾˈɑɾ#) :
+s ˌeː m i n̪ ˈɑː r e 
+Late Latin stage form : *#sˌeːmin̪ˈɑːre#
+*#sˌeːmin̪ˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#sˌeːmin̪ˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#sˌeːmen̪ˈɑːre# | 60 : [+syl,-long] > [-hi] 
+*#sˌemen̪ˈɑre# | 61 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#sˌemen̪ˈɑre#
+*#sˌemen̪ˈɑɾe# | 170 : r > ɾ 
+Old Spanish stage form : *#sˌemen̪ˈɑɾe#
+*#sˌemn̪ˈɑɾe# | 192 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+*#sˌemn̪ˈɑɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+*#sˌemɾˈɑɾ# | 281 : n̪ > ɾ / [+nas,-cor] __
+*#sˌembɾˈɑɾ# | 284 : {m;n̪;l} > {m b;n̪ d̪;l d̪} / __ [+cor,+son,-lat,-nas]
+Middle Spanish stage form : *#sˌembɾˈɑɾ#
+*#sembɾˈɑɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#sembɾˈɑɾ#

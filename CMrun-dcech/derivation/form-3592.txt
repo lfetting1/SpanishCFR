@@ -1,18 +1,19 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3592:
-#lˌukt̪ˈɑːriː# >>> *#lot͡ʃˈɑɾ# ( GOLD : #lut͡ʃˈɑɾ#) :
-l ˌu k t̪ ˈɑː r iː 
-Late Latin stage form : *#lˌukt̪ˈɑːriː#
-*#lˌuxt̪ˈɑːriː# | 39 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#lˌoxt̪ˈɑːriː# | 60 : [+syl,-long] > [-hi] 
-*#lˌoxt̪ˈɑri# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#lˌoxt̪ˈɑri#
-*#lˌojt̪ˈɑri# | 140 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
-*#lˌojt̪ˈɑɾi# | 170 : r > ɾ 
-Old Spanish stage form : *#lˌojt̪ˈɑɾi#
-*#lˌojt̪ˈɑɾe# | 186 : [+hi,+syl] > [-hi] / [+syl,+prim] ( @ )* ( [-syl] )* __ #
-*#lˌojt͡ʃˈɑɾe# | 235 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
-*#lˌot͡ʃˈɑɾe# | 249 : [-syl,-cons,+hi,+front] > ∅ / __ [+front,+cons]
-*#lˌot͡ʃˈɑɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#lˌot͡ʃˈɑɾ#
-*#lot͡ʃˈɑɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#lot͡ʃˈɑɾ#
+#lˈon̪ɡe# >>> ... ( GOLD : ...) :
+l ˈo n̪ ɡ e 
+Late Latin stage form : *#lˈon̪ɡe#
+*#lˈon̪ɡɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#lˈɔn̪ɡɛ# | 56 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
+*#lˈɔn̪ɡe# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#lˈɔn̪ɡje# | 80 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#lˈɔn̪d͡ʒje# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#lˈɔn̪d͡ʒe# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#lˈɔn̪d͡ʒe#
+*#lˈɔn̪t͡ʃe# | 119 : d͡ʒ > t͡ʃ / [-syl] __
+*#lˈɔen̪t͡ʃe# | 148 : ∅ > e / [-tense,+prim] __
+*#lwˈen̪t͡ʃe# | 149 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#lwˈen̪t͡se# | 168 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#lwˈen̪t͡se#
+*#lwˈen̪s̪e# | 286 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#lwˈen̪s̪e#
+Final form : ...

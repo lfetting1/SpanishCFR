@@ -1,18 +1,24 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 2134:
-#wˌersˈɑːn̪ɑm# >>> *#besˈɑn̪ɑ# ( GOLD : #besˈɑn̪ɑ#) :
-w ˌe r s ˈɑː n̪ ɑ m 
-Late Latin stage form : *#wˌersˈɑːn̪ɑm#
-*#ɣʷˌersˈɑːn̪ɑm# | 17 : w > ɣʷ / __ [+syl]
-*#ɣʷˌersˈɑːn̪ɑ# | 35 : [+nas] > ∅ / [-stres] __ #
-*#ɣʷˌessˈɑːn̪ɑ# | 40 : r > s / __ s
-*#ɣʷˌɛssˈɑːn̪ɑ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ɣʷˌessˈɑːn̪ɑ# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ɣʷˌessˈɑn̪ɑ# | 61 : [+syl] > [-long,-splng] 
-*#vˌessˈɑn̪ɑ# | 91 : ɣʷ > v 
-Proto-Ibero-Romance stage form : *#vˌessˈɑn̪ɑ#
-*#vˌesˈɑn̪ɑ# | 161 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
-Old Spanish stage form : *#vˌesˈɑn̪ɑ#
-*#bˌesˈɑn̪ɑ# | 265 : v > b / __ ( ɾ ) [-cons]
-Middle Spanish stage form : *#bˌesˈɑn̪ɑ#
-*#besˈɑn̪ɑ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#besˈɑn̪ɑ#
+#bˌest̪ˈikulum# >>> *#best̪ˈexo# ( GOLD : #best̪ˈiɡlo#) :
+b ˌe s t̪ ˈi k u l u m 
+Late Latin stage form : *#bˌest̪ˈikulum#
+*#bˌes̪t̪ˈikulum# | 19 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
+*#bˌes̪t̪ˈiklum# | 28 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [-syl,-son] __ [+son,+cons,+lat] ( [-syl] )* [+syl]
+*#bˌes̪t̪ˈiklu# | 35 : [+nas] > ∅ / [-stres] __ #
+*#bˌes̪t̪ˈixlu# | 39 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
+*#bˌɛs̪t̪ˈixlu# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#bˌes̪t̪ˈixlu# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#bˌes̪t̪ˈexlo# | 60 : [+syl,-long] > [-hi] 
+*#bˌes̪t̪ˈejlo# | 68 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+lat]
+*#bˌes̪t̪ˈejʎo# | 71 : [+lat] > ʎ / j __
+*#bˌes̪t̪ˈeʎo# | 89 : [-syl,-cons,+hi,+front] > ∅ / __ [+front,+cons]
+Proto-Ibero-Romance stage form : *#bˌes̪t̪ˈeʎo#
+*#bˌes̪t̪ˈed͡ʒo# | 177 : ʎ > d͡ʒ / [+syl] __
+*#bˌes̪t̪ˈeʒo# | 178 : d͡ʒ > ʒ 
+Old Spanish stage form : *#bˌes̪t̪ˈeʒo#
+*#bˌes̪t̪ˈeʃo# | 287 : [+strid] > [-voi] 
+*#bˌest̪ˈeʃo# | 288 : s̪ > s / __ [-son,-back]
+Middle Spanish stage form : *#bˌest̪ˈeʃo#
+*#bˌest̪ˈexo# | 292 : ʃ > x 
+*#best̪ˈexo# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#best̪ˈexo#

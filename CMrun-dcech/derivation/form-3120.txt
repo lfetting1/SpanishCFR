@@ -1,10 +1,26 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3120:
-... >>> *#θerɑkɑt̪ˈin̪# ( GOLD : #θɑrɑkɑt̪ˈin̪#) :
-... 
-Late Latin stage form : ...
-Proto-Ibero-Romance stage form : ...
-Old Spanish stage form : ...
-*#s̪erɑkɑt̪ˈin̪# | 286 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-Middle Spanish stage form : *#s̪erɑkɑt̪ˈin̪#
-*#θerɑkɑt̪ˈin̪# | 293 : s̪ > θ 
-Final form : *#θerɑkɑt̪ˈin̪#
+#ˌɑkkˌessiˈoːn̪em# >>> ... ( GOLD : ...) :
+ˌɑ k k ˌe s s i ˈoː n̪ e m 
+Late Latin stage form : *#ˌɑkkˌessiˈoːn̪em#
+*#ˌɑkkˌessiˈoːn̪e# | 35 : [+nas] > ∅ / [-stres] __ #
+*#ˌɑkkˌessjˈoːn̪e# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#ˌɑkkˌɛssjˈoːn̪ɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ˌɑkkˌessjˈoːn̪e# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˌɑkkˌessjˈon̪e# | 61 : [+syl] > [-long,-splng] 
+*#ˌɑkkjˌessjˈon̪e# | 80 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#ˌɑkt͡ʃjˌessjˈon̪e# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#ˌɑkt͡ʃˌessjˈon̪e# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#ˌɑkt͡ʃˌessjˈon̪e#
+*#ˌɑt͡ʃt͡ʃˌessjˈon̪e# | 136 : [-cont,-son] > t͡ʃ / __ t͡ʃ
+*#ˌɑt͡ʃt͡ʃˌissjˈon̪e# | 142 : [+front,+tense,+syl,-lo] > [+hi] / __ ( [-syl] )* ( [+syl] ( [-syl] )* ) [+hi,+front,-nas,-lat] [+syl,+back]
+*#ˌɑt͡ʃˌisjˈon̪e# | 161 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
+*#ˌɑt͡sˌisjˈon̪e# | 168 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#ˌɑt͡sˌisjˈon̪e#
+*#ˌɑt͡sˌie̯sjˈon̪e# | 230 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
+*#ˌɑt͡sˌijsˈon̪e# | 232 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
+*#ˌɑt͡sˌiːsˈon̪e# | 234 : [+hi,+front,+syl] j > [+long] ∅
+*#ˌɑt͡sˌisˈon̪e# | 238 : [+syl] > [-long,-splng] 
+*#ˌɑt͡sˌisˈon̪# | 272 : e > ∅ / [+syl] [+nas,+cor,+ant] __ #
+*#ˌɑs̪ˌisˈon̪# | 286 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#ˌɑs̪ˌisˈon̪#
+Final form : ...

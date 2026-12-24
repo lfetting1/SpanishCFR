@@ -1,9 +1,33 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 2210:
-... >>> *#ɑɾɡɑmˈulɑ# ( GOLD : #ɑɾɡɑmˈulɑ#) :
-... 
-Late Latin stage form : ...
-Proto-Ibero-Romance stage form : ...
-Old Spanish stage form : ...
-Middle Spanish stage form : *#ˌɑɾɡɑmˈulɑ#
-*#ɑɾɡɑmˈulɑ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#ɑɾɡɑmˈulɑ#
+#ˌɑkʷae̯wˈersum# >>> *#ɑθjˈeso# ( GOLD : #ɑɾɡɑbjˈeso#) :
+ˌɑ kʷ a e̯ w ˈe r s u m 
+Late Latin stage form : *#ˌɑkʷae̯wˈersum#
+*#ˌɑkʷae̯ɣʷˈersum# | 17 : w > ɣʷ / __ [+syl]
+*#ˌɑkʷɛe̯ɣʷˈersum# | 20 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
+*#ˌɑkʷɛːɣʷˈersum# | 21 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
+*#ˌɑkʷɛːɣʷˈersu# | 35 : [+nas] > ∅ / [-stres] __ #
+*#ˌɑkʷɛːɣʷˈessu# | 40 : r > s / __ s
+*#ˌɑkʷɛːɣʷˈɛssu# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ˌɑkʷeːɣʷˈɛssu# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˌɑkʷeːɣʷˈɛsso# | 60 : [+syl,-long] > [-hi] 
+*#ˌɑkʷeɣʷˈɛsso# | 61 : [+syl] > [-long,-splng] 
+*#ˌɑkʷjeɣʷˈɛsso# | 81 : ∅ > j / @ [+cons,-cont,+back,-voi] __ [+syl,-back]
+*#ˌɑt͡ʃjeɣʷˈɛsso# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#ˌɑt͡ʃeɣʷˈɛsso# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+*#ˌɑt͡ʃevˈɛsso# | 91 : ɣʷ > v 
+Proto-Ibero-Romance stage form : *#ˌɑt͡ʃevˈɛsso#
+*#ˌɑd͡ʒevˈɛsso# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
+*#ˌɑd͡ʒevˈɛesso# | 148 : ∅ > e / [-tense,+prim] __
+*#ˌɑd͡ʒevjˈesso# | 149 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#ˌɑd͡ʒevjˈeso# | 161 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
+*#ˌɑd͡zevjˈeso# | 168 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#ˌɑd͡zevjˈeso#
+*#ˌɑd͡zvjˈeso# | 192 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+*#ˌɑd͡zbjˈeso# | 265 : v > b / __ ( ɾ ) [-cons]
+*#ˌɑd͡zjˈeso# | 268 : [-son,-back] > ∅ / [+delrel] __
+*#ˌɑz̪jˈeso# | 286 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+*#ˌɑs̪jˈeso# | 287 : [+strid] > [-voi] 
+Middle Spanish stage form : *#ˌɑs̪jˈeso#
+*#ˌɑθjˈeso# | 293 : s̪ > θ 
+*#ɑθjˈeso# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#ɑθjˈeso#
