@@ -1,15 +1,21 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3440:
-#ˈorpʰɑn̪um# >>> *#wˈeɾpɑn̪o# ( GOLD : #wˈeɾfɑn̪o#) :
-ˈo r pʰ ɑ n̪ u m 
-*#ˈorpɑn̪um# | 1 : [-cont] > [-sg] 
-Late Latin stage form : *#ˈorpɑn̪um#
-*#ˈorpɑn̪u# | 34 : [+nas] > ∅ / [-stres] __ #
-*#ˈɔrpɑn̪u# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
-*#ˈɔrpɑn̪o# | 59 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#ˈɔrpɑn̪o#
-*#ˈɔerpɑn̪o# | 140 : ∅ > e / [-tense,+prim] __
-*#wˈerpɑn̪o# | 141 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-*#wˈeɾpɑn̪o# | 162 : r > ɾ 
-Old Spanish stage form : *#wˈeɾpɑn̪o#
-Middle Spanish stage form : *#wˈeɾpɑn̪o#
-Final form : *#wˈeɾpɑn̪o#
+#hˌospit̪ˈɑːriː# >>> *#ost̪ˈɑɾ# ( GOLD : #osped̪ˈɑɾ#) :
+h ˌo s p i t̪ ˈɑː r iː 
+*#ˌospit̪ˈɑːriː# | 0 : h > ∅ 
+Late Latin stage form : *#ˌospit̪ˈɑːriː#
+*#ˌɔspit̪ˈɑːriː# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#ˌospit̪ˈɑːriː# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˌospet̪ˈɑːriː# | 59 : [+syl,-long] > [-hi] 
+*#ˌospet̪ˈɑri# | 60 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#ˌospet̪ˈɑri#
+*#ˌosped̪ˈɑri# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
+*#ˌosped̪ˈɑɾi# | 162 : r > ɾ 
+Old Spanish stage form : *#ˌosped̪ˈɑɾi#
+*#ˌosped̪ˈɑɾe# | 178 : [+hi,+syl] > [-hi] / [+syl,+prim] ( @ )* ( [-syl] )* __ #
+*#ˌospd̪ˈɑɾe# | 183 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+*#ˌosd̪ˈɑɾe# | 202 : [+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+cons,-son]
+*#ˌost̪ˈɑɾe# | 210 : [-son] > [-voi] / [-voi] __
+*#ˌost̪ˈɑɾ# | 261 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+Middle Spanish stage form : *#ˌost̪ˈɑɾ#
+*#ost̪ˈɑɾ# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#ost̪ˈɑɾ#

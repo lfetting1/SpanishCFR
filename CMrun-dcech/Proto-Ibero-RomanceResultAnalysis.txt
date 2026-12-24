@@ -3,51 +3,51 @@ Analysis for Result
 ACCURACY REPORT:
 Overall accuracy:                        0.00000000
 Accuracy within 1 phone:                 0.00000000
-Accuracy within 2 phones:                1.00000000
-Average edit distance from gold:         0.28571429
-Average feature edit distance from gold: 0.07692308
+Accuracy within 2 phones:                0.50000000
+Average edit distance from gold:         0.57142857
+Average feature edit distance from gold: 0.68269231
 
 Performance associated with each phone in Result
 Phone in Result	Associated final miss likelihood	Mean Associated Normalized Lev.Dist.	Mean Associated Feat Edit Dist
-ˌe	|	0.0	|	NaN	|	NaN
+ˌe	|	0.0014245014245014246	|	6.0	|	1.25
 kʷ	|	0.0	|	NaN	|	NaN
 ɑ	|	0.0	|	NaN	|	NaN
 l	|	0.0	|	NaN	|	NaN
-e	|	0.0	|	NaN	|	NaN
-t̪	|	0.0	|	NaN	|	NaN
+e	|	5.428881650380022E-4	|	6.0	|	1.25
+t̪	|	0.001514004542013626	|	6.0	|	1.25
 ˈɑ	|	0.0	|	NaN	|	NaN
 s̪	|	0.0	|	NaN	|	NaN
 ˈi	|	0.0	|	NaN	|	NaN
 v	|	0.0	|	NaN	|	NaN
-o	|	6.459948320413437E-4	|	2.0	|	0.07692307692307693
+o	|	7.616146230007616E-4	|	2.0	|	0.11538461538461539
 w	|	0.0	|	NaN	|	NaN
 j	|	0.0	|	NaN	|	NaN
-r	|	0.0	|	NaN	|	NaN
-u	|	0.02	|	2.0	|	0.07692307692307693
+r	|	4.182350480970305E-4	|	6.0	|	1.25
+u	|	0.0	|	NaN	|	NaN
 d͡ʒ	|	0.0	|	NaN	|	NaN
-t͡ʃ	|	0.0	|	NaN	|	NaN
-k	|	0.0019193857965451055	|	2.0	|	0.07692307692307693
-n̪	|	8.695652173913044E-4	|	2.0	|	0.07692307692307693
+t͡ʃ	|	0.002070393374741201	|	6.0	|	1.25
+k	|	0.002881844380403458	|	4.0	|	0.6826923076923077
+n̪	|	8.688097306689834E-4	|	2.0	|	0.11538461538461539
 b	|	0.0	|	NaN	|	NaN
 ˈɛ	|	0.0	|	NaN	|	NaN
 ɲ	|	0.0	|	NaN	|	NaN
-ˈe	|	0.002004008016032064	|	2.0	|	0.07692307692307693
+ˈe	|	0.002008032128514056	|	2.0	|	0.11538461538461539
 f	|	0.0	|	NaN	|	NaN
 d̪	|	0.0	|	NaN	|	NaN
-s	|	0.001076426264800861	|	2.0	|	0.07692307692307693
+s	|	0.001076426264800861	|	2.0	|	0.11538461538461539
 ˈɔ	|	0.0	|	NaN	|	NaN
 x	|	0.0	|	NaN	|	NaN
-ˌɑ	|	0.0	|	NaN	|	NaN
+ˌɑ	|	0.0011947431302270011	|	6.0	|	1.25
 ˌo	|	0.0	|	NaN	|	NaN
 ˈu	|	0.0	|	NaN	|	NaN
 m	|	0.0	|	NaN	|	NaN
-ˈo	|	0.0	|	NaN	|	NaN
+ˈo	|	0.0023584905660377358	|	6.0	|	1.25
 ʎ	|	0.0	|	NaN	|	NaN
 p	|	0.0	|	NaN	|	NaN
 ɡ	|	0.0	|	NaN	|	NaN
-i	|	0.0	|	NaN	|	NaN
 ˌi	|	0.0	|	NaN	|	NaN
-ˌu	|	0.0	|	NaN	|	NaN
+i	|	0.0	|	NaN	|	NaN
+ˌu	|	0.017543859649122806	|	2.0	|	0.11538461538461539
 ʝ	|	0.0	|	NaN	|	NaN
 ɣ	|	0.0	|	NaN	|	NaN
 ɾ	|	0.0	|	NaN	|	NaN

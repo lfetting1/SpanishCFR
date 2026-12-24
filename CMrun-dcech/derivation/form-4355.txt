@@ -1,21 +1,19 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4355:
-#t̪iːt̪iˈoːn̪em# >>> *#t̪iθˈon̪# ( GOLD : #t̪iθˈon̪#) :
-t̪ iː t̪ i ˈoː n̪ e m 
-Late Latin stage form : *#t̪iːt̪iˈoːn̪em#
-*#t̪iːt̪iˈoːn̪e# | 34 : [+nas] > ∅ / [-stres] __ #
-*#t̪iːt̪jˈoːn̪e# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#t̪iːt̪jˈoːn̪ɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#t̪iːt̪jˈoːn̪e# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#t̪it̪jˈon̪e# | 60 : [+syl] > [-long,-splng] 
-*#t̪it͡ʃjˈon̪e# | 81 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#t̪it͡ʃˈon̪e# | 86 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#t̪it͡ʃˈon̪e#
-*#t̪id͡ʒˈon̪e# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
-*#t̪id͡zˈon̪e# | 160 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-Old Spanish stage form : *#t̪id͡zˈon̪e#
-*#t̪id͡zˈon̪# | 264 : e > ∅ / [+syl] [+nas,+cor,+ant] __ #
-*#t̪iz̪ˈon̪# | 279 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-*#t̪is̪ˈon̪# | 280 : [+strid] > [-voi] 
-Middle Spanish stage form : *#t̪is̪ˈon̪#
-*#t̪iθˈon̪# | 283 : s̪ > θ 
-Final form : *#t̪iθˈon̪#
+... >>> *#t̪obˈiʝo# ( GOLD : #t̪obˈiʝo#) :
+... 
+Late Latin stage form : ...
+*#t̪uːbˈellu# | 34 : [+nas] > ∅ / [-stres] __ #
+*#t̪uːbˈɛllu# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#t̪uːbˈɛllo# | 59 : [+syl,-long] > [-hi] 
+*#t̪ubˈɛllo# | 60 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#t̪ubˈɛllo#
+*#t̪ubˈɛello# | 140 : ∅ > e / [-tense,+prim] __
+*#t̪ubjˈello# | 141 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#t̪ubjˈeʎo# | 171 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
+Old Spanish stage form : *#t̪ubjˈeʎo#
+*#t̪ubjˈiʎo# | 225 : [-hi,-lo,+syl,+front] > [+hi] / j __ ʎ
+*#t̪ubˈiʎo# | 242 : [-syl,-cons,+hi,+front] > ∅ / __ [+hi,+front]
+*#t̪obˈiʎo# | 258 : [+syl,+hi] > [-hi] / __ ( [+cons] ) ( [+cons] ) [+hi,+front,+syl]
+Middle Spanish stage form : *#t̪obˈiʎo#
+*#t̪obˈiʝo# | 289 : ʎ > ʝ 
+Final form : *#t̪obˈiʝo#

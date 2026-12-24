@@ -1,25 +1,15 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4074:
-#rest̪ˈukulum# >>> *#rest̪ˈoxo# ( GOLD : #rɑst̪ɾˈoxo#) :
-r e s t̪ ˈu k u l u m 
-Late Latin stage form : *#rest̪ˈukulum#
-*#res̪t̪ˈukulum# | 18 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#res̪t̪ˈuklum# | 27 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [-syl,-son] __ [+son,+cons,+lat] ( [-syl] )* [+syl]
-*#res̪t̪ˈuklu# | 34 : [+nas] > ∅ / [-stres] __ #
-*#res̪t̪ˈuxlu# | 38 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#rɛs̪t̪ˈuxlu# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#res̪t̪ˈuxlu# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#res̪t̪ˈoxlo# | 59 : [+syl,-long] > [-hi] 
-*#res̪t̪ˈojlo# | 67 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+lat]
-*#res̪t̪ˈojʎo# | 70 : [+lat] > ʎ / j __
-*#res̪t̪ˈoʎo# | 88 : [-syl,-cons,+hi,+front] > ∅ / __ [+front,+cons]
-Proto-Ibero-Romance stage form : *#res̪t̪ˈoʎo#
-*#ɾes̪t̪ˈoʎo# | 162 : r > ɾ 
-*#res̪t̪ˈoʎo# | 164 : ɾ > r / # __
-*#res̪t̪ˈod͡ʒo# | 169 : ʎ > d͡ʒ / [+syl] __
-*#res̪t̪ˈoʒo# | 170 : d͡ʒ > ʒ 
-Old Spanish stage form : *#res̪t̪ˈoʒo#
-*#res̪t̪ˈoʃo# | 280 : [+strid] > [-voi] 
-*#rest̪ˈoʃo# | 281 : s̪ > s / __ [-son]
-Middle Spanish stage form : *#rest̪ˈoʃo#
-*#rest̪ˈoxo# | 282 : ʃ > x 
-Final form : *#rest̪ˈoxo#
+#rˈɑd̪iɑm# >>> *#rˈɑʝɑ# ( GOLD : #rˈɑʝɑ#) :
+r ˈɑ d̪ i ɑ m 
+Late Latin stage form : *#rˈɑd̪iɑm#
+*#rˈɑd̪iɑ# | 34 : [+nas] > ∅ / [-stres] __ #
+*#rˈɑd̪jɑ# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#rˈɑd͡ʒjɑ# | 81 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#rˈɑd͡ʒɑ# | 86 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#rˈɑd͡ʒɑ#
+*#rˈɑʝɑ# | 115 : d͡ʒ > ʝ 
+*#ɾˈɑʝɑ# | 162 : r > ɾ 
+*#rˈɑʝɑ# | 164 : ɾ > r / # __
+Old Spanish stage form : *#rˈɑʝɑ#
+Middle Spanish stage form : *#rˈɑʝɑ#
+Final form : *#rˈɑʝɑ#

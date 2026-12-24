@@ -1,23 +1,21 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 2181:
-#best̪ˈikulum# >>> *#best̪ˈexo# ( GOLD : #best̪ˈiɡlo#) :
-b e s t̪ ˈi k u l u m 
-Late Latin stage form : *#best̪ˈikulum#
-*#bes̪t̪ˈikulum# | 18 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#bes̪t̪ˈiklum# | 27 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [-syl,-son] __ [+son,+cons,+lat] ( [-syl] )* [+syl]
-*#bes̪t̪ˈiklu# | 34 : [+nas] > ∅ / [-stres] __ #
-*#bes̪t̪ˈixlu# | 38 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#bɛs̪t̪ˈixlu# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#bes̪t̪ˈixlu# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#bes̪t̪ˈexlo# | 59 : [+syl,-long] > [-hi] 
-*#bes̪t̪ˈejlo# | 67 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+lat]
-*#bes̪t̪ˈejʎo# | 70 : [+lat] > ʎ / j __
-*#bes̪t̪ˈeʎo# | 88 : [-syl,-cons,+hi,+front] > ∅ / __ [+front,+cons]
-Proto-Ibero-Romance stage form : *#bes̪t̪ˈeʎo#
-*#bes̪t̪ˈed͡ʒo# | 169 : ʎ > d͡ʒ / [+syl] __
-*#bes̪t̪ˈeʒo# | 170 : d͡ʒ > ʒ 
-Old Spanish stage form : *#bes̪t̪ˈeʒo#
-*#bes̪t̪ˈeʃo# | 280 : [+strid] > [-voi] 
-*#best̪ˈeʃo# | 281 : s̪ > s / __ [-son]
-Middle Spanish stage form : *#best̪ˈeʃo#
-*#best̪ˈexo# | 282 : ʃ > x 
-Final form : *#best̪ˈexo#
+#bˈɑjkkium# >>> *#bˈeθo# ( GOLD : #bˈeθo#) :
+b ˈɑ j k k i u m 
+Late Latin stage form : *#bˈɑjkkium#
+*#bˈɑjkkiu# | 34 : [+nas] > ∅ / [-stres] __ #
+*#bˈɑjkkju# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#bˈɑjkkjo# | 59 : [+syl,-long] > [-hi] 
+*#bˈɑjkt͡ʃjo# | 81 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#bˈɑjkt͡ʃo# | 86 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#bˈɑjkt͡ʃo#
+*#bˈɑjt͡ʃt͡ʃo# | 129 : [-cont,-son] > [αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] / __ [-son,+cons,αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround]
+*#bˈɑjt͡ʃo# | 153 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
+*#bˈɑjt͡so# | 160 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#bˈɑjt͡so#
+*#bˈejt͡so# | 212 : {ɑ w;ɑ j;ˌɑ w;ˌɑ j;ˈɑ w;ˈɑ j} > {o w;e j;ˌo w;ˌe j;ˈo w;ˈe j} 
+*#bˈeːt͡so# | 229 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
+*#bˈet͡so# | 230 : [+syl] > [-long,-splng] 
+*#bˈes̪o# | 279 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#bˈes̪o#
+*#bˈeθo# | 283 : s̪ > θ 
+Final form : *#bˈeθo#

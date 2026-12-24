@@ -1,18 +1,13 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 507:
-#kˈomit̪em# >>> ... ( GOLD : ...) :
-k ˈo m i t̪ e m 
-Late Latin stage form : *#kˈomit̪em#
-*#kˈomit̪e# | 34 : [+nas] > ∅ / [-stres] __ #
-*#kˈomit̪ɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#kˈɔmit̪ɛ# | 55 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
-*#kˈɔmit̪e# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#kˈɔmet̪e# | 59 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#kˈɔmet̪e#
-*#kˈɔmed̪e# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
-*#kˈɔemed̪e# | 140 : ∅ > e / [-tense,+prim] __
-*#kwˈemed̪e# | 141 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-Old Spanish stage form : *#kwˈemed̪e#
-*#kwˈemd̪e# | 184 : [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @
-*#kwˈen̪d̪e# | 211 : m > n̪ / __ d̪
-Middle Spanish stage form : *#kwˈen̪d̪e#
-Final form : ...
+#kˈon̪t̪um# >>> *#kwˈen̪t̪o# ( GOLD : #kwˈen̪t̪o#) :
+k ˈo n̪ t̪ u m 
+Late Latin stage form : *#kˈon̪t̪um#
+*#kˈon̪t̪u# | 34 : [+nas] > ∅ / [-stres] __ #
+*#kˈɔn̪t̪u# | 55 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
+*#kˈɔn̪t̪o# | 59 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#kˈɔn̪t̪o#
+*#kˈɔen̪t̪o# | 140 : ∅ > e / [-tense,+prim] __
+*#kwˈen̪t̪o# | 141 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+Old Spanish stage form : *#kwˈen̪t̪o#
+Middle Spanish stage form : *#kwˈen̪t̪o#
+Final form : *#kwˈen̪t̪o#

@@ -1,20 +1,22 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 432:
-#kˌae̯lˈɑːt̪ɑ# >>> *#θelˈɑd̪ɑ# ( GOLD : #θelˈɑd̪ɑ#) :
-k ˌa e̯ l ˈɑː t̪ ɑ 
-Late Latin stage form : *#kˌae̯lˈɑːt̪ɑ#
-*#kˌɛe̯lˈɑːt̪ɑ# | 19 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
-*#kˌɛːlˈɑːt̪ɑ# | 20 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
-*#kˌeːlˈɑːt̪ɑ# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#kˌelˈɑt̪ɑ# | 60 : [+syl] > [-long,-splng] 
-*#kjˌelˈɑt̪ɑ# | 79 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
-*#t͡ʃjˌelˈɑt̪ɑ# | 81 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#t͡ʃˌelˈɑt̪ɑ# | 86 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#t͡ʃˌelˈɑt̪ɑ#
-*#t͡ʃˌelˈɑd̪ɑ# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
-*#t͡sˌelˈɑd̪ɑ# | 160 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-Old Spanish stage form : *#t͡sˌelˈɑd̪ɑ#
-*#s̪ˌelˈɑd̪ɑ# | 279 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-Middle Spanish stage form : *#s̪ˌelˈɑd̪ɑ#
-*#θˌelˈɑd̪ɑ# | 283 : s̪ > θ 
-*#θelˈɑd̪ɑ# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#θelˈɑd̪ɑ#
+#kˈellɑm# >>> *#θˈiʝɑ# ( GOLD : #θˈiʝɑ#) :
+k ˈe l l ɑ m 
+Late Latin stage form : *#kˈellɑm#
+*#kˈellɑ# | 34 : [+nas] > ∅ / [-stres] __ #
+*#kˈɛllɑ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#kjˈɛllɑ# | 79 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#t͡ʃjˈɛllɑ# | 81 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#t͡ʃˈɛllɑ# | 86 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#t͡ʃˈɛllɑ#
+*#t͡ʃˈɛellɑ# | 140 : ∅ > e / [-tense,+prim] __
+*#t͡ʃjˈellɑ# | 141 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#t͡sjˈellɑ# | 160 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+*#t͡sjˈeʎɑ# | 171 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
+Old Spanish stage form : *#t͡sjˈeʎɑ#
+*#t͡sjˈiʎɑ# | 225 : [-hi,-lo,+syl,+front] > [+hi] / j __ ʎ
+*#t͡sˈiʎɑ# | 242 : [-syl,-cons,+hi,+front] > ∅ / __ [+hi,+front]
+*#s̪ˈiʎɑ# | 279 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#s̪ˈiʎɑ#
+*#θˈiʎɑ# | 283 : s̪ > θ 
+*#θˈiʝɑ# | 289 : ʎ > ʝ 
+Final form : *#θˈiʝɑ#

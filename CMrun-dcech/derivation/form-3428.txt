@@ -1,26 +1,19 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3428:
-#fˌorn̪ikˈiːn̪um# >>> *#oɾn̪eθˈin̪o# ( GOLD : #oɾn̪eθˈin̪o#) :
-f ˌo r n̪ i k ˈiː n̪ u m 
-Late Latin stage form : *#fˌorn̪ikˈiːn̪um#
-*#fˌorn̪ikˈiːn̪u# | 34 : [+nas] > ∅ / [-stres] __ #
-*#fˌɔrn̪ikˈiːn̪u# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
-*#fˌorn̪ikˈiːn̪u# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#fˌorn̪ekˈiːn̪o# | 59 : [+syl,-long] > [-hi] 
-*#fˌorn̪ekˈin̪o# | 60 : [+syl] > [-long,-splng] 
-*#fˌorn̪ekjˈin̪o# | 79 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
-*#fˌorn̪et͡ʃjˈin̪o# | 81 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#fˌorn̪et͡ʃˈin̪o# | 86 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#fˌorn̪et͡ʃˈin̪o#
-*#fˌorn̪ed͡ʒˈin̪o# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
-*#ɸˌorn̪ed͡ʒˈin̪o# | 154 : f > ɸ / __ [+syl]
-*#ɸˌorn̪ed͡zˈin̪o# | 160 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-*#ɸˌoɾn̪ed͡zˈin̪o# | 162 : r > ɾ 
-Old Spanish stage form : *#ɸˌoɾn̪ed͡zˈin̪o#
-*#hˌoɾn̪ed͡zˈin̪o# | 175 : ɸ > h / __ [+syl]
-*#ˌoɾn̪ed͡zˈin̪o# | 199 : h > ∅ 
-*#ˌoɾn̪ez̪ˈin̪o# | 279 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-*#ˌoɾn̪es̪ˈin̪o# | 280 : [+strid] > [-voi] 
-Middle Spanish stage form : *#ˌoɾn̪es̪ˈin̪o#
-*#ˌoɾn̪eθˈin̪o# | 283 : s̪ > θ 
-*#oɾn̪eθˈin̪o# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#oɾn̪eθˈin̪o#
+#hˈorreum# >>> *#wˈero# ( GOLD : #ˈorreo#) :
+h ˈo r r e u m 
+*#ˈorreum# | 0 : h > ∅ 
+Late Latin stage form : *#ˈorreum#
+*#ˈorreu# | 34 : [+nas] > ∅ / [-stres] __ #
+*#ˈorrju# | 52 : [+syl,-prim,-lo,-back] > [-syl,-long,+hi,0stres,0prim,-splng] / __ [+syl,+back]
+*#ˈɔrrju# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#ˈɔrrjo# | 59 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#ˈɔrrjo#
+*#ˈorrjo# | 137 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
+*#ˈoɾɾjo# | 162 : r > ɾ 
+*#ˈorjo# | 163 : ɾ ɾ > r 
+Old Spanish stage form : *#ˈorjo#
+*#ˈoe̯rjo# | 222 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
+*#ˈojro# | 224 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
+*#wˈero# | 251 : [+syl,-lo,αstres,βprim,ɣhi,+back] [-cons,-syl,+hi] > [-syl,+hi,0stres,0prim] [+syl,αstres,βprim,ɣhi,+son]/ __ @
+Middle Spanish stage form : *#wˈero#
+Final form : *#wˈero#

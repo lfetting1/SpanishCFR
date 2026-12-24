@@ -1,22 +1,27 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4510:
-... >>> ... ( GOLD : ...) :
+... >>> *#rebolɡˈɑɾ# ( GOLD : #rebolkˈɑɾ#) :
 ... 
 Late Latin stage form : ...
-*#reɣʷˌiːɣʷiːskulˈɑːre# | 16 : w > ɣʷ / __ [+syl]
-*#reɣʷˌiːɣʷiːsklˈɑːre# | 24 : [+syl,-prim,-lo,-long] > ∅ / [-cons] ( [-syl] )* [-syl,-lab] __ [+son,+cons,+lat] [+prim]
-*#rɛɣʷˌiːɣʷiːsklˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#reɣʷˌiːɣʷiːsklˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#reɣʷˌiɣʷisklˈɑre# | 60 : [+syl] > [-long,-splng] 
-*#revˌivisklˈɑre# | 90 : ɣʷ > v 
-Proto-Ibero-Romance stage form : *#revˌivisklˈɑre#
-*#revˌiviskʎˈɑre# | 150 : [+lat] > ʎ / [-son] __ [-round]
-*#ɾevˌiviskʎˈɑɾe# | 162 : r > ɾ 
-*#revˌiviskʎˈɑɾe# | 164 : ɾ > r / # __
-Old Spanish stage form : *#revˌiviskʎˈɑɾe#
-*#revˌivist͡ʃˈɑɾe# | 182 : [-voi,+cons] [+lat] > t͡ʃ/ @ __
-*#rebˌibist͡ʃˈɑɾe# | 257 : v > b / __ ( ɾ ) [-cons]
-*#rebˌebist͡ʃˈɑɾe# | 258 : [+syl,+hi] > [-hi] / __ ( [+cons] ) ( [+cons] ) [+hi,+front,+syl]
-*#rebˌebit͡ʃˈɑɾe# | 259 : [-son] > ∅ / __ [+delrel]
-*#rebˌebit͡ʃˈɑɾ# | 261 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#rebˌebit͡ʃˈɑɾ#
-Final form : ...
+*#reɣʷˌolɣʷikˈɑːre# | 16 : w > ɣʷ / __ [+syl]
+*#rɛɣʷˌolɣʷikˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#rɛɣʷˌɔlɣʷikˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#reɣʷˌolɣʷikˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#reɣʷˌolɣʷekˈɑːre# | 59 : [+syl,-long] > [-hi] 
+*#reɣʷˌolɣʷekˈɑre# | 60 : [+syl] > [-long,-splng] 
+*#revˌolvekˈɑre# | 90 : ɣʷ > v 
+Proto-Ibero-Romance stage form : *#revˌolvekˈɑre#
+*#revˌolveɡˈɑre# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
+*#ɾevˌolveɡˈɑɾe# | 162 : r > ɾ 
+*#revˌolveɡˈɑɾe# | 164 : ɾ > r / # __
+Old Spanish stage form : *#revˌolveɡˈɑɾe#
+*#revˌolvɡˈɑɾe# | 183 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+*#revˌolwɡˈɑɾe# | 213 : [+cons,+lab] > w / __ [+back,+cons]
+*#revˌoo̯lwɡˈɑɾe# | 214 : ∅ > o̯ / [+syl] __ [+ant] w [+back]
+*#revˌowlɡˈɑɾe# | 224 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
+*#revˌoːlɡˈɑɾe# | 229 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
+*#revˌolɡˈɑɾe# | 230 : [+syl] > [-long,-splng] 
+*#rebˌolɡˈɑɾe# | 257 : v > b / __ ( ɾ ) [-cons]
+*#rebˌolɡˈɑɾ# | 261 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+Middle Spanish stage form : *#rebˌolɡˈɑɾ#
+*#rebolɡˈɑɾ# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#rebolɡˈɑɾ#

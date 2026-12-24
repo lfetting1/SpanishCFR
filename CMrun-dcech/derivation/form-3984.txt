@@ -1,20 +1,22 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3984:
-#supput̪ˈɑːre# >>> *#sot̪ˈɑɾ# ( GOLD : #t͡ʃɑpod̪ˈɑɾ#) :
-s u p p u t̪ ˈɑː r e 
-Late Latin stage form : *#supput̪ˈɑːre#
-*#supput̪ˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#supput̪ˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#soppot̪ˈɑːre# | 59 : [+syl,-long] > [-hi] 
-*#soppot̪ˈɑre# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#soppot̪ˈɑre#
-*#soppod̪ˈɑre# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
-*#sopod̪ˈɑre# | 153 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
-*#sopod̪ˈɑɾe# | 162 : r > ɾ 
-Old Spanish stage form : *#sopod̪ˈɑɾe#
-*#sopd̪ˈɑɾe# | 183 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
-*#sopt̪ˈɑɾe# | 210 : [-son] > [-voi] / [-voi] __
-*#sopt̪ˈɑɾ# | 261 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-*#sowt̪ˈɑɾ# | 272 : [+lab,-son] > w / __ [-son]
-*#sot̪ˈɑɾ# | 273 : w > ∅ / [+round,+syl] __
-Middle Spanish stage form : *#sot̪ˈɑɾ#
-Final form : *#sot̪ˈɑɾ#
+#pˈumikem# >>> *#pˈon̪θe# ( GOLD : #pˈomeθ#) :
+p ˈu m i k e m 
+Late Latin stage form : *#pˈumikem#
+*#pˈumike# | 34 : [+nas] > ∅ / [-stres] __ #
+*#pˈumikɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#pˈumike# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#pˈomeke# | 59 : [+syl,-long] > [-hi] 
+*#pˈomekje# | 79 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#pˈomet͡ʃje# | 81 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#pˈomet͡ʃe# | 86 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#pˈomet͡ʃe#
+*#pˈomed͡ʒe# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
+*#pˈomed͡ze# | 160 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#pˈomed͡ze#
+*#pˈomd͡ze# | 184 : [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @
+*#pˈon̪d͡ze# | 278 : m > n̪ / __ [+cor,+cons]
+*#pˈon̪z̪e# | 279 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+*#pˈon̪s̪e# | 280 : [+strid] > [-voi] 
+Middle Spanish stage form : *#pˈon̪s̪e#
+*#pˈon̪θe# | 283 : s̪ > θ 
+Final form : *#pˈon̪θe#

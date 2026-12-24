@@ -1,8 +1,21 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1967:
-... >>> *#birˈet̪e# ( GOLD : #birˈet̪e#) :
-... 
-Late Latin stage form : ...
-Proto-Ibero-Romance stage form : ...
-Old Spanish stage form : ...
-Middle Spanish stage form : *#birˈet̪e#
-Final form : *#birˈet̪e#
+#bˌisˈokulum# >>> ... ( GOLD : ...) :
+b ˌi s ˈo k u l u m 
+Late Latin stage form : *#bˌisˈokulum#
+*#bˌisˈoklum# | 27 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [-syl,-son] __ [+son,+cons,+lat] ( [-syl] )* [+syl]
+*#bˌisˈoklu# | 34 : [+nas] > ∅ / [-stres] __ #
+*#bˌisˈoxlu# | 38 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
+*#bˌisˈɔxlu# | 54 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#bˌesˈɔxlo# | 59 : [+syl,-long] > [-hi] 
+*#bˌesˈɔjlo# | 67 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+lat]
+*#bˌesˈɔjʎo# | 70 : [+lat] > ʎ / j __
+*#bˌesˈɔʎo# | 88 : [-syl,-cons,+hi,+front] > ∅ / __ [+front,+cons]
+Proto-Ibero-Romance stage form : *#bˌesˈɔʎo#
+*#bˌezˈɔʎo# | 123 : [-son,+cont] > [+voi] / [-cons] __ [+son]
+*#bˌezˈoʎo# | 137 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
+*#bˌezˈod͡ʒo# | 169 : ʎ > d͡ʒ / [+syl] __
+*#bˌezˈoʒo# | 170 : d͡ʒ > ʒ 
+Old Spanish stage form : *#bˌezˈoʒo#
+*#bˌesˈoʃo# | 280 : [+strid] > [-voi] 
+Middle Spanish stage form : *#bˌesˈoʃo#
+Final form : ...

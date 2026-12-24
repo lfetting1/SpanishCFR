@@ -1,18 +1,13 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4004:
-#prae̯kun̪kt̪ˈɑːre# >>> *#pɾeɡun̪t̪ˈɑɾ# ( GOLD : #pɾeɡun̪t̪ˈɑɾ#) :
-p r a e̯ k u n̪ k t̪ ˈɑː r e 
-*#prae̯kuːn̪kt̪ˈɑːre# | 3 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [-son] [-son]
-*#prae̯kuːn̪t̪ˈɑːre# | 8 : [+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi]
-Late Latin stage form : *#prae̯kuːn̪t̪ˈɑːre#
-*#prɛe̯kuːn̪t̪ˈɑːre# | 19 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
-*#prɛːkuːn̪t̪ˈɑːre# | 20 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
-*#prɛːkuːn̪t̪ˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#preːkuːn̪t̪ˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#prekun̪t̪ˈɑre# | 60 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#prekun̪t̪ˈɑre#
-*#preɡun̪t̪ˈɑre# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
-*#pɾeɡun̪t̪ˈɑɾe# | 162 : r > ɾ 
-Old Spanish stage form : *#pɾeɡun̪t̪ˈɑɾe#
-*#pɾeɡun̪t̪ˈɑɾ# | 261 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#pɾeɡun̪t̪ˈɑɾ#
-Final form : *#pɾeɡun̪t̪ˈɑɾ#
+#pˈiɡn̪us# >>> ... ( GOLD : ...) :
+p ˈi ɡ n̪ u s 
+Late Latin stage form : *#pˈiɡn̪us#
+*#pˈiɣn̪us# | 38 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
+*#pˈeɣn̪os# | 59 : [+syl,-long] > [-hi] 
+*#pˈejn̪os# | 66 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+nas]
+*#pˈejɲos# | 68 : [+nas,+cor] > ɲ / j __
+*#pˈeɲos# | 88 : [-syl,-cons,+hi,+front] > ∅ / __ [+front,+cons]
+Proto-Ibero-Romance stage form : *#pˈeɲos#
+Old Spanish stage form : *#pˈeɲos#
+Middle Spanish stage form : *#pˈeɲos#
+Final form : ...

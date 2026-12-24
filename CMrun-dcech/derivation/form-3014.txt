@@ -1,13 +1,25 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3014:
-#kˈumbɑm# >>> *#kˈomɑ# ( GOLD : #kˈombɑ#) :
-k ˈu m b ɑ m 
-*#kˈun̪bɑm# | 13 : [+nas] > n̪ / __ [+cons]
-*#kˈumbɑm# | 14 : n̪ > m / __ [+lab,-round]
-Late Latin stage form : *#kˈumbɑm#
-*#kˈumbɑ# | 34 : [+nas] > ∅ / [-stres] __ #
-*#kˈombɑ# | 59 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#kˈombɑ#
-*#kˈomɑ# | 122 : [-son,+voi,+lab] > ∅ / m __ [+back,+syl,-stres]
-Old Spanish stage form : *#kˈomɑ#
-Middle Spanish stage form : *#kˈomɑ#
-Final form : *#kˈomɑ#
+#kˌomˌin̪it̪iˈɑːre# >>> *#komen̪θˈɑɾ# ( GOLD : #komen̪θˈɑɾ#) :
+k ˌo m ˌi n̪ i t̪ i ˈɑː r e 
+Late Latin stage form : *#kˌomˌin̪it̪iˈɑːre#
+*#kˌomˌin̪it̪jˈɑːre# | 45 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#kˌomˌin̪it̪jˈɑːrɛ# | 53 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#kˌɔmˌin̪it̪jˈɑːrɛ# | 55 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
+*#kˌomˌin̪it̪jˈɑːre# | 57 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#kˌomˌen̪et̪jˈɑːre# | 59 : [+syl,-long] > [-hi] 
+*#kˌomˌen̪et̪jˈɑre# | 60 : [+syl] > [-long,-splng] 
+*#kˌomˌen̪et͡ʃjˈɑre# | 81 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#kˌomˌen̪et͡ʃˈɑre# | 86 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#kˌomˌen̪et͡ʃˈɑre#
+*#kˌomˌen̪ed͡ʒˈɑre# | 124 : [-cont] > [+voi] / [+syl] __ [+son]
+*#kˌomˌen̪ed͡zˈɑre# | 160 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+*#kˌomˌen̪ed͡zˈɑɾe# | 162 : r > ɾ 
+Old Spanish stage form : *#kˌomˌen̪ed͡zˈɑɾe#
+*#kˌomˌen̪d͡zˈɑɾe# | 183 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+*#kˌomˌen̪d͡zˈɑɾ# | 261 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+*#kˌomˌen̪z̪ˈɑɾ# | 279 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+*#kˌomˌen̪s̪ˈɑɾ# | 280 : [+strid] > [-voi] 
+Middle Spanish stage form : *#kˌomˌen̪s̪ˈɑɾ#
+*#kˌomˌen̪θˈɑɾ# | 283 : s̪ > θ 
+*#komen̪θˈɑɾ# | 288 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#komen̪θˈɑɾ#
