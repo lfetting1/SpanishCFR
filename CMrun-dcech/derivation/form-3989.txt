@@ -1,16 +1,22 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3989:
-#pˈolypum# >>> *#pwˈelbo# ( GOLD : #pˈulpo#) :
-p ˈo l y p u m 
-*#pˈolipum# | 4 : [+front] > [-round,-lab] 
-Late Latin stage form : *#pˈolipum#
-*#pˈolipu# | 35 : [+nas] > ∅ / [-stres] __ #
-*#pˈɔlipu# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
-*#pˈɔlepo# | 60 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#pˈɔlepo#
-*#pˈɔlebo# | 125 : [-cont] > [+voi] / [+syl] __ [+son]
-*#pˈɔelebo# | 141 : ∅ > e / [-tense,+prim] __
-*#pwˈelebo# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-Old Spanish stage form : *#pwˈelebo#
-*#pwˈelbo# | 186 : [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @
-Middle Spanish stage form : *#pwˈelbo#
-Final form : *#pwˈelbo#
+#pˌun̪kt̪iˈoːn̪em# >>> *#pun̪θˈon̪# ( GOLD : #pun̪θˈon̪#) :
+p ˌu n̪ k t̪ i ˈoː n̪ e m 
+*#pˌuːn̪kt̪iˈoːn̪em# | 3 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [-son] [-son]
+*#pˌuːn̪t̪iˈoːn̪em# | 8 : [+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi]
+Late Latin stage form : *#pˌuːn̪t̪iˈoːn̪em#
+*#pˌuːn̪t̪iˈoːn̪e# | 35 : [+nas] > ∅ / [-stres] __ #
+*#pˌuːn̪t̪jˈoːn̪e# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#pˌuːn̪t̪jˈoːn̪ɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#pˌuːn̪t̪jˈoːn̪e# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#pˌun̪t̪jˈon̪e# | 61 : [+syl] > [-long,-splng] 
+*#pˌun̪t͡ʃjˈon̪e# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#pˌun̪t͡ʃˈon̪e# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#pˌun̪t͡ʃˈon̪e#
+*#pˌun̪t͡sˈon̪e# | 161 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#pˌun̪t͡sˈon̪e#
+*#pˌun̪t͡sˈon̪# | 265 : e > ∅ / [+syl] [+nas,+cor,+ant] __ #
+*#pˌun̪s̪ˈon̪# | 279 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#pˌun̪s̪ˈon̪#
+*#pˌun̪θˈon̪# | 286 : s̪ > θ 
+*#pun̪θˈon̪# | 291 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#pun̪θˈon̪#

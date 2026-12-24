@@ -1,15 +1,21 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 2711:
-#kˈowɑm# >>> *#kwˈebɑ# ( GOLD : #kwˈebɑ#) :
-k ˈo w ɑ m 
-Late Latin stage form : *#kˈowɑm#
-*#kˈoɣʷɑm# | 17 : w > ɣʷ / __ [+syl]
-*#kˈoɣʷɑ# | 35 : [+nas] > ∅ / [-stres] __ #
-*#kˈɔɣʷɑ# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
-*#kˈɔvɑ# | 91 : ɣʷ > v 
-Proto-Ibero-Romance stage form : *#kˈɔvɑ#
-*#kˈɔevɑ# | 141 : ∅ > e / [-tense,+prim] __
-*#kwˈevɑ# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-Old Spanish stage form : *#kwˈevɑ#
-*#kwˈebɑ# | 258 : v > b / __ ( ɾ ) [-cons]
-Middle Spanish stage form : *#kwˈebɑ#
-Final form : *#kwˈebɑ#
+#kˈokkeum# >>> *#kwˈeθo# ( GOLD : #kwˈeθo#) :
+k ˈo k k e u m 
+Late Latin stage form : *#kˈokkeum#
+*#kˈokkeu# | 35 : [+nas] > ∅ / [-stres] __ #
+*#kˈokkju# | 53 : [+syl,-prim,-lo,-back] > [-syl,-long,+hi,0stres,0prim,-splng] / __ [+syl,+back]
+*#kˈɔkkju# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#kˈɔkkjo# | 60 : [+syl,-long] > [-hi] 
+*#kˈɔkt͡ʃjo# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#kˈɔkt͡ʃo# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#kˈɔkt͡ʃo#
+*#kˈɔt͡ʃt͡ʃo# | 130 : [-cont,-son] > [αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround] / __ [-son,+cons,αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,Bstrid,Cvoi,Dround]
+*#kˈɔet͡ʃt͡ʃo# | 141 : ∅ > e / [-tense,+prim] __
+*#kwˈet͡ʃt͡ʃo# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#kwˈet͡ʃo# | 154 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
+*#kwˈet͡so# | 161 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#kwˈet͡so#
+*#kwˈes̪o# | 279 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#kwˈes̪o#
+*#kwˈeθo# | 286 : s̪ > θ 
+Final form : *#kwˈeθo#

@@ -1,21 +1,16 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3013:
-#ˌekst̪ˌorkulˈɑːre# >>> *#est̪oɾt͡ʃˈɑɾ# ( GOLD : #est̪ɾuxˈɑɾ#) :
-ˌe k s t̪ ˌo r k u l ˈɑː r e 
-Late Latin stage form : *#ˌekst̪ˌorkulˈɑːre#
-*#ˌeks̪t̪ˌorkulˈɑːre# | 19 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#ˌeks̪t̪ˌorklˈɑːre# | 25 : [+syl,-prim,-lo,-long] > ∅ / [-cons] ( [-syl] )* [-syl,-lab] __ [+son,+cons,+lat] [+prim]
-*#ˌes̪t̪ˌorklˈɑːre# | 38 : [+cons] > ∅ / __ [+strid,+cor] [+cons]
-*#ˌɛs̪t̪ˌorklˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ˌɛs̪t̪ˌɔrklˈɑːrɛ# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
-*#ˌes̪t̪ˌorklˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ˌes̪t̪ˌorklˈɑre# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#ˌes̪t̪ˌorklˈɑre#
-*#ˌes̪t̪ˌorkʎˈɑre# | 151 : [+lat] > ʎ / [-son] __ [-round]
-*#ˌes̪t̪ˌoɾkʎˈɑɾe# | 163 : r > ɾ 
-Old Spanish stage form : *#ˌes̪t̪ˌoɾkʎˈɑɾe#
-*#ˌes̪t̪ˌoɾt͡ʃˈɑɾe# | 183 : [-voi,+cons] [+lat] > t͡ʃ/ @ __
-*#ˌes̪t̪ˌoɾt͡ʃˈɑɾ# | 262 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-*#ˌest̪ˌoɾt͡ʃˈɑɾ# | 281 : s̪ > s / __ [-son]
-Middle Spanish stage form : *#ˌest̪ˌoɾt͡ʃˈɑɾ#
-*#est̪oɾt͡ʃˈɑɾ# | 291 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#est̪oɾt͡ʃˈɑɾ#
+#t̪ˈorkulɑr# >>> *#t̪wˈeɾt͡ʃɑl# ( GOLD : #t̪ɾuxˈɑl#) :
+t̪ ˈo r k u l ɑ r 
+Late Latin stage form : *#t̪ˈorkulɑr#
+*#t̪ˈorklɑr# | 28 : [+syl,-prim,-long] > ∅ / [+prim] ( [-syl] )* [-syl,-son] __ [+son,+cons,+lat] ( [-syl] )* [+syl]
+*#t̪ˈɔrklɑr# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+Proto-Ibero-Romance stage form : *#t̪ˈɔrklɑr#
+*#t̪ˈɔerklɑr# | 141 : ∅ > e / [-tense,+prim] __
+*#t̪wˈerklɑr# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#t̪wˈerkʎɑr# | 151 : [+lat] > ʎ / [-son] __ [-round]
+*#t̪wˈeɾkʎɑɾ# | 163 : r > ɾ 
+Old Spanish stage form : *#t̪wˈeɾkʎɑɾ#
+*#t̪wˈeɾt͡ʃɑɾ# | 183 : [-voi,+cons] [+lat] > t͡ʃ/ @ __
+Middle Spanish stage form : *#t̪wˈeɾt͡ʃɑɾ#
+*#t̪wˈeɾt͡ʃɑl# | 289 : ɾ > l / [+prim] ( [-syl] ) ɾ ( [-syl] )* [+syl,-stres] __ #
+Final form : *#t̪wˈeɾt͡ʃɑl#
