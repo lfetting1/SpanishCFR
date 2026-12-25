@@ -10,21 +10,21 @@ $[+lat,+front,+hi] > [+lat,-front,-hi] / __ [-cor] $ recurrent rule,lateral depa
 
 [+front] > [-round,-lab] $Unrounding long vowels. DiaCLESP rule A.3.1.
 
-[+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+cons,-son] $implosion
+$ Redundant rule removed (DiaCLESp Claude fix 20, Dec 25 2026): [+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+cons,-son] $implosion
 
 [+cons,-strid,αvoi] > ∅ / [+cons,-nas] __ [+cons,-son,αvoi] $implosion 
 
-[+cons,-strid,αvoi] > ∅ / [+cons,αvoi] __ [+cons,-son,-strid] $ implosion
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [+cons,-strid,αvoi] > ∅ / [+cons,αvoi] __ [+cons,-son,-strid] $ implosion
 
 [+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi] $ implosion 
 
 [+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+nas] $implosion
 
-[+cons,-strid,αvoi] > ∅ / [+cons,-nas] __ [+nas,αvoi] $implosion
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [+cons,-strid,αvoi] > ∅ / [+cons,-nas] __ [+nas,αvoi] $implosion
 
-[+cons,-strid,+cor,αvoi] > ∅ / [-nas,+cons,αvoi] __ [+lat] $implosion
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [+cons,-strid,+cor,αvoi] > ∅ / [-nas,+cons,αvoi] __ [+lat] $implosion
 
-[+cons,-strid,+cor,αvoi] > ∅ / [-nas,+cons] __ [+lat,αvoi] $implosion
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [+cons,-strid,+cor,αvoi] > ∅ / [-nas,+cons] __ [+lat,αvoi] $implosion
 
 $[+nas] > [αcor,βant,ɣdistr,ðlab,Zfront,Hhi] / __ [+cons,αcor,βant,ɣdistr,ðlab,-back,Zfront,Hhi] @ $ nasal assimilation 10/04 moved after implosion. This matches online version of phono, but not the offline one.
 
@@ -34,7 +34,7 @@ n̪ > m / __ [+lab,-round] $ new nasal assimilation DiaCLESp change E.1. reformu
 
 $ [+lat] > [αdistr,ðant] / __ [+cor,αdistr,ðant] $ lateral assimilation 10/04 moved after implosion, which matches the online version of phono, but not the offline one. $ There's no reason to have this rule unless we add dental laterals to the output column of SpanLLex.
 
-ð > d̪ / l __ $ recurrent rule, stopping. TODO isn't this pointless here? We have no ð yet... and never will, actually? 
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): ð > d̪ / l __ $ recurrent rule, stopping. TODO isn't this pointless here? We have no ð yet... and never will, actually? 
 
 ~Late Latin
 
@@ -76,7 +76,7 @@ $[+syl,-prim] > ∅ / [+strid,+cor] __ [+cons,+cont,+son,-nas] @ $early syncope
 
 [+syl,-prim,-lo,-long] > ∅ / [+syl] ([-syl])* [+cor,+strid] __ [+cons,-back] [+prim] @ $early syncope (pretonic; sib __ nonvelar). Conditions B H J K S Q. CM fixed 11/9 
 
-[+syl,-prim,-lo,-long] > ∅ / [+syl] ([-syl])* [+cons,+son,-nas] __ [+cons,-back,+lat] [+prim] $early syncope (pretonic; liq __ nonvel). Conditions B H J K R Q. CM fixed 11/9 
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [+syl,-prim,-lo,-long] > ∅ / [+syl] ([-syl])* [+cons,+son,-nas] __ [+cons,-back,+lat] [+prim] $early syncope (pretonic; liq __ nonvel). Conditions B H J K R Q. CM fixed 11/9 
 
 [+syl,-prim,-lo,-long] > ∅ / [-cons] ([-syl])* [-syl,-lab] __ [+son,+cons,+lat] [+prim] $early syncope  (pretonic; C/J __ liq) non-labial consonant, vowel roundness doesn't matter. Conditions B H J K O . CM fixed 11/9
 
@@ -86,7 +86,7 @@ $[+syl,-prim] > ∅ / [+strid,+cor] __ [+cons,+cont,+son,-nas] @ $early syncope
 
 [+syl,-prim,-long] > ∅ / [+prim] ([-syl])* [-syl,-son] __ [+son,+cons,+lat] ([-syl])* [+syl]  $early syncope (posttonic; C/J __ liq). Conditions B L M O. CM fixed 11/9 
 
-[+syl,-prim,-long,-lo,-hi] > ∅ / [+syl] [+nas] [+cons] __ [+cons] [+syl] $ early syncope nasal clusters
+[+syl,-stres,-long,-lo,-hi] > ∅ / [+syl] [+nas] [+cons] __ [+cons] [+syl] $ early syncope nasal clusters DiaCLESp Claude fix 21 (Dec 25 2026): was -prim; countertonic vowels are now exempt (antenado, convenir, empeine).
 
 [+syl,-prim,-long,+round] > ∅ / [+syl] [+nas] [+cons] __ [+cons] [+syl] $ early syncope nasal clusters
 
@@ -146,7 +146,7 @@ $DiaCLESP fix A.3.4:  w or rather its reflex ɣʷ deleted before front vowels in
 
 [-lo,-hi,-tense,+syl,-prim] > [+tense] $atonic-epsilon, "no unstressed ɛ," Hartman's rule seems to only leave ɛ with primary stress, as his model does not have secondary stress
 
-[+back,-hi,-lo,-tense] > [+tense] / __ kʷ
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [+back,-hi,-lo,-tense] > [+tense] / __ kʷ
 
 [+syl,-long] > [-hi] $ hi lowering
 
@@ -210,6 +210,7 @@ $DiaCLESp addition A.2.1: ŋɡ > n̪n̪ between front vowels, with posterior fol
 ∅ > j / @ [+cons,-cont,+back,-voi] __ [+syl,-back] $ ongliding for cases of non initial kw i, ex. kokwere, torkwere
 
 {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j $"affrication". Combination of the two below, generously including the aspirates of t and k. $(70) Works. 
+x > k / __ t͡ʃ $ DiaCLESp Claude fix 22 (Dec 25 2026): kt + yod keeps a stop, as kk + yod does, so it does not vocalise and raise a: collazo, trazar, atarazar (vs. leche).
 
     $[-cont,+cor] > [-ant,+distr,+delrel,+hi,+strid] / __ [-cons,-syl,+hi,+front] $dental affrication
 
@@ -219,9 +220,9 @@ $DiaCLESp addition A.2.1: ŋɡ > n̪n̪ between front vowels, with posterior fol
 
 [-syl,-cons,+hi,+round] > ∅ / __ [+round,+cons] $ recurrent rule,waw absorption $(72) Fixed to specifically apply to consonants.
 
-[-syl,-cons,+hi,+round] > ∅ / [+round,+cons] __ $ recurrent rule,waw absorption $(73) Fixed. No effect (reasonable)
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [-syl,-cons,+hi,+round] > ∅ / [+round,+cons] __ $ recurrent rule,waw absorption $(73) Fixed. No effect (reasonable)
 
-[-syl,-cons,+front] > ∅ / [+hi,+front,+syl] __ $ yod absorption, testing ij > j
+$ Redundant rule removed (DiaCLESp Claude fix 20, Dec 25 2026): [-syl,-cons,+front] > ∅ / [+hi,+front,+syl] __ $ yod absorption, testing ij > j
 
 [-syl,-cons,+hi,+front] > ∅ / {[+front,+cons];[+hi,+front]} __ $ recurrent rule,yod absorption $(74) Fixed. Note that tʃ counts as hi for Hartmann but not current symbolDefs for us. 
 
@@ -250,7 +251,7 @@ $Hartmann treats [ɾ] as cont...
 ∅ > o̯ / [+syl] __ {[+ant];[-voi];[+cor,+cont];ɾ} w {[+back];[+hi]}  $ glide metathesis, beginning stage. Come back to this. Interestingly, hartman has no examples with /w/ -- just /j/.
 ∅ > e̯ / [+syl] __ {[-voi];[+cor,+cont];ɾ} j {[+back];[+hi]}
 
-∅ > e̯ / [+syl] __ {[-voi];[+cor,+cont]} j {[+back];[+hi]}
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): ∅ > e̯ / [+syl] __ {[-voi];[+cor,+cont]} j {[+back];[+hi]}
 
 [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons] ∅
 
@@ -287,6 +288,7 @@ $ CMARR DECEMBER ADDITION: bleeding voicing of t͡ʃ nad t, syncope of intertoni
 					$ unclear why cantueso does not voice. 
 	$ does not apply to k : manica > manga, dominicum > domengo etc. 
 	$ no attested cases for p or voiceless continuants, going maximally with [-voi,+ant] as context  
+[+lat] > j / [+round,+tense] __ t̪ $ DiaCLESp Claude fix 16 (Dec 25 2026): the t part of the mucho rule below, moved before syncope so that suelto, soltero do not undergo it.
 [-stres,-lo,-hi] > ∅ / [aprim,+syl,-lab] [+nas] ([-son]) __ [-voi,-back] [-astres,+syl] $ [-back] rather than [+ant], so that t͡ʃ is included (romance) and k is not. DiaCLESp Claude fix 13 (Dec 24 2026)
 
 ~Proto-Ibero-Romance
@@ -296,6 +298,11 @@ $TODO may need to be moved back further.
 $ CMARR DECEMBER ADDITION -- syncope in stop __ obstruent and fricative __ obstruent. Not shared wiht Galician it seems -- portazgo vs. portadego 
 [-stres,-lo,-hi] > ∅ / [+syl,+prim] ([+son,+cont]) [-cont,-lab,-delrel] __ [-voi] [+syl] $ perdita > pierda, sedecim > seze. After d, counterbled by the d-deletion rules just below, which would otherwise remove the d that conditions it. Only after the main stress (heredar keeps its vowel), and not after t͡ʃ (plazo, rezar). DiaCLESp Claude fix 13 (Dec 24 2026)
 [-stres,-lo,-hi] > ∅ / # ([-syl])* [+syl,aprim,-hi] [+cont,-son] __ [-voi] [+syl,!astres] # $Posterior vowel must be final. lewitum > lieudo, movita > OSp muebdo, trasica > trasca 
+e > ɑ / # [+lo] l __ [+cons,mant,mlab] [-hi,+syl] $ DiaCLESp Claude fix 16 (Dec 25 2026): early copy of the later rule, so that álabe, álamo escape the next rule.
+[-stres,-lo,-hi] > ∅ / [+syl,aprim] [+lat] ([+lat]) __ [-voi,+ant,-cont] [+syl,-astres] $ DiaCLESp Claude fix 16 (Dec 25 2026): early syncope after l: suelto, soltero.
+[-stres,-lo,-hi] > ∅ / [+syl,+round] [+cons] [+lab,+cont,+voi,-syl,-nas] __ [-voi] [+prim] $ DiaCLESp Claude fix 16 (Dec 25 2026): early syncope after a round vowel, consonant and w/v: costumbre, revolcar.
+[+lab,+cont,+voi,-syl,-nas] > ∅ / [+syl,+round] [+cons] __ [-voi] $ DiaCLESp Claude fix 16 (Dec 25 2026): then the w/v is lost: costumbre, revolcar.
+[+lab,+cont,+voi,-syl,-nas] > ∅ / [+cons] [+cons] __ [+syl] $ DiaCLESp Claude fix 16 (Dec 25 2026): w/v lost after two consonants: estero, mortaja, setenta.
 
 $ CMARR DECEMBER ADDITION -- revival of -azgo rule: portaticus > OSp portadgo > portazgo; primazgo; piezgo; yezgo. Passes to null in trigo, and l in nalga 
 [-cont,+cor] > d͡z / __ [-son,+back]
@@ -350,6 +357,9 @@ d̪ > ∅ / n̪ __ t̪ $ vendita > venta; must precede the progressive voicing b
 [+cor,-cont] > [+voi] / {m;[-son,+voi]} __ [+syl] $ progressive voicing of t, t͡ʃ after m and voiced obstruents, fed by the early syncope above (senda, linde, andar, pierda, seze). Must precede total stop assimilation below. The following vowel is required because of contar (tt < pt after m). DiaCLESp Claude fix 13 (Dec 24 2026)
 k > ɡ / [-son,+voi] __ [+syl] $ progressive voicing of k after voiced obstruents: d͡zk > d͡zɡ (portazgo, yezgo). DiaCLESp Claude fix 14 (Dec 25 2026)
 
+[-stres,-lo,-hi] > ∅ / s̪ t̪ __ [+cons,-cor] [+prim] $ pretonic syncope in st_C: masticare > mastgar, *adaestimare > aestmar. Follows the voicing of k (Corominas: mascar < mast-gar). DiaCLESp Claude fix 15 (Dec 25 2026)
+s̪ t̪ > s / __ [+cons,-cor] $ medial t lost from the cluster, s no longer dental: mastgar > masgar (later mascar), aestmar > aesmar. DiaCLESp Claude fix 15 (Dec 25 2026)
+
 
 $[+lat] > w / [+syl,+lo] __ [-cont] ɾ
 $[+lat] > w / [+syl,+lo] __ [-cont] [+syl,+front]
@@ -362,10 +372,10 @@ $[+syl,+round,+tense] > [+hi] / __ l [-son] $ metaphony in pulsare > pujar, dulk
 
 $[+lat] > w / [+lo] __ [-son] $ lateral vocalization after low vowels, e.g. talpo > tawpo. $(98) good. CM 11/9 -- fixed to align with span15.pho
 
-[+lat] > j / [+round,+tense] __ [-son,+cor,-front]$ lateral vocalization for molto > mojto type cases. KS 10/18: fixed -ll- case. CM 11/9 -- fixed to align with span15.pho
+[+lat] > j / [+round,+tense] __ [-son,+cor,-front,+cont]$ lateral vocalization for molto > mojto type cases. KS 10/18: fixed -ll- case. CM 11/9 -- fixed to align with span15.pho DiaCLESp Claude fix 16 (Dec 25 2026): +cont added; t handled earlier.
 
 
-[+front,+syl,-stres,+hi] > j / __ [+syl] $ syneresis_late $(101) !no context
+$ Redundant rule removed (DiaCLESp Claude fix 20, Dec 25 2026): [+front,+syl,-stres,+hi] > j / __ [+syl] $ syneresis_late $(101) !no context
 
 [+front,+syl,-stres] > j / __ [+syl,+back] $ syneresis_late $(102)
 
@@ -378,7 +388,7 @@ $ [-cont,-son] > [αcont,βcor,ɣant,ðdistr,ɛlab,θback,χfront,ɷhi,Adelrel,B
 [-cont,-son] > d͡ʒ / __ d͡ʒ $ as above. DiaCLESp Claude fix 14 (Dec 25 2026)
 
 [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+nas] $ velar yod late
-[+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+lat]
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+lat]
 [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
 
 ɣ > ɡ
@@ -406,13 +416,13 @@ $[-tense] ∅ > [+tense,+hi,-syl] e $!test this
 
 ʝ > ∅ / # __ [+syl,-prim,+front] $recurrent, palatal deletion $(118) all good
 
-ʝ > ∅ / [+lat] __ [+syl,+front] $recurrent, palatal deletion
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): ʝ > ∅ / [+lat] __ [+syl,+front] $recurrent, palatal deletion
 
-ʝ > ∅ / [+lat] __ [+syl,+front] $recurrent, palatal deletion
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): ʝ > ∅ / [+lat] __ [+syl,+front] $recurrent, palatal deletion
 
 $ʝ > ∅ / [+syl,-round] __ [+syl] $recurrent rule,palatal deletion
 $DiaCLESp change C.3.A 5-30 ʝ deletion (formerly blocked before round vowels) is now blocked between back vowels. 
-ʝ > ∅ / [+syl] __ [+syl,-back] 
+$ Redundant rule removed (DiaCLESp Claude fix 20, Dec 25 2026): ʝ > ∅ / [+syl] __ [+syl,-back] 
 ʝ > ∅ / [+syl,-back] __ [+syl]
 
 $DiaCLESp change C.1.C. Broadened context of modern syneresis from [-prim] to [-stres]
@@ -438,10 +448,11 @@ $part of phi rules TODO mark.
 f > ɸ / __ {[+syl];[+son,+front,-syl]}
 
 $DiaCLESp fix A.2.3: ɸ > p / m __   just before Old Spanish -- [CM]
-ɸ > p / [+nas] __
+[+nas] > ∅ / [+syl,+back] __ ɸ [+syl] $ DiaCLESp Claude fix 18 (Dec 25 2026): n lost before f after a, o: cohechar, cohita. Must follow voicing, unlike ns > s, or f would give b.
+ɸ > p / [+nas] __ [+cons]
 
 $DiaCLESp fix A.3.5: V (B) F/V/ɸ L clusters to ɸʎ (part of phi rules), except for bl (-pl- has gone to -bl) [CM]
-[+lab,-son] [+lab,-son] [+lat] > ɸ ʎ / [-cons] __ [+syl]
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [+lab,-son] [+lab,-son] [+lat] > ɸ ʎ / [-cons] __ [+syl]
 [+lab,+cont,-son] [+lat] > ɸ ʎ / [-cons] __ [+syl]
 
 $part of phi rules proposal. TODO MARK IN FIXES LOG
@@ -465,6 +476,14 @@ d͡ʒ > ʒ $j_y_merger, for dʒ
 {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl] $ was originally: [+son,+cons,αnas] [+son,+cons,αnas] > [+hi,+front,αnas] ∅ $ geminate palatal,ll > ʎ nn > ɲ . TODO check this -- was apparently bled in first runthrough. Although in comments Hartmann says it  goes before a vowel "or glide" his rules do not actually have it happen before glides -- counterbleeding evident wrt words affected in obstruent degemination. However, that's now moved earlier. Non-obstruent remainder handled below. Testing moving this to before late syncope
 {l l;n̪ n̪;m m} > {l;n̪;m} $ testing moving this sonorant degemination before late syncope.
 
+[-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ([-cons])* [+prim] @ $ syncope late, before primary stress. may be inexact. As of checking @ Aug 30 (CM) seems correct, except that Hartmann's rule has an unexpected side effect that is not mentioned in his documentation: apparent place assimilation in primary clusters (amdare > andare, βengare > βeŋgare) but not secondary ones (amedes > amdes, kwemede > kwemde). Since this is not stated it can be excluded for now (?). Perhaps reexamine (TODO). 11/01 (LF) Added @ to stop the o in laksos from being deleted. Hartman's cascade does not delete the vowel of the final syllable ever, so this is meant to capture that. (11/08 LF) separated into two rules for before and after the stress. This rule is meant to apply between consonants in the syllable immediately before the primary stress. Seems to work. DiaCLESp Claude fix 6 (Dec 23 2026): -hi added, i and u (< long i, u) do not syncopate: respirar, madurar, saludar, cocinero. DiaCLESp Claude fix 9 (Dec 23 2026): following C is -front so that ʎ, ɲ (now simplified before Old Spanish) still block it: otoñar, avellana. DiaCLESp Claude fix 17 (Dec 25 2026): moved here from after Old Spanish, where syncope is already attested; later loans escape it: alboroto, adobar.
+[-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @ $ new posttonic late syncope rule, laterals and nasals DiaCLESp Claude fix 17 (Dec 25 2026): moved here from after Old Spanish, where syncope is already attested; later loans escape it: alboroto, adobar.
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [-lo,-hi,+syl,-stres] > ∅ / [+prim] ([-cons]) {[-cont];[+nas];[+lat]} [+cons] __ r [+syl] $ DiaCLESp Claude fix 17 (Dec 25 2026): moved here from after Old Spanish, where syncope is already attested; later loans escape it: alboroto, adobar.
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+nas] __ [+nas] $ DiaCLESp Claude fix 17 (Dec 25 2026): moved here from after Old Spanish, where syncope is already attested; later loans escape it: alboroto, adobar.
+[-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] [+cons] __ n̪ e # $ DiaCLESp Claude fix 4a (Nov 30 2026): posttonic syncope in -Cine/-Cene proparoxytones after a consonant cluster (sanguinem, lendinem), which rule above misses because it allows only one consonant between stress and syncopated vowel. DiaCLESp Claude fix 17 (Dec 25 2026): moved here from after Old Spanish, where syncope is already attested; later loans escape it: alboroto, adobar.
+n̪ > ɾ / [+prim] [+cons] [-son,-cont] __ e # $ DiaCLESp Claude fix 4b (Nov 30 2026): the n newly brought into contact with a preceding stop dissimilates to ɾ (sangne > sangre, lendne > liendre), as n > ɾ after nasals/ɡ elsewhere in the cascade. DiaCLESp Claude fix 17 (Dec 25 2026): moved here from after Old Spanish, where syncope is already attested; later loans escape it: alboroto, adobar.
+{ɑ w;ˌɑ w;ˈɑ w} > {o w;ˌo w;ˈo w} $ DiaCLESp Claude fix 17 (Dec 25 2026): a-coloring moved here from after Old Spanish, so that later loans keep au: alcahuete, laurel.
+{ɑ j;ˌɑ j;ˈɑ j} > {e j;ˌe j;ˈe j} / __ [+cons] $ DiaCLESp Claude fix 17 (Dec 25 2026): same for ai, only before a consonant (not rayo, mayo): alcaide, baile.
 ~Old Spanish
 
 $[+lat] > w / [+syl,+lo] __ [-cont,+cor,-voi] {[+cons];[+syl,-lo];ˈɑ j} $lateral vocalization MOVED before Old Spanish, DiaCLESp Claude fix 8 (Dec 23 2026)
@@ -477,7 +496,8 @@ $previous version, prior to 5/30 -- [+lab,+cont,-voi] > h / __ [-cons] $ phi asp
 $  As of 5/30~31, C.3.B. phi-deletion broadened to include v too, with new unifying contexts. [CM] (5/30~31)
 ${ɸ;v} > {h;h} / __ {[+son,+cont,-round] [+syl];[+syl]}
 
-v > hʷ / [+back,+syl] __ $ abracadabra syncope rule. Maybe it will work
+$ Redundant rule removed (DiaCLESp Claude fix 20, Dec 25 2026): v > hʷ / [+back,+syl] __ $ abracadabra syncope rule. Maybe it will work
+ɸ > f / [+prim] ([+cons,+son]) __ [+syl] $ DiaCLESp Claude fix 17 (Dec 25 2026): f kept just after the stressed vowel: califa, almojarife, adelfa.
 ɸ > h / __ {[+son,+cont,-round] [+syl];[+syl]}
 
 $ɸ > f $ phi_eff DiaCLESp change B.1.C.
@@ -496,7 +516,7 @@ $[+son,+voi,-nas,-lat] > [-cont,-delrel] / [+nas] __ $recurrent rule, stopping *
 
 $d͡ʒ > ʒ $j_y_merger, for dʒ MOVED before Old Spanish, DiaCLESp Claude fix 9 (Dec 23 2026)
 
-ɟ > ʒ $ j_y merger for palatal stop. This is how Hartman has it, but it doesn't feel like the best way to do it. I believe the only Palatal stops that should exist by this point are from this persistent stopping, which hartman's system can easily accommodate but ours cannot. Could it be better to have a rule that changes ʝ into ʒ in the environments that it would become a stop (for DiaCLESP)? Come back to this.
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): ɟ > ʒ $ j_y merger for palatal stop. This is how Hartman has it, but it doesn't feel like the best way to do it. I believe the only Palatal stops that should exist by this point are from this persistent stopping, which hartman's system can easily accommodate but ours cannot. Could it be better to have a rule that changes ʝ into ʒ in the environments that it would become a stop (for DiaCLESP)? Come back to this.
 
 ʝ > ʒ / {#;[-syl]} __ [+round] $ j_y_merger, for ʝ
 
@@ -523,7 +543,7 @@ $ CMARR December 2026 minor rule -- #ale > #ala before loss of relevant vowels: 
 e > ɑ / # [+lo] l __ [+cons,mant,mlab] [-hi,+syl]
 
 
-[-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ([-cons])* [+prim] @ $ syncope late, before primary stress. may be inexact. As of checking @ Aug 30 (CM) seems correct, except that Hartmann's rule has an unexpected side effect that is not mentioned in his documentation: apparent place assimilation in primary clusters (amdare > andare, βengare > βeŋgare) but not secondary ones (amedes > amdes, kwemede > kwemde). Since this is not stated it can be excluded for now (?). Perhaps reexamine (TODO). 11/01 (LF) Added @ to stop the o in laksos from being deleted. Hartman's cascade does not delete the vowel of the final syllable ever, so this is meant to capture that. (11/08 LF) separated into two rules for before and after the stress. This rule is meant to apply between consonants in the syllable immediately before the primary stress. Seems to work. DiaCLESp Claude fix 6 (Dec 23 2026): -hi added, i and u (< long i, u) do not syncopate: respirar, madurar, saludar, cocinero. DiaCLESp Claude fix 9 (Dec 23 2026): following C is -front so that ʎ, ɲ (now simplified before Old Spanish) still block it: otoñar, avellana.
+$ OFF, DiaCLESp Claude fix 17 (Dec 25 2026): [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ([-cons])* [+prim] @ $ syncope late, before primary stress. may be inexact. As of checking @ Aug 30 (CM) seems correct, except that Hartmann's rule has an unexpected side effect that is not mentioned in his documentation: apparent place assimilation in primary clusters (amdare > andare, βengare > βeŋgare) but not secondary ones (amedes > amdes, kwemede > kwemde). Since this is not stated it can be excluded for now (?). Perhaps reexamine (TODO). 11/01 (LF) Added @ to stop the o in laksos from being deleted. Hartman's cascade does not delete the vowel of the final syllable ever, so this is meant to capture that. (11/08 LF) separated into two rules for before and after the stress. This rule is meant to apply between consonants in the syllable immediately before the primary stress. Seems to work. DiaCLESp Claude fix 6 (Dec 23 2026): -hi added, i and u (< long i, u) do not syncopate: respirar, madurar, saludar, cocinero. DiaCLESp Claude fix 9 (Dec 23 2026): following C is -front so that ʎ, ɲ (now simplified before Old Spanish) still block it: otoñar, avellana.
 
 
 ${l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl] $ was originally: [+son,+cons,αnas] [+son,+cons,αnas] > [+hi,+front,αnas] ∅ $ geminate palatal,ll > ʎ nn > ɲ . TODO check this -- was apparently bled in first runthrough. Although in comments Hartmann says it  goes before a vowel "or glide" his rules do not actually have it happen before glides -- counterbleeding evident wrt words affected in obstruent degemination. However, that's now moved earlier. Non-obstruent remainder handled below. Testing moving this to before late syncope MOVED before Old Spanish, DiaCLESp Claude fix 9 (Dec 23 2026)
@@ -532,13 +552,13 @@ ${l l;n̪ n̪;m m} > {l;n̪;m} $ testing moving this sonorant degemination befor
 
 
 
-[-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @ $ new posttonic late syncope rule, laterals and nasals
+$ OFF, DiaCLESp Claude fix 17 (Dec 25 2026): [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @ $ new posttonic late syncope rule, laterals and nasals
 
-[-lo,-hi,+syl,-stres] > ∅ / [+prim] ([-cons]) {[-cont];[+nas];[+lat]} [+cons] __ r [+syl]
+$ OFF, DiaCLESp Claude fix 17 (Dec 25 2026): [-lo,-hi,+syl,-stres] > ∅ / [+prim] ([-cons]) {[-cont];[+nas];[+lat]} [+cons] __ r [+syl]
 
-[-lo,-hi,+syl,-stres] > ∅ / [+prim] [+nas] __ [+nas]
-[-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] [+cons] __ n̪ e # $ DiaCLESp Claude fix 4a (Nov 30 2026): posttonic syncope in -Cine/-Cene proparoxytones after a consonant cluster (sanguinem, lendinem), which rule above misses because it allows only one consonant between stress and syncopated vowel.
-n̪ > ɾ / [+prim] [+cons] [-son,-cont] __ e # $ DiaCLESp Claude fix 4b (Nov 30 2026): the n newly brought into contact with a preceding stop dissimilates to ɾ (sangne > sangre, lendne > liendre), as n > ɾ after nasals/ɡ elsewhere in the cascade.
+$ OFF, DiaCLESp Claude fix 17 (Dec 25 2026): [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+nas] __ [+nas]
+$ OFF, DiaCLESp Claude fix 17 (Dec 25 2026): [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] [+cons] __ n̪ e # $ DiaCLESp Claude fix 4a (Nov 30 2026): posttonic syncope in -Cine/-Cene proparoxytones after a consonant cluster (sanguinem, lendinem), which rule above misses because it allows only one consonant between stress and syncopated vowel.
+$ OFF, DiaCLESp Claude fix 17 (Dec 25 2026): n̪ > ɾ / [+prim] [+cons] [-son,-cont] __ e # $ DiaCLESp Claude fix 4b (Nov 30 2026): the n newly brought into contact with a preceding stop dissimilates to ɾ (sangne > sangre, lendne > liendre), as n > ɾ after nasals/ɡ elsewhere in the cascade.
 $[-lo,-hi,+syl,-stres] > ∅ / [+prim] ([-cons])* [+son] [+cons,+voi] __ [+son] @ $ new posttonic late syncope rule. simplified (voiced cons, sonorant)
 
 $[-lo,-hi,+syl,-stres] > ∅ / [+prim] ([-cons])* [+son] [+cons] __ {[-son];[+nas]} @ $ new posttonic late syncope rule. simplified (voiced cons, sonorant)
@@ -562,7 +582,7 @@ ${l l;n̪ n̪;m m} > {l;n̪;m} $ testing moving this sonorant degemination befor
 $ʎ > l / __ [-cor,+cons] $ lateral depalatalization, testing inserting this lateral depalatalization rule at all.
 
 
-hʷ > v
+$ Redundant rule removed (DiaCLESp Claude fix 20, Dec 25 2026): hʷ > v
 ɲ > n̪ / __ [+cons] $ DiaCLESp Claude fix 9 (Dec 23 2026): depalatalization in coda after syncope: doncella.
 
 ${l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl] $ was originally: [+son,+cons,αnas] [+son,+cons,αnas] > [+hi,+front,αnas] ∅ $ geminate palatal,ll > ʎ nn > ɲ . TODO check this -- was apparently bled in first runthrough. Although in comments Hartmann says it  goes before a vowel "or glide" his rules do not actually have it happen before glides -- counterbleeding evident wrt words affected in obstruent degemination. However, that's now moved earlier. Non-obstruent remainder handled below.
@@ -572,7 +592,7 @@ ${l l;n̪ n̪;m m} > {l;n̪;m}
 ʎ > l / [+cons,+voi] __ $ lambda_ell. TODO may need further investigation -- is this supposed to work after m? 
 
 $part of phi rules proposal. TODO MARK IN FIXES LOG. TODO PHI REEXAMINE.
-[-voi,-strid,+lab] > k / __ ʎ
+$ Redundant rule removed (DiaCLESp Claude fix 20, Dec 25 2026): [-voi,-strid,+lab] > k / __ ʎ
 
 [-cont,-voi] > ∅ / # __ ʎ $pl_ll_late. DiaCLESp change C.2.C. TODO PHI REEXAMINE.
 
@@ -583,8 +603,8 @@ $[+lab,+cont,-voi] > h / __ [-cons] $ phi aspiration DiaCLESp change B.1.C., C.1
 $h > ∅ $ h_deletion DiaCLESp change B.1.C. MOVED to just after Middle Spanish, DiaCLESp Claude fix 11 (Dec 24 2026)
 
 $[-cons,-syl,+front] > [+cons,-son] / {[+syl]; #} __ [-cons] $recurrent,modern glide fortition  SPLIT, DiaCLESp Claude fix 12 (Dec 24 2026): early only between vowels and initially before round vowels; elsewhere after h-loss in Middle Spanish.
-[-cons,-syl,+front] > [+cons,-son] / [+syl] __ [-cons] $ glide fortition between vowels (playa, mayo). DiaCLESp Claude fix 12 (Dec 24 2026)
-[-cons,-syl,+front] > [+cons,-son] / # __ [+round] $ glide fortition, initial before o/u, feeding ʝ > ʒ (juego, justo). DiaCLESp Claude fix 12 (Dec 24 2026)
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [-cons,-syl,+front] > [+cons,-son] / [+syl] __ [-cons] $ glide fortition between vowels (playa, mayo). DiaCLESp Claude fix 12 (Dec 24 2026)
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [-cons,-syl,+front] > [+cons,-son] / # __ [+round] $ glide fortition, initial before o/u, feeding ʝ > ʒ (juego, justo). DiaCLESp Claude fix 12 (Dec 24 2026)
 
 $[-lo,+syl,-stres] > ∅ / @ [+cons] __ [+cons] (-syl)* [+prim] @ $ syncope late, before primary stress. may be inexact. As of checking @ Aug 30 (CM) seems correct, except that Hartmann's rule has an unexpected side effect that is not mentioned in his documentation: apparent place assimilation in primary clusters (amdare > andare, βengare > βeŋgare) but not secondary ones (amedes > amdes, kwemede > kwemde). Since this is not stated it can be excluded for now (?). Perhaps reexamine (TODO). 11/01 (LF) Added @ to stop the o in laksos from being deleted. Hartman's cascade does not delete the vowel of the final syllable ever, so this is meant to capture that. (11/08 LF) separated into two rules for before and after the stress. This rule is meant to apply between consonants in the syllable immediately before the primary stress. Seems to work.
 
@@ -593,7 +613,7 @@ $[-lo, +syl, -stres] > ∅ / [+prim] (-prim)* (@) [+cons] __ [+cons] @ $syncope 
 $Syncope late feeds hartman's persistent implosion rule, The earlier version of implosion is reinserted below. TODO - check if we need all of these implosion rules
 [+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+cons,-son] $implosion
 
-[+cons,-strid,αvoi] > ∅ / [+cons,-nas] __ [+cons,-son,αvoi] $implosion 
+$ Redundant rule removed (DiaCLESp Claude fix 20, Dec 25 2026): [+cons,-strid,αvoi] > ∅ / [+cons,-nas] __ [+cons,-son,αvoi] $implosion 
 
 [+cons,-strid,αvoi] > ∅ / [+cons,αvoi] __ [+cons,-son,-strid] $ implosion
 
@@ -601,25 +621,25 @@ $Syncope late feeds hartman's persistent implosion rule, The earlier version of 
 
 [+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+nas] $implosion
 
-[+cons,-strid,αvoi] > ∅ / [+cons,-nas] __ [+nas,αvoi] $implosion
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [+cons,-strid,αvoi] > ∅ / [+cons,-nas] __ [+nas,αvoi] $implosion
 
 [+cons,-strid,+cor,αvoi] > ∅ / [-nas,+cons,αvoi] __ [+lat] $implosion
 
-[+cons,-strid,+cor,αvoi] > ∅ / [-nas,+cons] __ [+lat,αvoi] $implosion
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [+cons,-strid,+cor,αvoi] > ∅ / [-nas,+cons] __ [+lat,αvoi] $implosion
 
 [-son] > [-voi] / [-voi] __ $ progressive_voicing
 
-m > n̪ / __ d̪ $nasal assimilation
+$ Redundant rule removed (DiaCLESp Claude fix 20, Dec 25 2026): m > n̪ / __ d̪ $nasal assimilation
 
-{ɑ w;ɑ j;ˌɑ w; ˌɑ j; ˈɑ w; ˈɑ j} > {o w; e j; ˌo w; ˌe j; ˈo w; ˈe j} $ a coloring, rewritten with phones, was [+syl,+lo] > [-lo,αback] / __ [-cons,-syl,αback]
+$ OFF, DiaCLESp Claude fix 17 (Dec 25 2026): {ɑ w;ɑ j;ˌɑ w; ˌɑ j; ˈɑ w; ˈɑ j} > {o w; e j; ˌo w; ˌe j; ˈo w; ˈe j} $ a coloring, rewritten with phones, was [+syl,+lo] > [-lo,αback] / __ [-cons,-syl,αback]
 
 [+cons,+lab] > w / __ [+back,+cons] $wawism_early. vocalization of syllable-final labial
 $metaphony_late. [+cons,-voi] > j . Seems vacuous. 
 
 $second occurrence of "glide metathesis" -- after wawisim early and before progressive hushing
 $new glide metathesis rules follow (CM 10/13). Still curious that Hartmann has no examples with w yet clearly implied it should effect w with his "G:  ant (*) = back (*+1) «...»". 
-∅ > o̯ / [+syl] __ {[+ant];[-voi];[+cor,+cont]} w {[+back];[+hi]}  $ glide metathesis, beginning stage. Come back to this. Interestingly, hartman has no examples with /w/ -- just /j/.
-∅ > e̯ / [+syl] __ {[-voi,-delrel];[+cor,+cont]} j {[+back];[+hi]}
+$ OFF, DiaCLESp Claude fix 17 (Dec 25 2026): ∅ > o̯ / [+syl] __ {[+ant];[-voi];[+cor,+cont]} w {[+back];[+hi]}  $ glide metathesis, beginning stage. Come back to this. Interestingly, hartman has no examples with /w/ -- just /j/.
+∅ > e̯ / [+syl] __ s j {[+back];[+hi]} $ DiaCLESp Claude fix 17 (Dec 25 2026): limited to s, so that loans keep their glide: acequia, arriate, aliar.
 [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons] ∅
  
 [-hi,-lo,+syl,+front] > [+hi] / j __ ʎ $ metaphony raise e between palatals, relocdated earlier
@@ -641,16 +661,16 @@ $CM 10/13: assert persistent rule -- unlong
 ${s;t̪} > {ʃ;t͡ʃ} / j __ $ progressive hushing / palatalization. Formerly: [-voi,+cor] > [+hi,-ant,+strid,+delrel,+distr] / [+hi,+front,-syl,-cons] __ [-syl,-cons,+hi,+round] > ∅ / __ [+round]
 
 $CM 10/13: apparently the second recurrence of progressive rounding was missed -- unless this reflects the web version?
-{ɡ; ɣ} > {ɡʷ; ɣʷ} / w __ $progressive_rounding $(71) Works. Could remove the gamma portions.
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): {ɡ; ɣ} > {ɡʷ; ɣʷ} / w __ $progressive_rounding $(71) Works. Could remove the gamma portions.
 
 $CM 10/13: apparently the second recurrence of "monophthong" was missed -- unless this reflects the web version? 
-[+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅ / __ (@) [+syl] $ monophthongization of homorganic glides and vowels. (CM fixed 10/13)
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅ / __ (@) [+syl] $ monophthongization of homorganic glides and vowels. (CM fixed 10/13)
 
 $CM 10/13: assert persistent rule -- unlong
-[+syl] > [-long] 
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [+syl] > [-long] 
 
-[-syl,-cons,+hi,+round] > ∅ / __ [+round] $ recurrent rule,waw absorption. TODO check later in second runthrough -- currently bled.
-[-syl,-cons,+hi,+round] > ∅ / __ [+round] $ recurrent rule,waw absorption. TODO check later in second runthrough -- currently bled. 
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [-syl,-cons,+hi,+round] > ∅ / __ [+round] $ recurrent rule,waw absorption. TODO check later in second runthrough -- currently bled.
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [-syl,-cons,+hi,+round] > ∅ / __ [+round] $ recurrent rule,waw absorption. TODO check later in second runthrough -- currently bled. 
 
 [-syl,-cons,+hi,+round] > ∅ / [+round] __ $ recurrent rule,waw absorption. TODO check later in second runthrough -- currently bled. 
 
@@ -670,11 +690,11 @@ d̪ l > l d̪ $sonorant metathesis. This one may be vacuous (was for Hartmann's 
 
 t̪ n̪ > n̪ t̪ $sonorant metathesis. This one may be vacuous (was for Hartmann's OG set.) 
 
-t̪ l > l t̪ $sonorant metathesis. This one may be vacuous (was for Hartmann's OG set.) 
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): t̪ l > l t̪ $sonorant metathesis. This one may be vacuous (was for Hartmann's OG set.) 
 
-ð l > l ð $sonorant metathesis. This one may be vacuous (was for Hartmann's OG set.) 
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): ð l > l ð $sonorant metathesis. This one may be vacuous (was for Hartmann's OG set.) 
 
-ð n̪ > n̪ ð $sonorant metathesis. This one may be vacuous (was for Hartmann's OG set.) 
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): ð n̪ > n̪ ð $sonorant metathesis. This one may be vacuous (was for Hartmann's OG set.) 
 
 [+syl,-lo,αstres,βprim,ɣhi,+back] [-cons,-syl,+hi] > [-syl,+hi] [+syl,αstres,βprim,ɣhi] / __ @ $[-cons,-syl] > [+syl,αhi,βstres] / [+syl,-lo,αhi,βstres] __ $ renucleation, oj, iw, uj > we, ju, wi. May need to prevent it from happening to /ej/ and /ow/? DiaCLESp change C.2.B. -- changed to exclude word final cases
 
@@ -684,12 +704,13 @@ $[+syl] > [-syl] / __ [+syl,-cons] $renucleation,meant to be one rule that happe
  
 $[+cons,-cont,+voi] > [+cont] $spirantization. TODO check later in second runthrough -- currently bled. 
 
-[+hi,-back,+delrel] > [-strid,-delrel] $spirantization. TODO check later in second runthrough -- currently bled. 
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [+hi,-back,+delrel] > [-strid,-delrel] $spirantization. TODO check later in second runthrough -- currently bled. 
 
-[-hi,-stres] [+hi,+stres,αprim] > [+stres,αprim] [-stres] $ restress
+$ OFF, DiaCLESp Claude fix 17 (Dec 25 2026): [-hi,-stres] [+hi,+stres,αprim] > [+stres,αprim] [-stres] $ restress
  
 [+syl,-lo,-hi] > [+hi] / __ {[-syl,+son];[-syl,+voi,-cont]} [-cons,-syl] $raising by diphthong (metaphony)
 
+j > ∅ / __ w $ DiaCLESp Claude fix 17 (Dec 25 2026): abuelo, abuela, frisuelo.
 {kʷ;ɡʷ} > {k w; ɡ w}
 
 v > b / __ (ɾ) [-cons] $ "betacism. DiaCLESp change C.2.E : betacism now only prevocoid (or -rV). Previously context free, but that counterbleeds unification of vl phenomena with phi aspiration. [CM]. Testing betacism later to see if it helps metaphony. 
@@ -720,9 +741,9 @@ $[+syl,+front,-lo] > [+hi] / [-syl,+front,-lo] __ [+hi,+front] $bilateral raisin
 
 $[+syl,+front,-lo] > [+hi] / [-cons,-syl,+front,-lo] __ [-ant] [+cons] $bilateral raising. CM note @Aug31: this is not supposed to target /a/ because apparently Hartmann is treating it as +back. Fixed to dodge lo as this was causing an error not in Hartmann. TODO largely bled in first runthrough -- check again in second.
 
-[-syl,-cons,+hi,+front] > ∅ / {[+front,+cons];[+hi,+front]} __ $ recurrent rule,yod absorption $(74) Fixed. Note that tʃ counts as hi for Hartmann but not current symbolDefs for us. 
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [-syl,-cons,+hi,+front] > ∅ / {[+front,+cons];[+hi,+front]} __ $ recurrent rule,yod absorption $(74) Fixed. Note that tʃ counts as hi for Hartmann but not current symbolDefs for us. 
 
-[-syl,-cons,+hi,+front] > ∅ / __ {[+front,+cons];[+hi,+front]} $ recurrent rule,yod absorption $(75) Fixed. Note that tʃ counts as hi for Hartmann but not current symbolDefs. 
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): [-syl,-cons,+hi,+front] > ∅ / __ {[+front,+cons];[+hi,+front]} $ recurrent rule,yod absorption $(75) Fixed. Note that tʃ counts as hi for Hartmann but not current symbolDefs. 
 
 
 [+lab,-son] > w / __ [-son] $wawism_late
@@ -750,6 +771,8 @@ s̪ > s / __ [-son,-back] $ [-back] added so that s̪ can become θ before k, ɡ
 
 ~Middle Spanish
 
+[+strid] > [-voi] $ DiaCLESp Claude fix 17 (Dec 25 2026): devoicing repeated for loans entering in Middle Spanish: forjar, paje, borraja.
+[+strid,+ant,+delrel] > [+cont,+distr] $ DiaCLESp Claude fix 17 (Dec 25 2026): deaffrication repeated for the same loans: liza, escaramuzar.
 h > ∅ $ h_deletion. Was in Old Spanish (rule 199), moved here so that h < f lasts into Middle Spanish. DiaCLESp Claude fix 11 (Dec 24 2026)
 [-cons,-syl,+front] > [+cons,-son] / {[+syl]; #} __ [-cons] $ glide fortition, general. DiaCLESp Claude fix 12 (Dec 24 2026): follows h-loss, so that initial je- hardens alike in yegua and hierro (hierro = yerro).
 
@@ -771,7 +794,7 @@ $[+front,-hi,-lo] > [+hi] / __ [+cons,+front] @ $ e>i before palatals and postal
 
 $kʷ > k w $ "q bisegmental",comment in span15.pho asking "why?"; original format: [+cons,+round,-voi,-cont] > [-round] w . CM @Aug31 - suppressed. No reason for this.
 
-ɾ > r / # __ $ initial trill. CM @Aug31 -- weirdly this semes to by accident effect #fr initials in Hartmann's Phono output but I don't think this is intended, nor desired, so let's not put it in. As of present this appears to bled -- reexamine.
+$ Redundant rule removed (DiaCLESp Claude fix 19, Dec 25 2026): ɾ > r / # __ $ initial trill. CM @Aug31 -- weirdly this semes to by accident effect #fr initials in Hartmann's Phono output but I don't think this is intended, nor desired, so let's not put it in. As of present this appears to bled -- reexamine.
 ɾ > l / [+prim] ([-syl]) {r;ɾ} ([-syl])* [+syl,-stres] __ # $ DiaCLESp Claude fix 1a (Nov 30 2026): liquid dissimilation r...r > r...l in final unstressed syllable (carcerem > cárcel, marmor > mármol, arborem > árbol, stercorem > estiércol).
 ɾ > l / # r [+prim] ([-syl]) __ [+syl] # $ DiaCLESp Claude fix 1b (Nov 30 2026): same dissimilation after initial r- (roborem > roble, rarum > ralo).
 
