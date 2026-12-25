@@ -1,23 +1,16 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3140:
-#kˌin̪kt̪ˈoːrium# >>> ... ( GOLD : ...) :
-k ˌi n̪ k t̪ ˈoː r i u m 
-*#kˌiːn̪kt̪ˈoːrium# | 3 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [-son] [-son]
-*#kˌiːn̪t̪ˈoːrium# | 8 : [+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi]
-Late Latin stage form : *#kˌiːn̪t̪ˈoːrium#
-*#kˌiːn̪t̪ˈoːriu# | 35 : [+nas] > ∅ / [-stres] __ #
-*#kˌiːn̪t̪ˈoːrju# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#kˌiːn̪t̪ˈoːrjo# | 60 : [+syl,-long] > [-hi] 
-*#kˌin̪t̪ˈorjo# | 61 : [+syl] > [-long,-splng] 
-*#kjˌin̪t̪ˈorjo# | 80 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
-*#t͡ʃjˌin̪t̪ˈorjo# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#t͡ʃˌin̪t̪ˈorjo# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-*#t͡ʃˌin̪t̪ˈoe̯rjo# | 105 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
-*#t͡ʃˌin̪t̪ˈojro# | 113 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
-Proto-Ibero-Romance stage form : *#t͡ʃˌin̪t̪ˈojro#
-*#t͡sˌin̪t̪ˈojro# | 168 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-*#t͡sˌin̪t̪ˈojɾo# | 170 : r > ɾ 
-Old Spanish stage form : *#t͡sˌin̪t̪ˈojɾo#
-*#t͡sˌin̪t̪wˈeɾo# | 259 : [+syl,-lo,αstres,βprim,ɣhi,+back] [-cons,-syl,+hi] > [-syl,+hi,0stres,0prim] [+syl,αstres,βprim,ɣhi,+son]/ __ @
-*#s̪ˌin̪t̪wˈeɾo# | 286 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-Middle Spanish stage form : *#s̪ˌin̪t̪wˈeɾo#
-Final form : ...
+... >>> *#bɑɾd̪ˈɑɾ# ( GOLD : #ɡwɑɾd̪ˈɑɾ#) :
+... 
+Late Latin stage form : ...
+*#ɣʷɑrd̪ˈɑːre# | 11 : w > ɣʷ / __ [+syl]
+*#ɣʷɑrd̪ˈɑːrɛ# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ɣʷɑrd̪ˈɑːre# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ɣʷɑrd̪ˈɑre# | 53 : [+syl] > [-long,-splng] 
+*#vɑrd̪ˈɑre# | 82 : ɣʷ > v 
+Proto-Ibero-Romance stage form : *#vɑrd̪ˈɑre#
+*#vɑɾd̪ˈɑɾe# | 160 : r > ɾ 
+Old Spanish stage form : *#vɑɾd̪ˈɑɾe#
+*#bɑɾd̪ˈɑɾe# | 226 : v > b / __ ( ɾ ) [-cons]
+*#bɑɾd̪ˈɑɾ# | 230 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+Middle Spanish stage form : *#bɑɾd̪ˈɑɾ#
+Final form : *#bɑɾd̪ˈɑɾ#

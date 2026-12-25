@@ -1,18 +1,20 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3482:
-#lˈekt̪iːkɑm# >>> ... ( GOLD : ...) :
-l ˈe k t̪ iː k ɑ m 
-Late Latin stage form : *#lˈekt̪iːkɑm#
-*#lˈekt̪iːkɑ# | 35 : [+nas] > ∅ / [-stres] __ #
-*#lˈext̪iːkɑ# | 39 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#lˈɛxt̪iːkɑ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#lˈɛxt̪ikɑ# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#lˈɛxt̪ikɑ#
-*#lˈɛxt̪iɡɑ# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#lˈɛjt̪iɡɑ# | 140 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
-*#lˈejt̪iɡɑ# | 145 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
-Old Spanish stage form : *#lˈejt̪iɡɑ#
-*#lˈejt͡ʃiɡɑ# | 235 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
-*#lˈeːt͡ʃiɡɑ# | 237 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
-*#lˈet͡ʃiɡɑ# | 238 : [+syl] > [-long,-splng] 
-Middle Spanish stage form : *#lˈet͡ʃiɡɑ#
-Final form : ...
+#mˌɑn̪uˈɑːlem# >>> *#mon̪ˈɑl# ( GOLD : #mɑn̪ɡwˈɑl#) :
+m ˌɑ n̪ u ˈɑː l e m 
+Late Latin stage form : *#mˌɑn̪uˈɑːlem#
+*#mˌɑn̪uˈɑːle# | 28 : [+nas] > ∅ / [-stres] __ #
+*#mˌɑn̪wˈɑːle# | 39 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#mˌɑn̪wˈɑːlɛ# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#mˌɑn̪wˈɑːle# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#mˌɑn̪wˈɑle# | 53 : [+syl] > [-long,-splng] 
+*#mˌɑo̯n̪wˈɑle# | 86 : ∅ > o̯ / [+syl] __ [+ant] w [+back]
+*#mˌɑwn̪ˈɑle# | 100 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
+Proto-Ibero-Romance stage form : *#mˌɑwn̪ˈɑle#
+*#mˌown̪ˈɑle# | 175 : {ɑ w;ˌɑ w;ˈɑ w} > {o w;ˌo w;ˈo w} 
+Old Spanish stage form : *#mˌown̪ˈɑle#
+*#mˌoːn̪ˈɑle# | 207 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
+*#mˌon̪ˈɑle# | 208 : [+syl] > [-long,-splng] 
+*#mˌon̪ˈɑl# | 232 : e > ∅ / [+syl] [+lat,+ant] __ #
+Middle Spanish stage form : *#mˌon̪ˈɑl#
+*#mon̪ˈɑl# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#mon̪ˈɑl#

@@ -1,15 +1,28 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1615:
-#ˌɑlˈisn̪ɑm# >>> *#ɑlˈeθn̪ɑ# ( GOLD : #lˈeθn̪ɑ#) :
-ˌɑ l ˈi s n̪ ɑ m 
-Late Latin stage form : *#ˌɑlˈisn̪ɑm#
-*#ˌɑlˈis̪n̪ɑm# | 19 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#ˌɑlˈis̪n̪ɑ# | 35 : [+nas] > ∅ / [-stres] __ #
-*#ˌɑlˈes̪n̪ɑ# | 60 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#ˌɑlˈes̪n̪ɑ#
-*#ˌɑlˈez̪n̪ɑ# | 126 : [-son,+cont] > [+voi] / [-cons] __ [+son]
-Old Spanish stage form : *#ˌɑlˈez̪n̪ɑ#
-*#ˌɑlˈes̪n̪ɑ# | 287 : [+strid] > [-voi] 
-Middle Spanish stage form : *#ˌɑlˈes̪n̪ɑ#
-*#ˌɑlˈeθn̪ɑ# | 293 : s̪ > θ 
-*#ɑlˈeθn̪ɑ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#ɑlˈeθn̪ɑ#
+#ˌoskit̪iˈɑːre# >>> *#oθˈɑɾ# ( GOLD : #ɑθeθˈɑɾ#) :
+ˌo s k i t̪ i ˈɑː r e 
+Late Latin stage form : *#ˌoskit̪iˈɑːre#
+*#ˌoskit̪jˈɑːre# | 39 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#ˌoskit̪jˈɑːrɛ# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ˌɔskit̪jˈɑːrɛ# | 48 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#ˌoskit̪jˈɑːre# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˌosket̪jˈɑːre# | 52 : [+syl,-long] > [-hi] 
+*#ˌosket̪jˈɑre# | 53 : [+syl] > [-long,-splng] 
+*#ˌoskjet̪jˈɑre# | 72 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#ˌost͡ʃjet͡ʃjˈɑre# | 74 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#ˌost͡ʃet͡ʃˈɑre# | 78 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#ˌost͡ʃet͡ʃˈɑre#
+*#ˌost͡ʃed͡ʒˈɑre# | 120 : [-cont] > [+voi] / [+syl] __ [+son]
+*#ˌost͡sed͡zˈɑre# | 158 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+*#ˌost͡sed͡zˈɑɾe# | 160 : r > ɾ 
+*#ˌost͡sd͡zˈɑɾe# | 171 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+Old Spanish stage form : *#ˌost͡sd͡zˈɑɾe#
+*#ˌost͡st͡sˈɑɾe# | 198 : [-son] > [-voi] / [-voi] __
+*#ˌot͡st͡sˈɑɾe# | 228 : [-son] > ∅ / __ [+delrel]
+*#ˌot͡sˈɑɾe# | 229 : [-son,-back] > ∅ / [+delrel] __
+*#ˌot͡sˈɑɾ# | 230 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+*#ˌos̪ˈɑɾ# | 243 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#ˌos̪ˈɑɾ#
+*#ˌoθˈɑɾ# | 252 : s̪ > θ 
+*#oθˈɑɾ# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#oθˈɑɾ#

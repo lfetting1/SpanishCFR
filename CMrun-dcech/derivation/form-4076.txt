@@ -1,15 +1,25 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4076:
-#rˈeːn̪em# >>> ... ( GOLD : ...) :
-r ˈeː n̪ e m 
-Late Latin stage form : *#rˈeːn̪em#
-*#rˈeːn̪e# | 35 : [+nas] > ∅ / [-stres] __ #
-*#rˈeːn̪ɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#rˈeːn̪e# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#rˈen̪e# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#rˈen̪e#
-*#ɾˈen̪e# | 170 : r > ɾ 
-*#rˈen̪e# | 172 : ɾ > r / # __
-Old Spanish stage form : *#rˈen̪e#
-*#rˈen̪# | 272 : e > ∅ / [+syl] [+nas,+cor,+ant] __ #
-Middle Spanish stage form : *#rˈen̪#
-Final form : ...
+#pˌersˈekʷiː# >>> *#pesˈeθ# ( GOLD : #peɾseɡˈiɾ#) :
+p ˌe r s ˈe kʷ iː 
+Late Latin stage form : *#pˌersˈekʷiː#
+*#pˌessˈekʷiː# | 33 : r > s / __ s
+*#pˌɛssˈɛkʷiː# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#pˌessˈɛkʷiː# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#pˌessˈɛkʷi# | 53 : [+syl] > [-long,-splng] 
+*#pˌessˈɛkʷji# | 73 : ∅ > j / @ [+cons,-cont,+back,-voi] __ [+syl,-back]
+*#pˌessˈɛt͡ʃji# | 74 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#pˌessˈɛt͡ʃi# | 78 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#pˌessˈɛt͡ʃi#
+*#pˌessˈɛd͡ʒi# | 120 : [-cont] > [+voi] / [+syl] __ [+son]
+*#pˌessˈed͡ʒi# | 138 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
+*#pˌesˈed͡ʒi# | 151 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
+*#pˌesˈed͡zi# | 158 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#pˌesˈed͡zi#
+*#pˌesˈed͡ze# | 182 : [+hi,+syl] > [-hi] / [+syl,+prim] ( @ )* ( [-syl] )* __ #
+*#pˌesˈed͡z# | 230 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+*#pˌesˈez̪# | 243 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+*#pˌesˈes̪# | 244 : [+strid] > [-voi] 
+Middle Spanish stage form : *#pˌesˈes̪#
+*#pˌesˈeθ# | 252 : s̪ > θ 
+*#pesˈeθ# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#pesˈeθ#

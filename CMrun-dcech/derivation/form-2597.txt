@@ -1,21 +1,16 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 2597:
-#ˌɑppˌɑriˈɑːre# >>> *#ɑpeɾˈɑɾ# ( GOLD : #ɑpeɾˈɑɾ#) :
-ˌɑ p p ˌɑ r i ˈɑː r e 
-Late Latin stage form : *#ˌɑppˌɑriˈɑːre#
-*#ˌɑppˌɑrjˈɑːre# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#ˌɑppˌɑrjˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ˌɑppˌɑrjˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ˌɑppˌɑrjˈɑre# | 61 : [+syl] > [-long,-splng] 
-*#ˌɑppˌɑe̯rjˈɑre# | 105 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
-*#ˌɑppˌɑjrˈɑre# | 113 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
-Proto-Ibero-Romance stage form : *#ˌɑppˌɑjrˈɑre#
-*#ˌɑpˌɑjrˈɑre# | 161 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
-*#ˌɑpˌɑjɾˈɑɾe# | 170 : r > ɾ 
-Old Spanish stage form : *#ˌɑpˌɑjɾˈɑɾe#
-*#ˌɑpˌejɾˈɑɾe# | 220 : {ɑ w;ɑ j;ˌɑ w;ˌɑ j;ˈɑ w;ˈɑ j} > {o w;e j;ˌo w;ˌe j;ˈo w;ˈe j} 
-*#ˌɑpˌeːɾˈɑɾe# | 237 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
-*#ˌɑpˌeɾˈɑɾe# | 238 : [+syl] > [-long,-splng] 
-*#ˌɑpˌeɾˈɑɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#ˌɑpˌeɾˈɑɾ#
-*#ɑpeɾˈɑɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#ɑpeɾˈɑɾ#
+#ˈerkt̪um# >>> *#ʝˈeɾt̪o# ( GOLD : #ʝˈeɾt̪o#) :
+ˈe r k t̪ u m 
+*#ˈert̪um# | 5 : [+cons,-strid,αvoi] > ∅ / [+cons,-nas] __ [+cons,-son,αvoi]
+Late Latin stage form : *#ˈert̪um#
+*#ˈert̪u# | 28 : [+nas] > ∅ / [-stres] __ #
+*#ˈɛrt̪u# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ˈɛrt̪o# | 52 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#ˈɛrt̪o#
+*#ˈɛert̪o# | 141 : ∅ > e / [-tense,+prim] __
+*#jˈert̪o# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#jˈeɾt̪o# | 160 : r > ɾ 
+Old Spanish stage form : *#jˈeɾt̪o#
+Middle Spanish stage form : *#jˈeɾt̪o#
+*#ʝˈeɾt̪o# | 250 : [-cons,-syl,+front] > [+cons,-son,0tense] / # __ [-cons]
+Final form : *#ʝˈeɾt̪o#

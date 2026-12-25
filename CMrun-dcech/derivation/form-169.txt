@@ -1,13 +1,26 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 169:
-#est̪# >>> *#eθ# ( GOLD : #es#) :
-e s t̪ 
-Late Latin stage form : *#est̪#
-*#es̪t̪# | 19 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#es̪# | 36 : [+cons,-cont] > ∅ / __ #
-*#ɛs̪# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#es̪# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-Proto-Ibero-Romance stage form : *#es̪#
-Old Spanish stage form : *#es̪#
-Middle Spanish stage form : *#es̪#
-*#eθ# | 293 : s̪ > θ 
-Final form : *#eθ#
+#ˌeksˌɑlt̪iˈɑːre# >>> *#exɑlθˈɑɾ# ( GOLD : #en̪sɑlθˈɑɾ#) :
+ˌe k s ˌɑ l t̪ i ˈɑː r e 
+Late Latin stage form : *#ˌeksˌɑlt̪iˈɑːre#
+*#ˌexsˌɑlt̪iˈɑːre# | 32 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
+*#ˌexsˌɑlt̪jˈɑːre# | 39 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#ˌɛxsˌɑlt̪jˈɑːrɛ# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ˌexsˌɑlt̪jˈɑːre# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˌexsˌɑlt̪jˈɑre# | 53 : [+syl] > [-long,-splng] 
+*#ˌexsˌɑlt͡ʃjˈɑre# | 74 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#ˌexsˌɑlt͡ʃˈɑre# | 78 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#ˌexsˌɑlt͡ʃˈɑre#
+*#ˌejsˌɑlt͡ʃˈɑre# | 133 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
+*#ˌejsˌɑlt͡sˈɑre# | 158 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+*#ˌejsˌɑlt͡sˈɑɾe# | 160 : r > ɾ 
+Old Spanish stage form : *#ˌejsˌɑlt͡sˈɑɾe#
+*#ˌejʃˌɑlt͡sˈɑɾe# | 205 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
+*#ˌeːʃˌɑlt͡sˈɑɾe# | 207 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
+*#ˌeʃˌɑlt͡sˈɑɾe# | 208 : [+syl] > [-long,-splng] 
+*#ˌeʃˌɑlt͡sˈɑɾ# | 230 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+*#ˌeʃˌɑls̪ˈɑɾ# | 243 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#ˌeʃˌɑls̪ˈɑɾ#
+*#ˌexˌɑls̪ˈɑɾ# | 251 : ʃ > x 
+*#ˌexˌɑlθˈɑɾ# | 252 : s̪ > θ 
+*#exɑlθˈɑɾ# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#exɑlθˈɑɾ#

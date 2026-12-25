@@ -1,14 +1,23 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 252:
-#fˈon̪t̪em# >>> *#fwˈen̪t̪e# ( GOLD : #fwˈen̪t̪e#) :
-f ˈo n̪ t̪ e m 
-Late Latin stage form : *#fˈon̪t̪em#
-*#fˈon̪t̪e# | 35 : [+nas] > ∅ / [-stres] __ #
-*#fˈon̪t̪ɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#fˈɔn̪t̪ɛ# | 56 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
-*#fˈɔn̪t̪e# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-Proto-Ibero-Romance stage form : *#fˈɔn̪t̪e#
-*#fˈɔen̪t̪e# | 148 : ∅ > e / [-tense,+prim] __
-*#fwˈen̪t̪e# | 149 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-Old Spanish stage form : *#fwˈen̪t̪e#
-Middle Spanish stage form : *#fwˈen̪t̪e#
-Final form : *#fwˈen̪t̪e#
+#fˌollikˈɑːre# >>> *#olɡˈɑɾ# ( GOLD : #olɡˈɑɾ#) :
+f ˌo l l i k ˈɑː r e 
+Late Latin stage form : *#fˌollikˈɑːre#
+*#fˌollikˈɑːrɛ# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#fˌɔllikˈɑːrɛ# | 48 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#fˌollikˈɑːre# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#fˌollekˈɑːre# | 52 : [+syl,-long] > [-hi] 
+*#fˌollekˈɑre# | 53 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#fˌollekˈɑre#
+*#fˌolleɡˈɑre# | 120 : [-cont] > [+voi] / [+syl] __ [+son]
+*#ɸˌolleɡˈɑre# | 152 : f > ɸ / __ [+syl]
+*#ɸˌolleɡˈɑɾe# | 160 : r > ɾ 
+*#ɸˌoʎeɡˈɑɾe# | 169 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
+*#ɸˌoʎɡˈɑɾe# | 171 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+Old Spanish stage form : *#ɸˌoʎɡˈɑɾe#
+*#hˌoʎɡˈɑɾe# | 179 : ɸ > h / __ [+syl]
+*#hˌolɡˈɑɾe# | 187 : ʎ > l / __ [-cor,+cons]
+*#hˌolɡˈɑɾ# | 230 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+Middle Spanish stage form : *#hˌolɡˈɑɾ#
+*#ˌolɡˈɑɾ# | 248 : h > ∅ 
+*#olɡˈɑɾ# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#olɡˈɑɾ#

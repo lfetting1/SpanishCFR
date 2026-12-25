@@ -1,17 +1,20 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4085:
-#rˌot̪obˈɑllos# >>> *#rod̪bˈɑʝos# ( GOLD : #rod̪ɑbˈɑʝo#) :
-r ˌo t̪ o b ˈɑ l l o s 
-Late Latin stage form : *#rˌot̪obˈɑllos#
-*#rˌɔt̪ɔbˈɑllɔs# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
-*#rˌot̪obˈɑllos# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-Proto-Ibero-Romance stage form : *#rˌot̪obˈɑllos#
-*#rˌod̪obˈɑllos# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#ɾˌod̪obˈɑllos# | 170 : r > ɾ 
-*#rˌod̪obˈɑllos# | 172 : ɾ > r / # __
-*#rˌod̪obˈɑʎos# | 179 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
-Old Spanish stage form : *#rˌod̪obˈɑʎos#
-*#rˌod̪bˈɑʎos# | 192 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
-Middle Spanish stage form : *#rˌod̪bˈɑʎos#
-*#rod̪bˈɑʎos# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-*#rod̪bˈɑʝos# | 299 : ʎ > ʝ 
-Final form : *#rod̪bˈɑʝos#
+... >>> *#simjˈen̪θɑ# ( GOLD : #simjˈen̪θɑ#) :
+... 
+Late Latin stage form : ...
+*#seːmˈen̪t̪iɑ# | 28 : [+nas] > ∅ / [-stres] __ #
+*#seːmˈen̪t̪jɑ# | 39 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#seːmˈɛn̪t̪jɑ# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#semˈɛn̪t̪jɑ# | 53 : [+syl] > [-long,-splng] 
+*#semˈɛn̪t͡ʃjɑ# | 74 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#semˈɛn̪t͡ʃɑ# | 78 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#semˈɛn̪t͡ʃɑ#
+*#semˈɛen̪t͡ʃɑ# | 141 : ∅ > e / [-tense,+prim] __
+*#semjˈen̪t͡ʃɑ# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#semjˈen̪t͡sɑ# | 158 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#semjˈen̪t͡sɑ#
+*#simjˈen̪t͡sɑ# | 222 : [+syl,-lo,-hi] > [+hi] / __ [-syl,+son] [-cons,-syl]
+*#simjˈen̪s̪ɑ# | 243 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#simjˈen̪s̪ɑ#
+*#simjˈen̪θɑ# | 252 : s̪ > θ 
+Final form : *#simjˈen̪θɑ#

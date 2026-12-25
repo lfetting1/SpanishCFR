@@ -1,22 +1,21 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 416:
-#kˈae̯kum# >>> *#θjˈeɡo# ( GOLD : #θjˈeɡo#) :
-k ˈa e̯ k u m 
-Late Latin stage form : *#kˈae̯kum#
-*#kˈɛe̯kum# | 20 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
-*#kˈɛːkum# | 21 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
-*#kˈɛːku# | 35 : [+nas] > ∅ / [-stres] __ #
-*#kˈɛːko# | 60 : [+syl,-long] > [-hi] 
-*#kˈɛko# | 61 : [+syl] > [-long,-splng] 
-*#kjˈɛko# | 80 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
-*#t͡ʃjˈɛko# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#t͡ʃˈɛko# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#t͡ʃˈɛko#
-*#t͡ʃˈɛɡo# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#t͡ʃˈɛeɡo# | 148 : ∅ > e / [-tense,+prim] __
-*#t͡ʃjˈeɡo# | 149 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-*#t͡sjˈeɡo# | 168 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-Old Spanish stage form : *#t͡sjˈeɡo#
-*#s̪jˈeɡo# | 286 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-Middle Spanish stage form : *#s̪jˈeɡo#
-*#θjˈeɡo# | 293 : s̪ > θ 
-Final form : *#θjˈeɡo#
+#kˌessˈɑːre# >>> *#θesˈɑɾ# ( GOLD : #θexˈɑɾ#) :
+k ˌe s s ˈɑː r e 
+Late Latin stage form : *#kˌessˈɑːre#
+*#kˌɛssˈɑːrɛ# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#kˌessˈɑːre# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#kˌessˈɑre# | 53 : [+syl] > [-long,-splng] 
+*#kjˌessˈɑre# | 72 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#t͡ʃjˌessˈɑre# | 74 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#t͡ʃˌessˈɑre# | 78 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#t͡ʃˌessˈɑre#
+*#t͡ʃˌesˈɑre# | 151 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
+*#t͡sˌesˈɑre# | 158 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+*#t͡sˌesˈɑɾe# | 160 : r > ɾ 
+Old Spanish stage form : *#t͡sˌesˈɑɾe#
+*#t͡sˌesˈɑɾ# | 230 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+*#s̪ˌesˈɑɾ# | 243 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#s̪ˌesˈɑɾ#
+*#θˌesˈɑɾ# | 252 : s̪ > θ 
+*#θesˈɑɾ# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#θesˈɑɾ#

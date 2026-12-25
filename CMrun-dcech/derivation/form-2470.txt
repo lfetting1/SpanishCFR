@@ -1,10 +1,24 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 2470:
-... >>> *#ɑlelˈi# ( GOLD : #ɑlelˈi#) :
-... 
-Late Latin stage form : ...
-Proto-Ibero-Romance stage form : ...
-Old Spanish stage form : ...
-*#ɑlhelˈi# | 183 : ɸ > h / __ [+syl]
-Middle Spanish stage form : *#ɑlhelˈi#
-*#ɑlelˈi# | 289 : h > ∅ 
-Final form : *#ɑlelˈi#
+#ˌae̯morrˈeumɑ# >>> *#embrˈiʝomɑ# ( GOLD : #ɑlmorˈɑn̪ɑs#) :
+ˌa e̯ m o r r ˈe u m ɑ 
+Late Latin stage form : *#ˌae̯morrˈeumɑ#
+*#ˌɛe̯morrˈeumɑ# | 14 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
+*#ˌɛːmorrˈeumɑ# | 15 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
+*#ˌɛːmorrˈɛumɑ# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ˌɛːmɔrrˈɛumɑ# | 48 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#ˌeːmorrˈɛumɑ# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˌeːmorrˈɛomɑ# | 52 : [+syl,-long] > [-hi] 
+*#ˌemorrˈɛomɑ# | 53 : [+syl] > [-long,-splng] 
+*#ˌemorrˈɛjomɑ# | 57 : ∅ > j / [+syl,-back] __ [+syl,+back]
+*#ˌemorrˈejomɑ# | 58 : {ɛ;ˈɛ;ˌɛ;e;ˌe;ˈe} > {e;ˈe;ˌe;i;ˌi;ˈi} / __ j
+Proto-Ibero-Romance stage form : *#ˌemorrˈejomɑ#
+*#ˌemorrˈijomɑ# | 135 : [+front,+tense,+syl,-lo] > [+hi] / __ ( [-syl] )* ( [+syl] ( [-syl] )* ) [+hi,+front,-nas,-lat] [+syl,+back]
+*#ˌemoɾɾˈijomɑ# | 160 : r > ɾ 
+*#ˌemorˈijomɑ# | 161 : ɾ ɾ > r 
+*#ˌemrˈijomɑ# | 171 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+Old Spanish stage form : *#ˌemrˈijomɑ#
+*#ˌemrˈiʝomɑ# | 180 : [-cons,-syl,+front] > [+cons,-son,0tense] / [+syl] __ [-cons]
+*#ˌembrˈiʝomɑ# | 241 : {m;n̪;l} > {m b;n̪ d̪;l d̪} / __ [+cor,+son,-lat,-nas]
+Middle Spanish stage form : *#ˌembrˈiʝomɑ#
+*#embrˈiʝomɑ# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#embrˈiʝomɑ#

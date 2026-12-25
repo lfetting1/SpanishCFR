@@ -1,16 +1,20 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 124:
-#d̪ˈomit̪um# >>> *#d̪wˈen̪d̪o# ( GOLD : #d̪wˈen̪d̪o#) :
-d̪ ˈo m i t̪ u m 
-Late Latin stage form : *#d̪ˈomit̪um#
-*#d̪ˈomit̪u# | 35 : [+nas] > ∅ / [-stres] __ #
-*#d̪ˈɔmit̪u# | 56 : [+syl,-long,-hi,-lo] > [-tense,-cons,-lat,+cont,0delrel] / [-nas] __ ( [+nas] )* ( [-cont] ) [+syl]
-*#d̪ˈɔmet̪o# | 60 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#d̪ˈɔmet̪o#
-*#d̪ˈɔmed̪o# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#d̪ˈɔemed̪o# | 148 : ∅ > e / [-tense,+prim] __
-*#d̪wˈemed̪o# | 149 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-Old Spanish stage form : *#d̪wˈemed̪o#
-*#d̪wˈemd̪o# | 193 : [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @
-*#d̪wˈen̪d̪o# | 219 : m > n̪ / __ d̪
-Middle Spanish stage form : *#d̪wˈen̪d̪o#
-Final form : *#d̪wˈen̪d̪o#
+#d̪ˌormiːt̪ˈoːrium# >>> *#d̪oɾmid̪wˈeɾo# ( GOLD : #d̪oɾmid̪ˈoɾ#) :
+d̪ ˌo r m iː t̪ ˈoː r i u m 
+Late Latin stage form : *#d̪ˌormiːt̪ˈoːrium#
+*#d̪ˌormiːt̪ˈoːriu# | 28 : [+nas] > ∅ / [-stres] __ #
+*#d̪ˌormiːt̪ˈoːrju# | 39 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#d̪ˌɔrmiːt̪ˈoːrju# | 48 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#d̪ˌormiːt̪ˈoːrju# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#d̪ˌormiːt̪ˈoːrjo# | 52 : [+syl,-long] > [-hi] 
+*#d̪ˌormit̪ˈorjo# | 53 : [+syl] > [-long,-splng] 
+*#d̪ˌormit̪ˈoe̯rjo# | 96 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
+*#d̪ˌormit̪ˈojro# | 100 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
+Proto-Ibero-Romance stage form : *#d̪ˌormit̪ˈojro#
+*#d̪ˌormid̪ˈojro# | 120 : [-cont] > [+voi] / [+syl] __ [+son]
+*#d̪ˌoɾmid̪ˈojɾo# | 160 : r > ɾ 
+Old Spanish stage form : *#d̪ˌoɾmid̪ˈojɾo#
+*#d̪ˌoɾmid̪wˈeɾo# | 221 : [+syl,-lo,αstres,βprim,ɣhi,+back] [-cons,-syl,+hi] > [-syl,+hi,0stres,0prim] [+syl,αstres,βprim,ɣhi,+son]/ __ @
+Middle Spanish stage form : *#d̪ˌoɾmid̪wˈeɾo#
+*#d̪oɾmid̪wˈeɾo# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#d̪oɾmid̪wˈeɾo#

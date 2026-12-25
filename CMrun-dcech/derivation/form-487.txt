@@ -1,16 +1,22 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 487:
-#kˈokt̪um# >>> *#kˈot͡ʃo# ( GOLD : ...) :
-k ˈo k t̪ u m 
-Late Latin stage form : *#kˈokt̪um#
-*#kˈokt̪u# | 35 : [+nas] > ∅ / [-stres] __ #
-*#kˈoxt̪u# | 39 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#kˈɔxt̪u# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
-*#kˈɔxt̪o# | 60 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#kˈɔxt̪o#
-*#kˈɔjt̪o# | 140 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
-*#kˈojt̪o# | 145 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
-Old Spanish stage form : *#kˈojt̪o#
-*#kˈojt͡ʃo# | 235 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
-*#kˈot͡ʃo# | 249 : [-syl,-cons,+hi,+front] > ∅ / __ [+front,+cons]
-Middle Spanish stage form : *#kˈot͡ʃo#
-Final form : *#kˈot͡ʃo#
+#kˌollumˈellum# >>> *#kolmˈiʝo# ( GOLD : #kolmˈiʝo#) :
+k ˌo l l u m ˈe l l u m 
+Late Latin stage form : *#kˌollumˈellum#
+*#kˌollumˈellu# | 28 : [+nas] > ∅ / [-stres] __ #
+*#kˌollumˈɛllu# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#kˌɔllumˈɛllu# | 48 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#kˌollumˈɛllu# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#kˌollomˈɛllo# | 52 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#kˌollomˈɛllo#
+*#kˌollomˈɛello# | 141 : ∅ > e / [-tense,+prim] __
+*#kˌollomjˈello# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#kˌoʎomjˈeʎo# | 169 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
+*#kˌoʎmjˈeʎo# | 171 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+Old Spanish stage form : *#kˌoʎmjˈeʎo#
+*#kˌolmjˈeʎo# | 187 : ʎ > l / __ [-cor,+cons]
+*#kˌolmjˈiʎo# | 203 : [-hi,-lo,+syl,+front] > [+hi] / j __ ʎ
+*#kˌolmˈiʎo# | 215 : [-syl,-cons,+hi,+front] > ∅ / __ [+hi,+front]
+Middle Spanish stage form : *#kˌolmˈiʎo#
+*#kolmˈiʎo# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+*#kolmˈiʝo# | 257 : ʎ > ʝ 
+Final form : *#kolmˈiʝo#

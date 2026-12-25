@@ -1,18 +1,23 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 819:
-#lˈɑksius# >>> *#lˈexos# ( GOLD : #lˈexos#) :
-l ˈɑ k s i u s 
-Late Latin stage form : *#lˈɑksius#
-*#lˈɑxsius# | 39 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#lˈɑxsjus# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#lˈɑxsjos# | 60 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#lˈɑxsjos#
-*#lˈɑjsjos# | 140 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
-Old Spanish stage form : *#lˈɑjsjos#
-*#lˈejsjos# | 220 : {ɑ w;ɑ j;ˌɑ w;ˌɑ j;ˈɑ w;ˈɑ j} > {o w;e j;ˌo w;ˌe j;ˈo w;ˈe j} 
-*#lˈejʃjos# | 235 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
-*#lˈeːʃjos# | 237 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
-*#lˈeʃjos# | 238 : [+syl] > [-long,-splng] 
-*#lˈeʃos# | 247 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Middle Spanish stage form : *#lˈeʃos#
-*#lˈexos# | 292 : ʃ > x 
-Final form : *#lˈexos#
+#mˌikst̪ˈiːkium# >>> *#mest̪ˈiθo# ( GOLD : #mest̪ˈiθo#) :
+m ˌi k s t̪ ˈiː k i u m 
+Late Latin stage form : *#mˌikst̪ˈiːkium#
+*#mˌiks̪t̪ˈiːkium# | 13 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
+*#mˌiks̪t̪ˈiːkiu# | 28 : [+nas] > ∅ / [-stres] __ #
+*#mˌis̪t̪ˈiːkiu# | 31 : [+cons] > ∅ / __ [+strid,+cor] [+cons]
+*#mˌis̪t̪ˈiːkju# | 39 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#mˌes̪t̪ˈiːkjo# | 52 : [+syl,-long] > [-hi] 
+*#mˌes̪t̪ˈikjo# | 53 : [+syl] > [-long,-splng] 
+*#mˌes̪t̪ˈit͡ʃjo# | 74 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#mˌes̪t̪ˈit͡ʃo# | 78 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#mˌes̪t̪ˈit͡ʃo#
+*#mˌes̪t̪ˈid͡ʒo# | 120 : [-cont] > [+voi] / [+syl] __ [+son]
+*#mˌes̪t̪ˈid͡zo# | 158 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+Old Spanish stage form : *#mˌes̪t̪ˈid͡zo#
+*#mˌes̪t̪ˈiz̪o# | 243 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+*#mˌes̪t̪ˈis̪o# | 244 : [+strid] > [-voi] 
+*#mˌest̪ˈis̪o# | 245 : s̪ > s / __ [-son,-back]
+Middle Spanish stage form : *#mˌest̪ˈis̪o#
+*#mˌest̪ˈiθo# | 252 : s̪ > θ 
+*#mest̪ˈiθo# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#mest̪ˈiθo#

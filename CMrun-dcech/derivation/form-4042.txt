@@ -1,13 +1,17 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4042:
-... >>> *#rˈɑumɑ# ( GOLD : #red̪ˈomɑ#) :
-... 
-Late Latin stage form : ...
-Proto-Ibero-Romance stage form : ...
-*#rɑˈuːmɑ# | 123 : d̪ > ∅ / [-cons,ihi,!ilo] __ [+hi,+syl]
-*#ɾɑˈuːmɑ# | 170 : r > ɾ 
-*#rɑˈuːmɑ# | 172 : ɾ > r / # __
-Old Spanish stage form : *#rɑˈuːmɑ#
-*#rɑˈumɑ# | 238 : [+syl] > [-long,-splng] 
-*#rˈɑumɑ# | 261 : [-hi,-stres] [+hi,+stres,αprim] > [+stres,αprim,+syl,+son] [-stres,-prim,+syl,+son]
-Middle Spanish stage form : *#rˈɑumɑ#
-Final form : *#rˈɑumɑ#
+#sˌɑlikˈɑːre# >>> *#sɑlɡˈɑɾ# ( GOLD : ...) :
+s ˌɑ l i k ˈɑː r e 
+Late Latin stage form : *#sˌɑlikˈɑːre#
+*#sˌɑlikˈɑːrɛ# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#sˌɑlikˈɑːre# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#sˌɑlekˈɑːre# | 52 : [+syl,-long] > [-hi] 
+*#sˌɑlekˈɑre# | 53 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#sˌɑlekˈɑre#
+*#sˌɑleɡˈɑre# | 120 : [-cont] > [+voi] / [+syl] __ [+son]
+*#sˌɑleɡˈɑɾe# | 160 : r > ɾ 
+*#sˌɑlɡˈɑɾe# | 171 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+Old Spanish stage form : *#sˌɑlɡˈɑɾe#
+*#sˌɑlɡˈɑɾ# | 230 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+Middle Spanish stage form : *#sˌɑlɡˈɑɾ#
+*#sɑlɡˈɑɾ# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#sɑlɡˈɑɾ#

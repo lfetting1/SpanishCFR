@@ -1,14 +1,12 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1135:
-#sˈekst̪ɑ# >>> *#sjˈest̪ɑ# ( GOLD : #sjˈest̪ɑ#) :
-s ˈe k s t̪ ɑ 
-Late Latin stage form : *#sˈekst̪ɑ#
-*#sˈeks̪t̪ɑ# | 19 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#sˈes̪t̪ɑ# | 38 : [+cons] > ∅ / __ [+strid,+cor] [+cons]
-*#sˈɛs̪t̪ɑ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-Proto-Ibero-Romance stage form : *#sˈɛs̪t̪ɑ#
-*#sˈɛes̪t̪ɑ# | 148 : ∅ > e / [-tense,+prim] __
-*#sjˈes̪t̪ɑ# | 149 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
-Old Spanish stage form : *#sjˈes̪t̪ɑ#
-*#sjˈest̪ɑ# | 288 : s̪ > s / __ [-son,-back]
-Middle Spanish stage form : *#sjˈest̪ɑ#
-Final form : *#sjˈest̪ɑ#
+#spˈissum# >>> *#espˈeso# ( GOLD : #espˈeso#) :
+s p ˈi s s u m 
+Late Latin stage form : *#spˈissum#
+*#spˈissu# | 28 : [+nas] > ∅ / [-stres] __ #
+*#spˈesso# | 52 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#spˈesso#
+*#spˈeso# | 151 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
+*#espˈeso# | 159 : ∅ > e / # __ [+strid,+cont,+ant,-lab] [-cont,-delrel]
+Old Spanish stage form : *#espˈeso#
+Middle Spanish stage form : *#espˈeso#
+Final form : *#espˈeso#

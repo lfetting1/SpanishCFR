@@ -1,24 +1,13 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1238:
-#sˌɑːn̪kt̪ifikˈɑːre# >>> *#sɑn̪t̪iɡwˈɑɾ# ( GOLD : #sɑn̪t̪iɡwˈɑɾ#) :
-s ˌɑː n̪ k t̪ i f i k ˈɑː r e 
-*#sˌɑːn̪t̪ifikˈɑːre# | 8 : [+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi]
-Late Latin stage form : *#sˌɑːn̪t̪ifikˈɑːre#
-*#sˌɑːn̪t̪ifikˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#sˌɑːn̪t̪ifikˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#sˌɑːn̪t̪efekˈɑːre# | 60 : [+syl,-long] > [-hi] 
-*#sˌɑn̪t̪efekˈɑre# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#sˌɑn̪t̪efekˈɑre#
-*#sˌɑn̪t̪evekˈɑre# | 126 : [-son,+cont] > [+voi] / [-cons] __ [+son]
-*#sˌɑn̪t̪eveɡˈɑre# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#sˌɑn̪t̪eveɡˈɑɾe# | 170 : r > ɾ 
-Old Spanish stage form : *#sˌɑn̪t̪eveɡˈɑɾe#
-*#sˌɑn̪t̪evɡˈɑɾe# | 192 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
-*#sˌɑn̪t̪ewɡˈɑɾe# | 221 : [+cons,+lab] > w / __ [+back,+cons]
-*#sˌɑn̪t̪ewɡʷˈɑɾe# | 236 : {ɡ;ɣ} > {ɡʷ;ɣʷ} / w __
-*#sˌɑn̪t̪eɡʷˈɑɾe# | 240 : [-syl,-cons,+hi,+round] > ∅ / __ [+round]
-*#sˌɑn̪t̪iɡʷˈɑɾe# | 251 : [+syl,-back,+tense,-stres,-lo] > [+hi] / __ [+hi,+round]
-*#sˌɑn̪t̪iɡwˈɑɾe# | 264 : {kʷ;ɡʷ} > {k w;ɡ w} 
-*#sˌɑn̪t̪iɡwˈɑɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#sˌɑn̪t̪iɡwˈɑɾ#
-*#sɑn̪t̪iɡwˈɑɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#sɑn̪t̪iɡwˈɑɾ#
+#ˈun̪kt̪um# >>> *#ˈun̪t̪o# ( GOLD : #ˈun̪t̪o#) :
+ˈu n̪ k t̪ u m 
+*#ˈuːn̪kt̪um# | 3 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [-son] [-son]
+*#ˈuːn̪t̪um# | 6 : [+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi]
+Late Latin stage form : *#ˈuːn̪t̪um#
+*#ˈuːn̪t̪u# | 28 : [+nas] > ∅ / [-stres] __ #
+*#ˈuːn̪t̪o# | 52 : [+syl,-long] > [-hi] 
+*#ˈun̪t̪o# | 53 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#ˈun̪t̪o#
+Old Spanish stage form : *#ˈun̪t̪o#
+Middle Spanish stage form : *#ˈun̪t̪o#
+Final form : *#ˈun̪t̪o#

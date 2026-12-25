@@ -1,16 +1,21 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1698:
-#ˌɑkkˌord̪ˈɑːre# >>> *#ɑkoɾd̪ˈɑɾ# ( GOLD : #ɑkoɾd̪ˈɑɾ#) :
-ˌɑ k k ˌo r d̪ ˈɑː r e 
-Late Latin stage form : *#ˌɑkkˌord̪ˈɑːre#
-*#ˌɑkkˌord̪ˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ˌɑkkˌɔrd̪ˈɑːrɛ# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
-*#ˌɑkkˌord̪ˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ˌɑkkˌord̪ˈɑre# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#ˌɑkkˌord̪ˈɑre#
-*#ˌɑkˌord̪ˈɑre# | 161 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
-*#ˌɑkˌoɾd̪ˈɑɾe# | 170 : r > ɾ 
-Old Spanish stage form : *#ˌɑkˌoɾd̪ˈɑɾe#
-*#ˌɑkˌoɾd̪ˈɑɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#ˌɑkˌoɾd̪ˈɑɾ#
-*#ɑkoɾd̪ˈɑɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#ɑkoɾd̪ˈɑɾ#
+#bˌot̪ˈellum# >>> *#bod̪ˈiʝo# ( GOLD : #bot̪jˈeʎu#) :
+b ˌo t̪ ˈe l l u m 
+Late Latin stage form : *#bˌot̪ˈellum#
+*#bˌot̪ˈellu# | 28 : [+nas] > ∅ / [-stres] __ #
+*#bˌot̪ˈɛllu# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#bˌɔt̪ˈɛllu# | 48 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#bˌot̪ˈɛllu# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#bˌot̪ˈɛllo# | 52 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#bˌot̪ˈɛllo#
+*#bˌod̪ˈɛllo# | 120 : [-cont] > [+voi] / [+syl] __ [+son]
+*#bˌod̪ˈɛello# | 141 : ∅ > e / [-tense,+prim] __
+*#bˌod̪jˈello# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#bˌod̪jˈeʎo# | 169 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
+Old Spanish stage form : *#bˌod̪jˈeʎo#
+*#bˌod̪jˈiʎo# | 203 : [-hi,-lo,+syl,+front] > [+hi] / j __ ʎ
+*#bˌod̪ˈiʎo# | 215 : [-syl,-cons,+hi,+front] > ∅ / __ [+hi,+front]
+Middle Spanish stage form : *#bˌod̪ˈiʎo#
+*#bod̪ˈiʎo# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+*#bod̪ˈiʝo# | 257 : ʎ > ʝ 
+Final form : *#bod̪ˈiʝo#

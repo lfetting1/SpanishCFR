@@ -1,21 +1,21 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3313:
-#fˌoe̯t̪ˈoːrem# >>> *#ed̪ˈoɾ# ( GOLD : #ed̪ˈoɾ#) :
-f ˌo e̯ t̪ ˈoː r e m 
-Late Latin stage form : *#fˌoe̯t̪ˈoːrem#
-*#fˌee̯t̪ˈoːrem# | 20 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
-*#fˌeːt̪ˈoːrem# | 21 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
-*#fˌeːt̪ˈoːre# | 35 : [+nas] > ∅ / [-stres] __ #
-*#fˌeːt̪ˈoːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#fˌeːt̪ˈoːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#fˌet̪ˈore# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#fˌet̪ˈore#
-*#fˌed̪ˈore# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#ɸˌed̪ˈore# | 162 : f > ɸ / __ [+syl]
-*#ɸˌed̪ˈoɾe# | 170 : r > ɾ 
-Old Spanish stage form : *#ɸˌed̪ˈoɾe#
-*#hˌed̪ˈoɾe# | 183 : ɸ > h / __ [+syl]
-*#hˌed̪ˈoɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#hˌed̪ˈoɾ#
-*#ˌed̪ˈoɾ# | 289 : h > ∅ 
-*#ed̪ˈoɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#ed̪ˈoɾ#
+#hˌospit̪ˈɑːriː# >>> *#ost̪ˈɑɾ# ( GOLD : #osped̪ˈɑɾ#) :
+h ˌo s p i t̪ ˈɑː r iː 
+*#ˌospit̪ˈɑːriː# | 0 : h > ∅ 
+Late Latin stage form : *#ˌospit̪ˈɑːriː#
+*#ˌɔspit̪ˈɑːriː# | 48 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#ˌospit̪ˈɑːriː# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#ˌospet̪ˈɑːriː# | 52 : [+syl,-long] > [-hi] 
+*#ˌospet̪ˈɑri# | 53 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#ˌospet̪ˈɑri#
+*#ˌosped̪ˈɑri# | 120 : [-cont] > [+voi] / [+syl] __ [+son]
+*#ˌosped̪ˈɑɾi# | 160 : r > ɾ 
+*#ˌospd̪ˈɑɾi# | 171 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+Old Spanish stage form : *#ˌospd̪ˈɑɾi#
+*#ˌospd̪ˈɑɾe# | 182 : [+hi,+syl] > [-hi] / [+syl,+prim] ( @ )* ( [-syl] )* __ #
+*#ˌosd̪ˈɑɾe# | 193 : [+cons,-strid,αvoi] > ∅ / [+cons,αvoi,-nas] __ [+cons,-son]
+*#ˌost̪ˈɑɾe# | 198 : [-son] > [-voi] / [-voi] __
+*#ˌost̪ˈɑɾ# | 230 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+Middle Spanish stage form : *#ˌost̪ˈɑɾ#
+*#ost̪ˈɑɾ# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#ost̪ˈɑɾ#

@@ -1,15 +1,29 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1440:
-#ˌɑlɑpˈɑːre# >>> *#ɑlɑbˈɑɾ# ( GOLD : #ɑlɑbˈɑɾ#) :
-ˌɑ l ɑ p ˈɑː r e 
-Late Latin stage form : *#ˌɑlɑpˈɑːre#
-*#ˌɑlɑpˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ˌɑlɑpˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ˌɑlɑpˈɑre# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#ˌɑlɑpˈɑre#
-*#ˌɑlɑbˈɑre# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#ˌɑlɑbˈɑɾe# | 170 : r > ɾ 
-Old Spanish stage form : *#ˌɑlɑbˈɑɾe#
-*#ˌɑlɑbˈɑɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#ˌɑlɑbˈɑɾ#
-*#ɑlɑbˈɑɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#ɑlɑbˈɑɾ#
+#ˌɑwikˈellɑ# >>> *#ɑθˈiʝɑ# ( GOLD : #ɑbeθˈiʝɑ#) :
+ˌɑ w i k ˈe l l ɑ 
+Late Latin stage form : *#ˌɑwikˈellɑ#
+*#ˌɑɣʷikˈellɑ# | 11 : w > ɣʷ / __ [+syl]
+*#ˌɑɣʷikˈɛllɑ# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ˌɑɣʷekˈɛllɑ# | 52 : [+syl,-long] > [-hi] 
+*#ˌɑɣʷekjˈɛllɑ# | 72 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#ˌɑɣʷet͡ʃjˈɛllɑ# | 74 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#ˌɑɣʷet͡ʃˈɛllɑ# | 78 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+*#ˌɑvet͡ʃˈɛllɑ# | 82 : ɣʷ > v 
+Proto-Ibero-Romance stage form : *#ˌɑvet͡ʃˈɛllɑ#
+*#ˌɑved͡ʒˈɛllɑ# | 120 : [-cont] > [+voi] / [+syl] __ [+son]
+*#ˌɑved͡ʒˈɛellɑ# | 141 : ∅ > e / [-tense,+prim] __
+*#ˌɑved͡ʒjˈellɑ# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#ˌɑved͡zjˈellɑ# | 158 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+*#ˌɑved͡zjˈeʎɑ# | 169 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
+*#ˌɑvd͡zjˈeʎɑ# | 171 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
+Old Spanish stage form : *#ˌɑvd͡zjˈeʎɑ#
+*#ˌɑvd͡zjˈiʎɑ# | 203 : [-hi,-lo,+syl,+front] > [+hi] / j __ ʎ
+*#ˌɑvd͡zˈiʎɑ# | 215 : [-syl,-cons,+hi,+front] > ∅ / __ [+hi,+front]
+*#ˌɑd͡zˈiʎɑ# | 228 : [-son] > ∅ / __ [+delrel]
+*#ˌɑz̪ˈiʎɑ# | 243 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+*#ˌɑs̪ˈiʎɑ# | 244 : [+strid] > [-voi] 
+Middle Spanish stage form : *#ˌɑs̪ˈiʎɑ#
+*#ˌɑθˈiʎɑ# | 252 : s̪ > θ 
+*#ɑθˈiʎɑ# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+*#ɑθˈiʝɑ# | 257 : ʎ > ʝ 
+Final form : *#ɑθˈiʝɑ#

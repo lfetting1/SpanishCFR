@@ -1,20 +1,22 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4351:
-... >>> *#t̪ɾiθˈɑɾ# ( GOLD : #t̪ɾiθˈɑɾ#) :
-... 
-Late Latin stage form : ...
-*#t̪riːt̪jˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#t̪riːt̪jˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#t̪rit̪jˈɑre# | 61 : [+syl] > [-long,-splng] 
-*#t̪rit͡ʃjˈɑre# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#t̪rit͡ʃˈɑre# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#t̪rit͡ʃˈɑre#
-*#t̪rid͡ʒˈɑre# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#t̪rid͡zˈɑre# | 168 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-*#t̪ɾid͡zˈɑɾe# | 170 : r > ɾ 
-Old Spanish stage form : *#t̪ɾid͡zˈɑɾe#
-*#t̪ɾid͡zˈɑɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-*#t̪ɾiz̪ˈɑɾ# | 286 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-*#t̪ɾis̪ˈɑɾ# | 287 : [+strid] > [-voi] 
-Middle Spanish stage form : *#t̪ɾis̪ˈɑɾ#
-*#t̪ɾiθˈɑɾ# | 293 : s̪ > θ 
-Final form : *#t̪ɾiθˈɑɾ#
+#rˌewˈersum# >>> *#rebjˈeso# ( GOLD : #rebˈes#) :
+r ˌe w ˈe r s u m 
+Late Latin stage form : *#rˌewˈersum#
+*#rˌeɣʷˈersum# | 11 : w > ɣʷ / __ [+syl]
+*#rˌeɣʷˈersu# | 28 : [+nas] > ∅ / [-stres] __ #
+*#rˌeɣʷˈessu# | 33 : r > s / __ s
+*#rˌɛɣʷˈɛssu# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#rˌeɣʷˈɛssu# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#rˌeɣʷˈɛsso# | 52 : [+syl,-long] > [-hi] 
+*#rˌevˈɛsso# | 82 : ɣʷ > v 
+Proto-Ibero-Romance stage form : *#rˌevˈɛsso#
+*#rˌevˈɛesso# | 141 : ∅ > e / [-tense,+prim] __
+*#rˌevjˈesso# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#rˌevjˈeso# | 151 : [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel] > ∅ / __ [-son,αcor,βcont,ɣback,θlab,σfront,ɷhi,ŋnas,ʎlat,ðdistr,Adelrel]
+*#ɾˌevjˈeso# | 160 : r > ɾ 
+*#rˌevjˈeso# | 162 : ɾ > r / # __
+Old Spanish stage form : *#rˌevjˈeso#
+*#rˌebjˈeso# | 226 : v > b / __ ( ɾ ) [-cons]
+Middle Spanish stage form : *#rˌebjˈeso#
+*#rebjˈeso# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#rebjˈeso#

@@ -1,17 +1,25 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 445:
-#kˈin̪n̪um# >>> *#θˈeɲo# ( GOLD : #θˈeɲo#) :
-k ˈi n̪ n̪ u m 
-Late Latin stage form : *#kˈin̪n̪um#
-*#kˈin̪n̪u# | 35 : [+nas] > ∅ / [-stres] __ #
-*#kˈen̪n̪o# | 60 : [+syl,-long] > [-hi] 
-*#kjˈen̪n̪o# | 80 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
-*#t͡ʃjˈen̪n̪o# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#t͡ʃˈen̪n̪o# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#t͡ʃˈen̪n̪o#
-*#t͡sˈen̪n̪o# | 168 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-*#t͡sˈeɲo# | 179 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
-Old Spanish stage form : *#t͡sˈeɲo#
-*#s̪ˈeɲo# | 286 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-Middle Spanish stage form : *#s̪ˈeɲo#
-*#θˈeɲo# | 293 : s̪ > θ 
-Final form : *#θˈeɲo#
+#kˌirkˈellum# >>> *#θeɾθˈiʝo# ( GOLD : #θɑɾθˈiʝo#) :
+k ˌi r k ˈe l l u m 
+Late Latin stage form : *#kˌirkˈellum#
+*#kˌirkˈellu# | 28 : [+nas] > ∅ / [-stres] __ #
+*#kˌirkˈɛllu# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#kˌerkˈɛllo# | 52 : [+syl,-long] > [-hi] 
+*#kjˌerkjˈɛllo# | 72 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#t͡ʃjˌert͡ʃjˈɛllo# | 74 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#t͡ʃˌert͡ʃˈɛllo# | 78 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#t͡ʃˌert͡ʃˈɛllo#
+*#t͡ʃˌert͡ʃˈɛello# | 141 : ∅ > e / [-tense,+prim] __
+*#t͡ʃˌert͡ʃjˈello# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#t͡sˌert͡sjˈello# | 158 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+*#t͡sˌeɾt͡sjˈello# | 160 : r > ɾ 
+*#t͡sˌeɾt͡sjˈeʎo# | 169 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
+Old Spanish stage form : *#t͡sˌeɾt͡sjˈeʎo#
+*#t͡sˌeɾt͡sjˈiʎo# | 203 : [-hi,-lo,+syl,+front] > [+hi] / j __ ʎ
+*#t͡sˌeɾt͡sˈiʎo# | 215 : [-syl,-cons,+hi,+front] > ∅ / __ [+hi,+front]
+*#s̪ˌeɾs̪ˈiʎo# | 243 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#s̪ˌeɾs̪ˈiʎo#
+*#θˌeɾθˈiʎo# | 252 : s̪ > θ 
+*#θeɾθˈiʎo# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+*#θeɾθˈiʝo# | 257 : ʎ > ʝ 
+Final form : *#θeɾθˈiʝo#

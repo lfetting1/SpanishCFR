@@ -1,20 +1,23 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1247:
-#t̪ˌeksˈeːre# >>> *#t̪exˈeɾ# ( GOLD : #t̪exˈeɾ#) :
-t̪ ˌe k s ˈeː r e 
-Late Latin stage form : *#t̪ˌeksˈeːre#
-*#t̪ˌexsˈeːre# | 39 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#t̪ˌɛxsˈeːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#t̪ˌexsˈeːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#t̪ˌexsˈere# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#t̪ˌexsˈere#
-*#t̪ˌejsˈere# | 140 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
-*#t̪ˌejsˈeɾe# | 170 : r > ɾ 
-Old Spanish stage form : *#t̪ˌejsˈeɾe#
-*#t̪ˌejʃˈeɾe# | 235 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
-*#t̪ˌeːʃˈeɾe# | 237 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
-*#t̪ˌeʃˈeɾe# | 238 : [+syl] > [-long,-splng] 
-*#t̪ˌeʃˈeɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#t̪ˌeʃˈeɾ#
-*#t̪ˌexˈeɾ# | 292 : ʃ > x 
-*#t̪exˈeɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#t̪exˈeɾ#
+#wˈeklum# >>> *#bˈexo# ( GOLD : #bjˈexo#) :
+w ˈe k l u m 
+Late Latin stage form : *#wˈeklum#
+*#ɣʷˈeklum# | 11 : w > ɣʷ / __ [+syl]
+*#ɣʷˈeklu# | 28 : [+nas] > ∅ / [-stres] __ #
+*#ɣʷˈexlu# | 32 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
+*#ɣʷˈɛxlu# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#ɣʷˈɛxlo# | 52 : [+syl,-long] > [-hi] 
+*#ɣʷˈɛjlo# | 60 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+lat]
+*#ɣʷˈɛjʎo# | 63 : [+lat] > ʎ / j __
+*#ɣʷˈɛʎo# | 80 : [-syl,-cons,+hi,+front] > ∅ / __ [+front,+cons]
+*#vˈɛʎo# | 82 : ɣʷ > v 
+Proto-Ibero-Romance stage form : *#vˈɛʎo#
+*#vˈeʎo# | 138 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
+*#vˈed͡ʒo# | 167 : ʎ > d͡ʒ / [+syl] __
+*#vˈeʒo# | 168 : d͡ʒ > ʒ 
+Old Spanish stage form : *#vˈeʒo#
+*#bˈeʒo# | 226 : v > b / __ ( ɾ ) [-cons]
+*#bˈeʃo# | 244 : [+strid] > [-voi] 
+Middle Spanish stage form : *#bˈeʃo#
+*#bˈexo# | 251 : ʃ > x 
+Final form : *#bˈexo#

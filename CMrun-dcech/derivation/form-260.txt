@@ -1,19 +1,22 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 260:
-#fˌoe̯t̪ibˈun̪d̪um# >>> *#ed̪bˈon̪d̪o# ( GOLD : #ed̪jˈon̪d̪o#) :
-f ˌo e̯ t̪ i b ˈu n̪ d̪ u m 
-Late Latin stage form : *#fˌoe̯t̪ibˈun̪d̪um#
-*#fˌee̯t̪ibˈun̪d̪um# | 20 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
-*#fˌeːt̪ibˈun̪d̪um# | 21 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
-*#fˌeːt̪ibˈun̪d̪u# | 35 : [+nas] > ∅ / [-stres] __ #
-*#fˌeːt̪ebˈon̪d̪o# | 60 : [+syl,-long] > [-hi] 
-*#fˌet̪ebˈon̪d̪o# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#fˌet̪ebˈon̪d̪o#
-*#fˌed̪ebˈon̪d̪o# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#ɸˌed̪ebˈon̪d̪o# | 162 : f > ɸ / __ [+syl]
-Old Spanish stage form : *#ɸˌed̪ebˈon̪d̪o#
-*#hˌed̪ebˈon̪d̪o# | 183 : ɸ > h / __ [+syl]
-*#hˌed̪bˈon̪d̪o# | 192 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
-Middle Spanish stage form : *#hˌed̪bˈon̪d̪o#
-*#ˌed̪bˈon̪d̪o# | 289 : h > ∅ 
-*#ed̪bˈon̪d̪o# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#ed̪bˈon̪d̪o#
+#fˌorˈɑːmin̪em# >>> *#oɾˈɑmbɾe# ( GOLD : #oɾˈɑmbɾe#) :
+f ˌo r ˈɑː m i n̪ e m 
+Late Latin stage form : *#fˌorˈɑːmin̪em#
+*#fˌorˈɑːmin̪e# | 28 : [+nas] > ∅ / [-stres] __ #
+*#fˌorˈɑːmin̪ɛ# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#fˌɔrˈɑːmin̪ɛ# | 48 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#fˌorˈɑːmin̪e# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#fˌorˈɑːmen̪e# | 52 : [+syl,-long] > [-hi] 
+*#fˌorˈɑmen̪e# | 53 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#fˌorˈɑmen̪e#
+*#ɸˌorˈɑmen̪e# | 152 : f > ɸ / __ [+syl]
+*#ɸˌoɾˈɑmen̪e# | 160 : r > ɾ 
+*#ɸˌoɾˈɑmn̪e# | 172 : [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @
+Old Spanish stage form : *#ɸˌoɾˈɑmn̪e#
+*#hˌoɾˈɑmn̪e# | 179 : ɸ > h / __ [+syl]
+*#hˌoɾˈɑmɾe# | 238 : n̪ > ɾ / [+nas,-cor] __
+*#hˌoɾˈɑmbɾe# | 241 : {m;n̪;l} > {m b;n̪ d̪;l d̪} / __ [+cor,+son,-lat,-nas]
+Middle Spanish stage form : *#hˌoɾˈɑmbɾe#
+*#ˌoɾˈɑmbɾe# | 248 : h > ∅ 
+*#oɾˈɑmbɾe# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#oɾˈɑmbɾe#

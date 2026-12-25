@@ -1,15 +1,22 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 66:
-#d̪ˌeskʷˌɑmˈɑːre# >>> *#d̪eskwɑmˈɑɾ# ( GOLD : #d̪eskɑmˈɑɾ#) :
-d̪ ˌe s kʷ ˌɑ m ˈɑː r e 
-Late Latin stage form : *#d̪ˌeskʷˌɑmˈɑːre#
-*#d̪ˌɛskʷˌɑmˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#d̪ˌeskʷˌɑmˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#d̪ˌeskʷˌɑmˈɑre# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#d̪ˌeskʷˌɑmˈɑre#
-*#d̪ˌeskʷˌɑmˈɑɾe# | 170 : r > ɾ 
-Old Spanish stage form : *#d̪ˌeskʷˌɑmˈɑɾe#
-*#d̪ˌeskwˌɑmˈɑɾe# | 264 : {kʷ;ɡʷ} > {k w;ɡ w} 
-*#d̪ˌeskwˌɑmˈɑɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#d̪ˌeskwˌɑmˈɑɾ#
-*#d̪eskwɑmˈɑɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#d̪eskwɑmˈɑɾ#
+#d̪ˈekimum# >>> *#d̪jˈeθmo# ( GOLD : #d̪jˈeθmo#) :
+d̪ ˈe k i m u m 
+Late Latin stage form : *#d̪ˈekimum#
+*#d̪ˈekimu# | 28 : [+nas] > ∅ / [-stres] __ #
+*#d̪ˈɛkimu# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#d̪ˈɛkemo# | 52 : [+syl,-long] > [-hi] 
+*#d̪ˈɛkjemo# | 72 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#d̪ˈɛt͡ʃjemo# | 74 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#d̪ˈɛt͡ʃemo# | 78 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+Proto-Ibero-Romance stage form : *#d̪ˈɛt͡ʃemo#
+*#d̪ˈɛd͡ʒemo# | 120 : [-cont] > [+voi] / [+syl] __ [+son]
+*#d̪ˈɛed͡ʒemo# | 141 : ∅ > e / [-tense,+prim] __
+*#d̪jˈed͡ʒemo# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#d̪jˈed͡zemo# | 158 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+*#d̪jˈed͡zmo# | 172 : [-lo,-hi,+syl,-stres] > ∅ / [+prim] [+cons] __ [+cons] @
+Old Spanish stage form : *#d̪jˈed͡zmo#
+*#d̪jˈez̪mo# | 243 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+*#d̪jˈes̪mo# | 244 : [+strid] > [-voi] 
+Middle Spanish stage form : *#d̪jˈes̪mo#
+*#d̪jˈeθmo# | 252 : s̪ > θ 
+Final form : *#d̪jˈeθmo#

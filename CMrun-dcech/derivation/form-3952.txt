@@ -1,15 +1,18 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3952:
-#prˈae̯miɑ# >>> ... ( GOLD : ...) :
-p r ˈa e̯ m i ɑ 
-Late Latin stage form : *#prˈae̯miɑ#
-*#prˈɛe̯miɑ# | 20 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
-*#prˈɛːmiɑ# | 21 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
-*#prˈɛːmjɑ# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#prˈɛmjɑ# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#prˈɛmjɑ#
-*#prˈemjɑ# | 145 : [+syl,-tense] > [+tense,-cons,-lat,+cont,0delrel] / __ ( @ ) ( @ ) [+hi,+front]
-*#pɾˈemjɑ# | 170 : r > ɾ 
-Old Spanish stage form : *#pɾˈemjɑ#
-*#pɾˈimjɑ# | 262 : [+syl,-lo,-hi] > [+hi] / __ [-syl,+son] [-cons,-syl]
-Middle Spanish stage form : *#pɾˈimjɑ#
-Final form : ...
+#rˌepˈullum# >>> *#rebˈoʝo# ( GOLD : #rebˈoʝo#) :
+r ˌe p ˈu l l u m 
+Late Latin stage form : *#rˌepˈullum#
+*#rˌepˈullu# | 28 : [+nas] > ∅ / [-stres] __ #
+*#rˌɛpˈullu# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#rˌepˈullu# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#rˌepˈollo# | 52 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#rˌepˈollo#
+*#rˌebˈollo# | 120 : [-cont] > [+voi] / [+syl] __ [+son]
+*#ɾˌebˈollo# | 160 : r > ɾ 
+*#rˌebˈollo# | 162 : ɾ > r / # __
+*#rˌebˈoʎo# | 169 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
+Old Spanish stage form : *#rˌebˈoʎo#
+Middle Spanish stage form : *#rˌebˈoʎo#
+*#rebˈoʎo# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+*#rebˈoʝo# | 257 : ʎ > ʝ 
+Final form : *#rebˈoʝo#

@@ -1,18 +1,19 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 702:
-#kˌɑpˈit̪iɑ# >>> *#kɑbˈeθɑ# ( GOLD : #kɑbˈeθɑ#) :
-k ˌɑ p ˈi t̪ i ɑ 
-Late Latin stage form : *#kˌɑpˈit̪iɑ#
-*#kˌɑpˈit̪jɑ# | 46 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
-*#kˌɑpˈet̪jɑ# | 60 : [+syl,-long] > [-hi] 
-*#kˌɑpˈet͡ʃjɑ# | 82 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
-*#kˌɑpˈet͡ʃɑ# | 87 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
-Proto-Ibero-Romance stage form : *#kˌɑpˈet͡ʃɑ#
-*#kˌɑbˈed͡ʒɑ# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#kˌɑbˈed͡zɑ# | 168 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
-Old Spanish stage form : *#kˌɑbˈed͡zɑ#
-*#kˌɑbˈez̪ɑ# | 286 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
-*#kˌɑbˈes̪ɑ# | 287 : [+strid] > [-voi] 
-Middle Spanish stage form : *#kˌɑbˈes̪ɑ#
-*#kˌɑbˈeθɑ# | 293 : s̪ > θ 
-*#kɑbˈeθɑ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#kɑbˈeθɑ#
+#kˌɑt̪ˈellum# >>> *#kɑd̪ˈiʝo# ( GOLD : #kɑd̪ˈiʝo#) :
+k ˌɑ t̪ ˈe l l u m 
+Late Latin stage form : *#kˌɑt̪ˈellum#
+*#kˌɑt̪ˈellu# | 28 : [+nas] > ∅ / [-stres] __ #
+*#kˌɑt̪ˈɛllu# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#kˌɑt̪ˈɛllo# | 52 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#kˌɑt̪ˈɛllo#
+*#kˌɑd̪ˈɛllo# | 120 : [-cont] > [+voi] / [+syl] __ [+son]
+*#kˌɑd̪ˈɛello# | 141 : ∅ > e / [-tense,+prim] __
+*#kˌɑd̪jˈello# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#kˌɑd̪jˈeʎo# | 169 : {l l;n̪ n̪;ɲ ɲ} > {ʎ;ɲ;ɲ} / __ [+syl]
+Old Spanish stage form : *#kˌɑd̪jˈeʎo#
+*#kˌɑd̪jˈiʎo# | 203 : [-hi,-lo,+syl,+front] > [+hi] / j __ ʎ
+*#kˌɑd̪ˈiʎo# | 215 : [-syl,-cons,+hi,+front] > ∅ / __ [+hi,+front]
+Middle Spanish stage form : *#kˌɑd̪ˈiʎo#
+*#kɑd̪ˈiʎo# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+*#kɑd̪ˈiʝo# | 257 : ʎ > ʝ 
+Final form : *#kɑd̪ˈiʝo#

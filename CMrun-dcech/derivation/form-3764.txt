@@ -1,19 +1,17 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3764:
-#prˌae̯n̪ˌoːmin̪ˈɑːt̪um# >>> ... ( GOLD : ...) :
-p r ˌa e̯ n̪ ˌoː m i n̪ ˈɑː t̪ u m 
-Late Latin stage form : *#prˌae̯n̪ˌoːmin̪ˈɑːt̪um#
-*#prˌɛe̯n̪ˌoːmin̪ˈɑːt̪um# | 20 : {a;o;ˈa;ˈo;ˌa;ˌo} > {ɛ;e;ˈɛ;ˈe;ˌɛ;ˌe} / __ e̯
-*#prˌɛːn̪ˌoːmin̪ˈɑːt̪um# | 21 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅
-*#prˌɛːn̪ˌoːmin̪ˈɑːt̪u# | 35 : [+nas] > ∅ / [-stres] __ #
-*#prˌeːn̪ˌoːmin̪ˈɑːt̪u# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#prˌeːn̪ˌoːmen̪ˈɑːt̪o# | 60 : [+syl,-long] > [-hi] 
-*#prˌen̪ˌomen̪ˈɑt̪o# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#prˌen̪ˌomen̪ˈɑt̪o#
-*#prˌen̪ˌomen̪ˈɑd̪o# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#pɾˌen̪ˌomen̪ˈɑd̪o# | 170 : r > ɾ 
-Old Spanish stage form : *#pɾˌen̪ˌomen̪ˈɑd̪o#
-*#pɾˌen̪ˌomn̪ˈɑd̪o# | 192 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
-*#pɾˌen̪ˌomɾˈɑd̪o# | 281 : n̪ > ɾ / [+nas,-cor] __
-*#pɾˌen̪ˌombɾˈɑd̪o# | 284 : {m;n̪;l} > {m b;n̪ d̪;l d̪} / __ [+cor,+son,-lat,-nas]
-Middle Spanish stage form : *#pɾˌen̪ˌombɾˈɑd̪o#
-Final form : ...
+#pˌɑn̪d̪ˈoːrium# >>> *#pɑn̪d̪wˈeɾo# ( GOLD : #pɑn̪d̪ˈeɾo#) :
+p ˌɑ n̪ d̪ ˈoː r i u m 
+Late Latin stage form : *#pˌɑn̪d̪ˈoːrium#
+*#pˌɑn̪d̪ˈoːriu# | 28 : [+nas] > ∅ / [-stres] __ #
+*#pˌɑn̪d̪ˈoːrju# | 39 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#pˌɑn̪d̪ˈoːrjo# | 52 : [+syl,-long] > [-hi] 
+*#pˌɑn̪d̪ˈorjo# | 53 : [+syl] > [-long,-splng] 
+*#pˌɑn̪d̪ˈoe̯rjo# | 96 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
+*#pˌɑn̪d̪ˈojro# | 100 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
+Proto-Ibero-Romance stage form : *#pˌɑn̪d̪ˈojro#
+*#pˌɑn̪d̪ˈojɾo# | 160 : r > ɾ 
+Old Spanish stage form : *#pˌɑn̪d̪ˈojɾo#
+*#pˌɑn̪d̪wˈeɾo# | 221 : [+syl,-lo,αstres,βprim,ɣhi,+back] [-cons,-syl,+hi] > [-syl,+hi,0stres,0prim] [+syl,αstres,βprim,ɣhi,+son]/ __ @
+Middle Spanish stage form : *#pˌɑn̪d̪wˈeɾo#
+*#pɑn̪d̪wˈeɾo# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#pɑn̪d̪wˈeɾo#

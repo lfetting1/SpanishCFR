@@ -1,18 +1,20 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1143:
-#sˌekuːrit̪ˈɑːt̪em# >>> *#seɡuɾd̪ˈɑd̪# ( GOLD : #seɡuɾid̪ˈɑd̪#) :
-s ˌe k uː r i t̪ ˈɑː t̪ e m 
-Late Latin stage form : *#sˌekuːrit̪ˈɑːt̪em#
-*#sˌekuːrit̪ˈɑːt̪e# | 35 : [+nas] > ∅ / [-stres] __ #
-*#sˌɛkuːrit̪ˈɑːt̪ɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#sˌekuːrit̪ˈɑːt̪e# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#sˌekuːret̪ˈɑːt̪e# | 60 : [+syl,-long] > [-hi] 
-*#sˌekuret̪ˈɑt̪e# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#sˌekuret̪ˈɑt̪e#
-*#sˌeɡured̪ˈɑd̪e# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#sˌeɡuɾed̪ˈɑd̪e# | 170 : r > ɾ 
-Old Spanish stage form : *#sˌeɡuɾed̪ˈɑd̪e#
-*#sˌeɡuɾd̪ˈɑd̪e# | 192 : [-lo,-hi,+syl,-stres] > ∅ / [+cont] [+cons] __ [+cons,-front] ( [-cons] )* [+prim] @
-*#sˌeɡuɾd̪ˈɑd̪# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#sˌeɡuɾd̪ˈɑd̪#
-*#seɡuɾd̪ˈɑd̪# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#seɡuɾd̪ˈɑd̪#
+#st̪ˈerkorem# >>> *#est̪jˈeɾkol# ( GOLD : #est̪jˈeɾkol#) :
+s t̪ ˈe r k o r e m 
+Late Latin stage form : *#st̪ˈerkorem#
+*#s̪t̪ˈerkorem# | 13 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
+*#s̪t̪ˈerkore# | 28 : [+nas] > ∅ / [-stres] __ #
+*#s̪t̪ˈɛrkorɛ# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#s̪t̪ˈɛrkɔrɛ# | 48 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#s̪t̪ˈɛrkore# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+Proto-Ibero-Romance stage form : *#s̪t̪ˈɛrkore#
+*#s̪t̪ˈɛerkore# | 141 : ∅ > e / [-tense,+prim] __
+*#s̪t̪jˈerkore# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#es̪t̪jˈerkore# | 159 : ∅ > e / # __ [+strid,+cont,+ant,-lab] [-cont,-delrel]
+*#es̪t̪jˈeɾkoɾe# | 160 : r > ɾ 
+Old Spanish stage form : *#es̪t̪jˈeɾkoɾe#
+*#es̪t̪jˈeɾkoɾ# | 230 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+*#est̪jˈeɾkoɾ# | 245 : s̪ > s / __ [-son,-back]
+Middle Spanish stage form : *#est̪jˈeɾkoɾ#
+*#est̪jˈeɾkol# | 254 : ɾ > l / [+prim] ( [-syl] ) ɾ ( [-syl] )* [+syl,-stres] __ #
+Final form : *#est̪jˈeɾkol#

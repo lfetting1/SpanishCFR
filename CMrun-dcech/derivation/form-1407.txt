@@ -1,16 +1,22 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 1407:
-#ˌɑbˈyssmos# >>> *#ɑbˈesmos# ( GOLD : #ɑbˈismo#) :
-ˌɑ b ˈy s s m o s 
-*#ˌɑbˈissmos# | 4 : [+front] > [-round,-lab] 
-Late Latin stage form : *#ˌɑbˈissmos#
-*#ˌɑbˈismos# | 38 : [+cons] > ∅ / __ [+strid,+cor] [+cons]
-*#ˌɑbˈismɔs# | 55 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
-*#ˌɑbˈismos# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ˌɑbˈesmos# | 60 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#ˌɑbˈesmos#
-*#ˌɑbˈezmos# | 126 : [-son,+cont] > [+voi] / [-cons] __ [+son]
-Old Spanish stage form : *#ˌɑbˈezmos#
-*#ˌɑbˈesmos# | 287 : [+strid] > [-voi] 
-Middle Spanish stage form : *#ˌɑbˈesmos#
-*#ɑbˈesmos# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#ɑbˈesmos#
+#ˌɑrˈeolɑm# >>> *#iɾwˈelɑ# ( GOLD : #iɾwˈelɑ#) :
+ˌɑ r ˈe o l ɑ m 
+Late Latin stage form : *#ˌɑrˈeolɑm#
+*#ˌɑrˈeolɑ# | 28 : [+nas] > ∅ / [-stres] __ #
+*#ˌɑreˈolɑ# | 36 : [+prim,-lo] [-stres] > [-stres,-prim,+syl,+son] [+prim,+stres,+syl,+son]/ __ [-strid,+cor]
+*#ˌɑrjˈolɑ# | 46 : [+syl,-prim,-lo,-back] > [-syl,-long,+hi,0stres,0prim,-splng] / __ [+syl,+back]
+*#ˌɑrjˈɔlɑ# | 48 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#ˌɑe̯rjˈɔlɑ# | 96 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
+*#ˌɑjrˈɔlɑ# | 100 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
+Proto-Ibero-Romance stage form : *#ˌɑjrˈɔlɑ#
+*#ˌɑjrˈɔelɑ# | 141 : ∅ > e / [-tense,+prim] __
+*#ˌɑjrwˈelɑ# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+*#ˌɑjɾwˈelɑ# | 160 : r > ɾ 
+*#ˌejɾwˈelɑ# | 176 : {ɑ j;ˌɑ j;ˈɑ j} > {e j;ˌe j;ˈe j} / __ [+cons]
+Old Spanish stage form : *#ˌejɾwˈelɑ#
+*#ˌeːɾwˈelɑ# | 207 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
+*#ˌeɾwˈelɑ# | 208 : [+syl] > [-long,-splng] 
+*#ˌiɾwˈelɑ# | 222 : [+syl,-lo,-hi] > [+hi] / __ [-syl,+son] [-cons,-syl]
+Middle Spanish stage form : *#ˌiɾwˈelɑ#
+*#iɾwˈelɑ# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#iɾwˈelɑ#

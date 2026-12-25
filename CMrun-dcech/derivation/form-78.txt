@@ -1,17 +1,19 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 78:
-#d̪ˌekst̪rˈɑːlis# >>> *#d̪est̪ɾˈɑles# ( GOLD : #d̪est̪ɾˈɑl#) :
-d̪ ˌe k s t̪ r ˈɑː l i s 
-Late Latin stage form : *#d̪ˌekst̪rˈɑːlis#
-*#d̪ˌeks̪t̪rˈɑːlis# | 19 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#d̪ˌes̪t̪rˈɑːlis# | 38 : [+cons] > ∅ / __ [+strid,+cor] [+cons]
-*#d̪ˌɛs̪t̪rˈɑːlis# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#d̪ˌes̪t̪rˈɑːlis# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#d̪ˌes̪t̪rˈɑːles# | 60 : [+syl,-long] > [-hi] 
-*#d̪ˌes̪t̪rˈɑles# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#d̪ˌes̪t̪rˈɑles#
-*#d̪ˌes̪t̪ɾˈɑles# | 170 : r > ɾ 
-Old Spanish stage form : *#d̪ˌes̪t̪ɾˈɑles#
-*#d̪ˌest̪ɾˈɑles# | 288 : s̪ > s / __ [-son,-back]
-Middle Spanish stage form : *#d̪ˌest̪ɾˈɑles#
-*#d̪est̪ɾˈɑles# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#d̪est̪ɾˈɑles#
+#d̪ˌeːspˌekt̪ˈɑːre# >>> *#d̪espet͡ʃˈɑɾ# ( GOLD : #d̪espet͡ʃˈɑɾ#) :
+d̪ ˌeː s p ˌe k t̪ ˈɑː r e 
+Late Latin stage form : *#d̪ˌeːspˌekt̪ˈɑːre#
+*#d̪ˌeːspˌext̪ˈɑːre# | 32 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
+*#d̪ˌeːspˌɛxt̪ˈɑːrɛ# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#d̪ˌeːspˌext̪ˈɑːre# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#d̪ˌespˌext̪ˈɑre# | 53 : [+syl] > [-long,-splng] 
+Proto-Ibero-Romance stage form : *#d̪ˌespˌext̪ˈɑre#
+*#d̪ˌespˌejt̪ˈɑre# | 133 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
+*#d̪ˌespˌejt̪ˈɑɾe# | 160 : r > ɾ 
+Old Spanish stage form : *#d̪ˌespˌejt̪ˈɑɾe#
+*#d̪ˌespˌejt͡ʃˈɑɾe# | 205 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
+*#d̪ˌespˌeːt͡ʃˈɑɾe# | 207 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
+*#d̪ˌespˌet͡ʃˈɑɾe# | 208 : [+syl] > [-long,-splng] 
+*#d̪ˌespˌet͡ʃˈɑɾ# | 230 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+Middle Spanish stage form : *#d̪ˌespˌet͡ʃˈɑɾ#
+*#d̪espet͡ʃˈɑɾ# | 256 : [-prim] > [-stres,-prim,+syl,+son] 
+Final form : *#d̪espet͡ʃˈɑɾ#

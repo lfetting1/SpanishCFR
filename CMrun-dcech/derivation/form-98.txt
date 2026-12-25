@@ -1,22 +1,15 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 98:
-#d̪ˌisd̪ˌiɡn̪ˈɑːre# >>> *#d̪est̪eɲˈɑɾ# ( GOLD : #d̪esd̪eɲˈɑɾ#) :
-d̪ ˌi s d̪ ˌi ɡ n̪ ˈɑː r e 
-Late Latin stage form : *#d̪ˌisd̪ˌiɡn̪ˈɑːre#
-*#d̪ˌis̪d̪ˌiɡn̪ˈɑːre# | 19 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#d̪ˌis̪d̪ˌiɣn̪ˈɑːre# | 39 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
-*#d̪ˌis̪d̪ˌiɣn̪ˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#d̪ˌis̪d̪ˌiɣn̪ˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#d̪ˌes̪d̪ˌeɣn̪ˈɑːre# | 60 : [+syl,-long] > [-hi] 
-*#d̪ˌes̪d̪ˌeɣn̪ˈɑre# | 61 : [+syl] > [-long,-splng] 
-*#d̪ˌes̪d̪ˌejn̪ˈɑre# | 67 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,+nas]
-*#d̪ˌes̪d̪ˌejɲˈɑre# | 69 : [+nas,+cor] > ɲ / j __
-*#d̪ˌes̪d̪ˌeɲˈɑre# | 89 : [-syl,-cons,+hi,+front] > ∅ / __ [+front,+cons]
-Proto-Ibero-Romance stage form : *#d̪ˌes̪d̪ˌeɲˈɑre#
-*#d̪ˌes̪d̪ˌeɲˈɑɾe# | 170 : r > ɾ 
-Old Spanish stage form : *#d̪ˌes̪d̪ˌeɲˈɑɾe#
-*#d̪ˌes̪t̪ˌeɲˈɑɾe# | 218 : [-son] > [-voi] / [-voi] __
-*#d̪ˌes̪t̪ˌeɲˈɑɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-*#d̪ˌest̪ˌeɲˈɑɾ# | 288 : s̪ > s / __ [-son,-back]
-Middle Spanish stage form : *#d̪ˌest̪ˌeɲˈɑɾ#
-*#d̪est̪eɲˈɑɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#d̪est̪eɲˈɑɾ#
+#d̪ˈikt̪um# >>> *#d̪ˈet͡ʃo# ( GOLD : #d̪ˈit͡ʃo#) :
+d̪ ˈi k t̪ u m 
+Late Latin stage form : *#d̪ˈikt̪um#
+*#d̪ˈikt̪u# | 28 : [+nas] > ∅ / [-stres] __ #
+*#d̪ˈixt̪u# | 32 : [+back,+cons,-cont] > [+cont,0delrel] / [+syl] __ [+cons,-back]
+*#d̪ˈext̪o# | 52 : [+syl,-long] > [-hi] 
+Proto-Ibero-Romance stage form : *#d̪ˈext̪o#
+*#d̪ˈejt̪o# | 133 : [+cons,+hi,-round] > j / [+syl] __ [+cons,-back,-son]
+Old Spanish stage form : *#d̪ˈejt̪o#
+*#d̪ˈejt͡ʃo# | 205 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
+*#d̪ˈeːt͡ʃo# | 207 : [+syl,αfront,βround] [-syl,-cons,αfront,βround] > [+long] ∅/ __ ( @ )* [+syl]
+*#d̪ˈet͡ʃo# | 208 : [+syl] > [-long,-splng] 
+Middle Spanish stage form : *#d̪ˈet͡ʃo#
+Final form : *#d̪ˈet͡ʃo#

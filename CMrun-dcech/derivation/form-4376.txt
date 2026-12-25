@@ -1,15 +1,22 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 4376:
-#ˌuːn̪kt̪ˈɑːre# >>> *#un̪t̪ˈɑɾ# ( GOLD : #un̪t̪ˈɑɾ#) :
-ˌuː n̪ k t̪ ˈɑː r e 
-*#ˌuːn̪t̪ˈɑːre# | 8 : [+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi]
-Late Latin stage form : *#ˌuːn̪t̪ˈɑːre#
-*#ˌuːn̪t̪ˈɑːrɛ# | 54 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
-*#ˌuːn̪t̪ˈɑːre# | 58 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
-*#ˌun̪t̪ˈɑre# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#ˌun̪t̪ˈɑre#
-*#ˌun̪t̪ˈɑɾe# | 170 : r > ɾ 
-Old Spanish stage form : *#ˌun̪t̪ˈɑɾe#
-*#ˌun̪t̪ˈɑɾ# | 269 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
-Middle Spanish stage form : *#ˌun̪t̪ˈɑɾ#
-*#un̪t̪ˈɑɾ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#un̪t̪ˈɑɾ#
+... >>> ... ( GOLD : ...) :
+... 
+Late Latin stage form : ...
+*#reɣʷˌiːɣʷiːskulˈɑːre# | 11 : w > ɣʷ / __ [+syl]
+*#reɣʷˌiːɣʷiːsklˈɑːre# | 18 : [+syl,-prim,-lo,-long] > ∅ / [-cons] ( [-syl] )* [-syl,-lab] __ [+son,+cons,+lat] [+prim]
+*#rɛɣʷˌiːɣʷiːsklˈɑːrɛ# | 47 : [+syl,-long,-hi,-lo,+front] > [-tense,-cons,-lat,+cont,0delrel] 
+*#reɣʷˌiːɣʷiːsklˈɑːre# | 51 : [-lo,-hi,-tense,+syl,-prim] > [+tense,-cons,-lat,+cont,0delrel] 
+*#reɣʷˌiɣʷisklˈɑre# | 53 : [+syl] > [-long,-splng] 
+*#revˌivisklˈɑre# | 82 : ɣʷ > v 
+Proto-Ibero-Romance stage form : *#revˌivisklˈɑre#
+*#revˌiviskʎˈɑre# | 148 : [+lat] > ʎ / [-son] __ [-round]
+*#ɾevˌiviskʎˈɑɾe# | 160 : r > ɾ 
+*#revˌiviskʎˈɑɾe# | 162 : ɾ > r / # __
+Old Spanish stage form : *#revˌiviskʎˈɑɾe#
+*#revˌivist͡ʃˈɑɾe# | 185 : [-voi,+cons] [+lat] > t͡ʃ/ @ __
+*#rebˌibist͡ʃˈɑɾe# | 226 : v > b / __ ( ɾ ) [-cons]
+*#rebˌebist͡ʃˈɑɾe# | 227 : [+syl,+hi] > [-hi] / __ ( [+cons] ) ( [+cons] ) [+hi,+front,+syl]
+*#rebˌebit͡ʃˈɑɾe# | 228 : [-son] > ∅ / __ [+delrel]
+*#rebˌebit͡ʃˈɑɾ# | 230 : e > ∅ / [+syl] [+cor,+ant,-cont,+voi] __ #
+Middle Spanish stage form : *#rebˌebit͡ʃˈɑɾ#
+Final form : ...

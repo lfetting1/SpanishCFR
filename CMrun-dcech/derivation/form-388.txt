@@ -1,18 +1,19 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 388:
-#ˌimpˈulsɑt̪# >>> *#empˈuxɑ# ( GOLD : #empˈuxɑ#) :
-ˌi m p ˈu l s ɑ t̪ 
-*#ˌin̪pˈulsɑt̪# | 13 : [+nas] > n̪ / __ [+cons]
-*#ˌimpˈulsɑt̪# | 14 : n̪ > m / __ [+lab,-round]
-Late Latin stage form : *#ˌimpˈulsɑt̪#
-*#ˌimpˈulsɑ# | 36 : [+cons,-cont] > ∅ / __ #
-*#ˌempˈolsɑ# | 60 : [+syl,-long] > [-hi] 
-Proto-Ibero-Romance stage form : *#ˌempˈolsɑ#
-*#ˌempˈojsɑ# | 132 : [+lat] > j / [+round,+tense] __ [-son,+cor,-front]
-*#ˌempˈujsɑ# | 144 : [+syl,+round,+tense,+prim] > [+hi] / __ ( [-syl] )* ( [+syl] ( [-syl] )* ) [+cont,+hi,-back,-nas,-lat] [-son]
-Old Spanish stage form : *#ˌempˈujsɑ#
-*#ˌempˈujʃɑ# | 235 : {s;t̪} > {ʃ;t͡ʃ} / j __ [-cons]
-*#ˌempˈuʃɑ# | 249 : [-syl,-cons,+hi,+front] > ∅ / __ [+front,+cons]
-Middle Spanish stage form : *#ˌempˈuʃɑ#
-*#ˌempˈuxɑ# | 292 : ʃ > x 
-*#empˈuxɑ# | 298 : [-prim] > [-stres,-prim,+syl,+son] 
-Final form : *#empˈuxɑ#
+#jˈowis# >>> *#xwˈebes# ( GOLD : #xwˈebes#) :
+j ˈo w i s 
+Late Latin stage form : *#jˈowis#
+*#jˈoɣʷis# | 11 : w > ɣʷ / __ [+syl]
+*#jˈɔɣʷis# | 48 : [+syl,-long,-hi,-lo,+back] > [-tense,-cons,-lat,+cont,0delrel] / __ [-nas]
+*#jˈɔɣʷes# | 52 : [+syl,-long] > [-hi] 
+*#jˈɔves# | 82 : ɣʷ > v 
+Proto-Ibero-Romance stage form : *#jˈɔves#
+*#jˈɔeves# | 141 : ∅ > e / [-tense,+prim] __
+*#jwˈeves# | 142 : [-tense,+prim] e > [+tense,+hi,-syl,-cons,0stres,0prim,-lat,+cont,0delrel] [+prim,+stres,+syl,+son]
+Old Spanish stage form : *#jwˈeves#
+*#ʝwˈeves# | 181 : [-cons,-syl,+front] > [+cons,-son,0tense] / # __ [+round]
+*#ʒwˈeves# | 183 : ʝ > ʒ / # __ [+round]
+*#ʒwˈebes# | 226 : v > b / __ ( ɾ ) [-cons]
+*#ʃwˈebes# | 244 : [+strid] > [-voi] 
+Middle Spanish stage form : *#ʃwˈebes#
+*#xwˈebes# | 251 : ʃ > x 
+Final form : *#xwˈebes#

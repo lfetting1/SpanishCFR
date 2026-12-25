@@ -1,15 +1,23 @@
 Derivation file for run '../SpanishCFR/CMrun-dcech'; form ID 3065:
-#st̪rˈɑːt̪ɑm# >>> ... ( GOLD : ...) :
-s t̪ r ˈɑː t̪ ɑ m 
-Late Latin stage form : *#st̪rˈɑːt̪ɑm#
-*#s̪t̪rˈɑːt̪ɑm# | 19 : [+ant,-distr,+strid] > [+ant,+distr,+strid,+cor] / __ [+ant,+distr]
-*#s̪t̪rˈɑːt̪ɑ# | 35 : [+nas] > ∅ / [-stres] __ #
-*#s̪t̪rˈɑt̪ɑ# | 61 : [+syl] > [-long,-splng] 
-Proto-Ibero-Romance stage form : *#s̪t̪rˈɑt̪ɑ#
-*#s̪t̪rˈɑd̪ɑ# | 127 : [-cont] > [+voi] / [+syl] __ [+son]
-*#es̪t̪rˈɑd̪ɑ# | 169 : ∅ > e / # __ [+strid,+cont,+ant,-lab] [-cont,-delrel]
-*#es̪t̪ɾˈɑd̪ɑ# | 170 : r > ɾ 
-Old Spanish stage form : *#es̪t̪ɾˈɑd̪ɑ#
-*#est̪ɾˈɑd̪ɑ# | 288 : s̪ > s / __ [-son,-back]
-Middle Spanish stage form : *#est̪ɾˈɑd̪ɑ#
+#kˌin̪kt̪ˈoːrium# >>> ... ( GOLD : ...) :
+k ˌi n̪ k t̪ ˈoː r i u m 
+*#kˌiːn̪kt̪ˈoːrium# | 3 : [+syl,-long] > [+syl,+long,+son] / __ [+nas] [-son] [-son]
+*#kˌiːn̪t̪ˈoːrium# | 6 : [+cons,-strid,αvoi] > ∅ / [+cons] __ [+cons,-son,-strid,αvoi]
+Late Latin stage form : *#kˌiːn̪t̪ˈoːrium#
+*#kˌiːn̪t̪ˈoːriu# | 28 : [+nas] > ∅ / [-stres] __ #
+*#kˌiːn̪t̪ˈoːrju# | 39 : [+syl,-prim,+hi] > [-syl,-long,0stres,0prim,-splng] / __ [+syl]
+*#kˌiːn̪t̪ˈoːrjo# | 52 : [+syl,-long] > [-hi] 
+*#kˌin̪t̪ˈorjo# | 53 : [+syl] > [-long,-splng] 
+*#kjˌin̪t̪ˈorjo# | 72 : ∅ > j / [+cons,-cont,+back,-round] __ [+syl,-back]
+*#t͡ʃjˌin̪t̪ˈorjo# | 74 : {t̪;d̪;t̪ʰ;k;ɡ;kʰ;kʷ} > {t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ;d͡ʒ;t͡ʃ;t͡ʃ} / __ j
+*#t͡ʃˌin̪t̪ˈorjo# | 78 : [-syl,-cons,+hi,+front] > ∅ / [+front,+cons] __
+*#t͡ʃˌin̪t̪ˈoe̯rjo# | 96 : ∅ > e̯ / [+syl] __ [+cor,+cont] j [+back]
+*#t͡ʃˌin̪t̪ˈojro# | 100 : [-cons,-syl,-hi] [+cons] [+hi,-cons,-syl] > [+hi] [+cons,0tense] ∅
+Proto-Ibero-Romance stage form : *#t͡ʃˌin̪t̪ˈojro#
+*#t͡sˌin̪t̪ˈojro# | 158 : {t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+*#t͡sˌin̪t̪ˈojɾo# | 160 : r > ɾ 
+Old Spanish stage form : *#t͡sˌin̪t̪ˈojɾo#
+*#t͡sˌin̪t̪wˈeɾo# | 221 : [+syl,-lo,αstres,βprim,ɣhi,+back] [-cons,-syl,+hi] > [-syl,+hi,0stres,0prim] [+syl,αstres,βprim,ɣhi,+son]/ __ @
+*#s̪ˌin̪t̪wˈeɾo# | 243 : [+strid,+ant,+delrel] > [+cont,+distr,0delrel,+cor] 
+Middle Spanish stage form : *#s̪ˌin̪t̪wˈeɾo#
 Final form : ...
